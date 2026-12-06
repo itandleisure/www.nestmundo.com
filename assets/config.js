@@ -5,5 +5,5 @@
 // niet lezen (zie supabase/wachtlijst.sql).
 window.NESTMUNDO = {
   supabaseUrl: "https://pnudjevqmhnqdcarcuor.supabase.co",
-  supabaseKey: "" // bijvoorbeeld "sb_publishable_..." of "eyJhbGciOi..."
+  supabaseKey: "sb_publishable_JqzgaMnUN54I7CwBku3Asw_skw3-a0H"
 };
