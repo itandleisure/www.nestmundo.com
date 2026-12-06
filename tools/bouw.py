@@ -332,7 +332,97 @@ T["es"] = dict(
     voet="Nestmundo está en desarrollo. Las pantallas son ejemplos; algunas funciones, como las videollamadas y el acceso para abuelos, llegarán más tarde. Precios sujetos a cambios. Nestmundo no ofrece asesoramiento legal ni fiscal. Apple, iPad, Android, WhatsApp y YouTube son marcas de sus propietarios.",
 )
 
+# ---------------------------------------------------------------------------
+# Aanvullingen voor het ontwerp: citaten, schermen en kleine labels per taal.
+# Volgorde van de onderwerpen is gelijk aan T[lang]["feats"].
+# ---------------------------------------------------------------------------
+EXTRA = {
+    "nl": dict(
+        herk="Herkenbaar", helpt="Zo helpt Nestmundo", nr="Zorg",
+        q=["Hij begon bij een filmpje over treinen. Twintig minuten later keek hij iets wat ik echt niet wilde.",
+           "Na dertig seconden spelen kwam er een reclame van dertig seconden. En daarna: koop 500 diamanten.",
+           "De eerste week kwam ze huilend thuis. Ze had de hele dag niks verstaan.",
+           "Het afscheid op Schiphol was het zwaarst. Voor ons, maar vooral voor opa en oma.",
+           "Ik wil best afspreken met andere ouders. Maar niet meteen in vijf WhatsApp-groepen met mensen die ik niet ken.",
+           "Thuis had alles zijn plek. Hier weet niemand meer wie de tafel afruimt."],
+        cap={"kind-home": "Je kind ziet zelf hoeveel speeltijd er nog is", "vastzetten": "Per apparaat: vastzetten of niet",
+             "games": "Spelletjes voor kleine en grote spelers", "leren-sommen": "Rekenen, uitleg in twee talen",
+             "topo": "Aardrijkskunde: waar ligt Málaga?", "taal-ouders": "Spaans voor ouders",
+             "bellen-spelen": "Videobellen en samen spelen", "opa-home": "Wat opa en oma zien", "uitnodiging": "Uitnodigen zonder wachtwoord",
+             "kaart-lijst": "De uitjeskaart", "prikbord": "Het prikbord in je regio", "chat-vertaald": "Chat, automatisch vertaald",
+             "klusjes": "Klusjes met plaatjes", "klusjes-feest": "Feestje na goedkeuring"},
+        anders=("Waarom Nestmundo anders is", [("Kinderen centraal", "Andere apps helpen ouders met papierwerk. Wij het hele gezin."),
+                                              ("In het Nederlands", "Van uitschrijven bij de gemeente tot de Spaanse school."),
+                                              ("Twee jaar lang", "Ook het eerste en tweede jaar, als het echte wennen begint.")]),
+        hero_tel="Het ouderscherm van Nestmundo", hero_tab="Rekenen met uitleg in twee talen",
+    ),
+    "en": dict(
+        herk="Sound familiar", helpt="How Nestmundo helps", nr="Worry",
+        q=["He started with a video about trains. Twenty minutes later he was watching something I really didn't want him to see.",
+           "After thirty seconds of play came a thirty-second ad. Then: buy 500 diamonds.",
+           "The first week she came home in tears. She hadn't understood a thing all day.",
+           "Saying goodbye at the airport was the hardest part. For us, but mostly for the grandparents.",
+           "I'd love to meet other parents. Just not in five WhatsApp groups with strangers straight away.",
+           "At home everything had its place. Here nobody knows who clears the table anymore."],
+        cap={"kind-home": "Your child sees how much play time is left", "vastzetten": "Per device: lock it or not",
+             "games": "Games for little and big players", "leren-sommen": "Maths, explained in two languages",
+             "topo": "Geography: where is Málaga?", "taal-ouders": "Spanish for parents",
+             "bellen-spelen": "Video call and play together", "opa-home": "What grandparents see", "uitnodiging": "Invite without a password",
+             "kaart-lijst": "The outings map", "prikbord": "Your regional notice board", "chat-vertaald": "Chat, translated automatically",
+             "klusjes": "Chores with pictures", "klusjes-feest": "A party after approval"},
+        anders=("Why Nestmundo is different", [("Children first", "Other apps help parents with paperwork. We help the whole family."),
+                                               ("In Dutch", "From deregistering at the town hall to the Spanish school."),
+                                               ("For two years", "Including the first and second year, when settling in really starts.")]),
+        hero_tel="The Nestmundo parent screen", hero_tab="Maths explained in two languages",
+    ),
+    "es": dict(
+        herk="¿Te suena?", helpt="Así ayuda Nestmundo", nr="Preocupación",
+        q=["Empezó con un vídeo de trenes. Veinte minutos después estaba viendo algo que yo no quería.",
+           "Tras treinta segundos de juego, un anuncio de treinta segundos. Y luego: compra 500 diamantes.",
+           "La primera semana volvía a casa llorando. No había entendido nada en todo el día.",
+           "La despedida en el aeropuerto fue lo más duro. Para nosotros, pero sobre todo para los abuelos.",
+           "Me encantaría quedar con otros padres. Pero no en cinco grupos de WhatsApp con desconocidos.",
+           "En casa todo tenía su sitio. Aquí ya nadie sabe quién recoge la mesa."],
+        cap={"kind-home": "Tu hijo ve cuánto tiempo de juego le queda", "vastzetten": "Por dispositivo: bloquear o no",
+             "games": "Juegos para pequeños y mayores", "leren-sommen": "Matemáticas, explicadas en dos idiomas",
+             "topo": "Geografía: ¿dónde está Málaga?", "taal-ouders": "Español para padres",
+             "bellen-spelen": "Videollamada y juego", "opa-home": "Lo que ven los abuelos", "uitnodiging": "Invitar sin contraseña",
+             "kaart-lijst": "El mapa de salidas", "prikbord": "El tablón de tu región", "chat-vertaald": "Chat traducido automáticamente",
+             "klusjes": "Tareas con imágenes", "klusjes-feest": "Fiesta tras la aprobación"},
+        anders=("Por qué Nestmundo es diferente", [("Los niños primero", "Otras apps ayudan a los padres con el papeleo. Nosotros, a toda la familia."),
+                                                   ("En neerlandés", "Desde darse de baja en el ayuntamiento hasta el colegio español."),
+                                                   ("Durante dos años", "También el primer y segundo año, cuando empieza la adaptación de verdad.")]),
+        hero_tel="La pantalla para padres de Nestmundo", hero_tab="Matemáticas en dos idiomas",
+    ),
+}
+
+# Per onderwerp: sfeerfoto, uitsnede en schermen (bestand, "tab" of "tel")
+BEELD = [
+    dict(foto="schermtijd", pos="center 62%", schermen=[("kind-home", "tab"), ("vastzetten", "tel")]),
+    dict(foto=None, pos="", schermen=[("games", "tab")]),
+    dict(foto="taal", pos="center 35%", schermen=[("leren-sommen", "tab"), ("topo", "tab"), ("taal-ouders", "tel")]),
+    dict(foto="opaoma", pos="center 30%", schermen=[("bellen-spelen", "tab"), ("opa-home", "tel"), ("uitnodiging", "tel")]),
+    dict(foto="contacten", pos="center 75%", schermen=[("kaart-lijst", "tab"), ("prikbord", "tel"), ("chat-vertaald", "tel")]),
+    dict(foto="klusjes", pos="center 65%", schermen=[("klusjes", "tab"), ("klusjes-feest", "tab")]),
+]
+
+ZORG_ANKERS = ["onderwerp-2", "onderwerp-0", "onderwerp-1", "onderwerp-3", "onderwerp-4", "reis"]
+
+LOGO = ('<svg viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="27" rx="17" ry="8" fill="#c8643b"/>'
+        '<path d="M4 25c4 6 28 6 32 0" stroke="#8a3f20" stroke-width="2" fill="none"/>'
+        '<path d="M6 23c5 3 23 3 28 0M8 28c4 2 20 2 24 0" stroke="#e8956c" stroke-width="1.5" fill="none"/>'
+        '<circle cx="14" cy="21" r="5" fill="#9fd3f0"/><circle cx="22" cy="20" r="5.5" fill="#bfe3f5"/>'
+        '<circle cx="29" cy="22" r="4.5" fill="#8cc8ea"/></svg>')
+
+ICOONTJES = [
+    '<svg viewBox="0 0 24 24" fill="none" stroke="#0a7a55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>',
+    '<svg viewBox="0 0 24 24" fill="none" stroke="#0a7a55" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M6 6l12 12"/></svg>',
+    '<svg viewBox="0 0 24 24" fill="none" stroke="#0a7a55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>',
+    '<svg viewBox="0 0 24 24" fill="none" stroke="#0a7a55" stroke-width="2" stroke-linecap="round"><path d="M4 7h10M4 17h6M18 7h2M14 17h6"/><circle cx="16" cy="7" r="2"/><circle cx="12" cy="17" r="2"/></svg>',
+]
+
 TAALPAD = {"nl": "", "en": "en/", "es": "es/"}
+SITE = "https://www.nestmundo.com/"
 
 
 def e(s):
@@ -343,46 +433,70 @@ def opties(lijst):
     return "".join(f'<option value="{e(v)}">{e(t)}</option>' for v, t in lijst)
 
 
+def apparaat(p, bestand, soort, onderschrift):
+    w, h = (600, 1298) if soort == "tel" else (1200, 833)
+    return (f'<figure class="{soort}"><div class="scherm"><img src="{p}assets/img/{bestand}.webp" alt="{e(onderschrift)}" '
+            f'width="{w}" height="{h}" loading="lazy"></div><figcaption>{e(onderschrift)}</figcaption></figure>')
+
+
 def pagina(lang):
-    t = T[lang]
+    t, x = T[lang], EXTRA[lang]
     p = t["pad"]
     talen = "".join(
         f'<a href="{p}{TAALPAD[l] or "./"}" hreflang="{l}" lang="{l}"{" aria-current=page" if l == lang else ""}>{l.upper()}</a>'
         for l in ("nl", "en", "es"))
-    alternates = "".join(
-        f'<link rel="alternate" hreflang="{l}" href="https://www.nestmundo.com/{TAALPAD[l]}">' for l in ("nl", "en", "es"))
-    zorgen = "".join(f'<div class="zorg"><q>{e(q)}</q><strong>{e(a)}</strong></div>' for q, a in t["zorgen"])
+    alternates = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{TAALPAD[l]}">' for l in ("nl", "en", "es"))
+    m = t["menu"]
+    voettalen = " · ".join(f'<a href="{p}{TAALPAD[l] or "./"}" hreflang="{l}">{n}</a>'
+                           for l, n in (("nl", "Nederlands"), ("en", "English"), ("es", "Español")))
 
-    feats = []
+    zorgen = "".join(
+        f'<a class="zorg" href="#{ZORG_ANKERS[i]}"><span class="nr">{i + 1}</span><q>{e(q)}</q><span>{e(a)}</span></a>'
+        for i, (q, a) in enumerate(t["zorgen"]))
+    at, ap = x["anders"]
+    anders = f'<div class="anders"><h3>{e(at)}</h3>' + "".join(f"<div><b>{e(a)}</b><p>{e(b)}</p></div>" for a, b in ap) + "</div>"
+
+    blokken = []
     for i, f in enumerate(t["feats"]):
-        beeld = ""
-        if f["foto"]:
-            beeld += f'<img class="foto" src="{p}assets/foto/{f["foto"]}.webp" alt="{e(f["alt"])}" width="1280" height="720" loading="lazy">'
-            beeld += f'<img class="scherm{" staand" if f["staand"] else ""}" src="{p}assets/img/{f["scherm"]}.webp" alt="{e(f["salt"])}" loading="lazy">'
-        else:
-            beeld += f'<img class="foto" src="{p}assets/img/{f["scherm"]}.webp" alt="{e(f["salt"])}" width="1200" height="628" loading="lazy">'
-        li = "".join(f"<li>{e(x)}</li>" for x in f["li"])
+        b = BEELD[i]
+        li = "".join(f"<li>{e(v)}</li>" for v in f["li"])
         eerlijk = f'<p class="eerlijk">{e(f["eerlijk"])}</p>' if f.get("eerlijk") else ""
-        feats.append(
-            f'<div class="feat{" om" if i % 2 else ""}"><div class="tekst"><span class="label">{e(f["label"])}</span>'
-            f'<h2>{e(f["h"])}</h2><p>{e(f["p"])}</p><ul>{li}</ul>{eerlijk}</div><div class="beeld">{beeld}</div></div>')
+        pijn = (f'<div class="pijn"><div class="lbl">{e(x["herk"])}</div><q>{e(x["q"][i])}</q><p>{e(f["p"])}</p></div>')
+        opl = f'<div class="opl"><div class="lbl">{e(x["helpt"])}</div><ul>{li}</ul>{eerlijk}</div>'
+        sch = b["schermen"]
+        schermen = "".join(apparaat(p, s, k, x["cap"][s]) for s, k in sch)
+        drie = " drie" if len(sch) >= 3 else ""
+        if b["foto"] is None:
+            cijfers = "".join(f"<div><b>{e(a)}</b><span>{e(c)}</span></div>" for a, c in t["cijfers"])
+            blokken.append(
+                f'<section class="donker" id="onderwerp-{i}"><div class="wrap"><div class="grid">'
+                f'<div><span class="label">{e(f["label"])}</span><h2>{e(f["h"])}</h2>{pijn}</div>'
+                f'<div>{schermen}</div></div>'
+                f'<div class="cols" style="margin-top:40px"><div class="cijfers" style="margin:0;grid-template-columns:1fr 1fr">{cijfers}</div>{opl}</div>'
+                f'</div></section>')
+        else:
+            blokken.append(
+                f'<section class="onderwerp" id="onderwerp-{i}">'
+                f'<div class="band" style="background-image:url({p}assets/foto/{b["foto"]}.webp);background-position:{b["pos"]}" role="img" aria-label="{e(f["alt"])}"></div>'
+                f'<div class="wrap"><div class="kopblok"><span class="label">{e(f["label"])}</span><h2>{e(f["h"])}</h2></div>'
+                f'<div class="cols">{pijn}{opl}</div>'
+                f'<div class="schermen{drie}">{schermen}</div></div></section>')
 
-    cijfers = "".join(f"<div><b>{e(a)}</b>{e(b)}</div>" for a, b in t["cijfers"])
     fases = "".join(f'<div class="fase"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["fases"])
     plannen = ""
     for pl in t["plannen"]:
         tag = f'<span class="tag">{e(pl["tag"])}</span>' if pl.get("tag") else ""
         soort = "founder" if pl["uit"] else "wachtlijst"
         knop = t["plan_knop_founder"] if pl["uit"] else t["plan_knop"]
-        cls = "btn" if pl["uit"] else "btn licht"
+        cls = "btn" if pl["uit"] else "btn omlijnd"
         plannen += (f'<div class="plan{" uit" if pl["uit"] else ""}">{tag}<h3>{e(pl["naam"])}</h3>'
                     f'<div class="prijs">{e(pl["prijs"])}<small>{e(pl["per"])}</small></div><p>{e(pl["tekst"])}</p>'
                     f'<a class="{cls}" href="#aanmelden" data-soort="{soort}">{e(knop)}</a></div>')
-    beloftes = "".join(f'<div class="belofte"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["beloftes"])
-    punten = "".join(f"<li>{e(x)}</li>" for x in t["form_punten"])
+    beloftes = "".join(f'<div class="belofte"><span class="i">{ICOONTJES[i]}</span><div><b>{e(a)}</b><span>{e(b)}</span></div></div>'
+                       for i, (a, b) in enumerate(t["beloftes"]))
+    punten = "".join(f"<li>{e(v)}</li>" for v in t["form_punten"])
     teksten = json.dumps({"ok": t["t_ok"], "dubbel": t["t_dubbel"], "fout": t["t_fout"], "nietActief": t["t_niet"]}, ensure_ascii=False)
-    m = t["menu"]
-    voettalen = " · ".join(f'<a href="{p}{TAALPAD[l] or "./"}" hreflang="{l}">{n}</a>' for l, n in (("nl", "Nederlands"), ("en", "English"), ("es", "Español")))
+    ook_kop, _, ook_rest = t["ook"].partition(":")
 
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -391,92 +505,101 @@ def pagina(lang):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(t["titel"])}</title>
 <meta name="description" content="{e(t["omschrijving"])}">
-<link rel="canonical" href="https://www.nestmundo.com/{TAALPAD[lang]}">
+<link rel="canonical" href="{SITE}{TAALPAD[lang]}">
 {alternates}
 <meta property="og:title" content="{e(t["titel"])}">
 <meta property="og:description" content="{e(t["omschrijving"])}">
-<meta property="og:image" content="https://www.nestmundo.com/assets/foto/cover.webp">
-<meta property="og:url" content="https://www.nestmundo.com/{TAALPAD[lang]}">
+<meta property="og:image" content="{SITE}assets/foto/cover.webp">
+<meta property="og:url" content="{SITE}{TAALPAD[lang]}">
 <meta name="theme-color" content="#1f4e79">
 <link rel="icon" href="{p}assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=inter:400,500,600,700,800&display=swap">
 <link rel="stylesheet" href="{p}assets/site.css">
 </head>
 <body>
 <a class="skip" href="#inhoud">{e(m[0])}</a>
 <header class="top"><div class="wrap">
-<a class="logo" href="{p}{TAALPAD[lang] or './'}"><img src="{p}assets/favicon.svg" alt="" width="28" height="28"><b>Nest<span>mundo</span></b></a>
+<a class="logo" href="{p}{TAALPAD[lang] or './'}">{LOGO}Nestmundo</a>
 <nav class="menu"><a href="#functies">{e(m[0])}</a><a href="#prijzen">{e(m[1])}</a><a href="#aanmelden">{e(m[2])}</a></nav>
 <div class="talen">{talen}</div>
+<a class="btn" href="#aanmelden" data-soort="founder">{e(t["cta"])}</a>
 </div></header>
 
 <main id="inhoud">
 <section class="hero"><div class="wrap">
-<div>
+<div class="tekst">
 <span class="label">{e(t["hero_label"])}</span>
 <h1>{e(t["hero_h1"])}</h1>
 <p class="lead">{e(t["hero_lead"])}</p>
 <ul class="chips">{"".join(f"<li>{e(c)}</li>" for c in t["chips"])}</ul>
 <div class="knoppen"><a class="btn" href="#aanmelden" data-soort="founder">{e(t["cta"])}</a><a class="btn licht" href="#functies">{e(t["cta2"])}</a></div>
 </div>
-<img src="{p}assets/foto/cover.webp" alt="{e(t["hero_alt"])}" width="1280" height="720">
+<div class="podium">
+<img class="foto" src="{p}assets/foto/cover.webp" alt="{e(t["hero_alt"])}" width="1280" height="720" fetchpriority="high">
+<figure class="tab"><div class="scherm"><img src="{p}assets/img/leren-es.webp" alt="{e(x["hero_tab"])}" width="1200" height="833"></div></figure>
+<figure class="tel"><div class="scherm"><img src="{p}assets/img/ouder-home.webp" alt="{e(x["hero_tel"])}" width="600" height="1298"></div></figure>
+</div>
 </div></section>
 
-<section><div class="wrap">
+<section class="zorgen-sec" id="functies"><div class="wrap">
 <div class="kop"><span class="label">{e(t["zorgen_label"])}</span><h2>{e(t["zorgen_h2"])}</h2></div>
 <div class="zorgen">{zorgen}</div>
+{anders}
 </div></section>
 
-<section id="functies" style="padding-top:20px"><div class="wrap">
-{"".join(feats)}
-</div></section>
+{"".join(blokken)}
 
-<section class="cijfers" style="padding:44px 0"><div class="wrap"><div class="rij">{cijfers}</div></div></section>
-
-<section><div class="wrap">
-<div class="kop"><span class="label">{e(t["reis_label"])}</span><h2>{e(t["reis_h2"])}</h2></div>
-<div class="tijdlijn">{fases}</div>
-<p class="noot">{e(t["ook"])}</p>
+<section class="reis" id="reis"><div class="wrap">
+<div class="kop mid"><span class="label">{e(t["reis_label"])}</span><h2>{e(t["reis_h2"])}</h2></div>
+<div class="fasen">{fases}</div>
+<p class="ook"><b>{e(ook_kop)}:</b>{e(ook_rest)}</p>
 </div></section>
 
 <section class="prijzen" id="prijzen"><div class="wrap">
-<div class="kop"><span class="label">{e(t["prijs_label"])}</span><h2>{e(t["prijs_h2"])}</h2></div>
+<div class="kop mid"><span class="label">{e(t["prijs_label"])}</span><h2>{e(t["prijs_h2"])}</h2></div>
 <div class="plannen">{plannen}</div>
-<p class="noot">{t["prijs_noot"]}</p>
+<p class="gratis">{t["prijs_noot"]}</p>
 </div></section>
 
-<section><div class="wrap">
-<div class="kop"><h2>{e(t["beloftes_h2"])}</h2></div>
+<section class="beloftes-sec"><div class="wrap">
+<div class="kop mid"><h2>{e(t["beloftes_h2"])}</h2></div>
 <div class="beloftes">{beloftes}</div>
 </div></section>
 
 <section class="aanmelden" id="aanmelden"><div class="wrap">
-<div>
+<div class="intro">
 <span class="label">{e(t["form_label"])}</span>
 <h2>{e(t["form_h2"])}</h2>
 <p>{e(t["form_p"])}</p>
-<div class="feat" style="margin:0;display:block"><ul>{punten}</ul></div>
+<div class="opl"><ul>{punten}</ul></div>
+<figure class="tel"><div class="scherm"><img src="{p}assets/img/abonnement.webp" alt="" width="600" height="1298" loading="lazy"></div></figure>
 </div>
 <form class="wl" id="wachtlijst-form" novalidate>
 <fieldset class="veld"><legend>{e(t["f_soort"])}</legend><div class="keuze">
 <label><input type="radio" name="soort" value="founder" checked><span><b>{e(t["f_founder"])}</b><br><span class="klein">{e(t["f_founder_uitleg"])}</span></span></label>
 <label><input type="radio" name="soort" value="wachtlijst"><span><b>{e(t["f_wacht"])}</b><br><span class="klein">{e(t["f_wacht_uitleg"])}</span></span></label>
 </div></fieldset>
+<div class="rij2">
 <div class="veld"><label for="f-voornaam">{e(t["f_voornaam"])}</label><input type="text" id="f-voornaam" name="voornaam" maxlength="80" autocomplete="given-name"></div>
 <div class="veld"><label for="f-email">{e(t["f_email"])}</label><input type="email" id="f-email" name="email" required maxlength="254" autocomplete="email"></div>
+</div>
 <div class="veld"><label for="f-plan">{e(t["f_plan"])}</label><select id="f-plan" name="verhuisplan">{opties(t["f_plan_opties"])}</select></div>
+<div class="rij2">
 <div class="veld"><label for="f-regio">{e(t["f_regio"])}</label><select id="f-regio" name="regio">{opties(t["f_regio_opties"])}</select></div>
 <div class="veld"><label for="f-kinderen">{e(t["f_kinderen"])}</label><select id="f-kinderen" name="kinderen">{opties(t["f_kinderen_opties"])}</select></div>
+</div>
 <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
 <div class="veld vink"><input type="checkbox" id="f-ok" name="toestemming" value="ja" required><label for="f-ok" style="font-weight:400;margin:0">{e(t["f_ok"])}</label></div>
-<button class="btn" type="submit" style="width:100%">{e(t["f_knop"])}</button>
+<button class="btn" type="submit">{e(t["f_knop"])}</button>
 <div class="melding" id="wachtlijst-melding" role="status" aria-live="polite"></div>
-<p class="klein" style="margin-top:12px">{e(t["f_privacy"])}</p>
+<p class="klein" style="margin:14px 0 0">{e(t["f_privacy"])}</p>
 </form>
 </div></section>
 </main>
 
 <footer><div class="wrap">
-<div><b style="color:#fff">Nestmundo</b> · nestmundo.com · {voettalen}</div>
+<div><span class="logo" style="display:inline-flex;vertical-align:middle">{LOGO}Nestmundo</span> · www.nestmundo.com · {voettalen}</div>
 <div>{e(t["voet"])}</div>
 <div>© 2026 Nestmundo</div>
 </div></footer>
