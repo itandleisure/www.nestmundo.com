@@ -23,6 +23,8 @@ header.top{position:sticky;top:0;z-index:30;background:var(--navy);color:#fff;tr
 header.top .wrap{display:flex;align-items:center;gap:24px;height:68px}
 .logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:1.3rem;letter-spacing:-.01em}
 .logo svg{width:36px;height:36px}
+.logo svg.merk{width:auto;height:38px}
+footer .logo svg.merk{height:30px}
 nav.menu{display:flex;gap:26px;margin-left:auto}
 nav.menu a{color:#fff;opacity:.85;text-decoration:none;font-weight:600;font-size:.95rem}
 nav.menu a:hover{opacity:1}
