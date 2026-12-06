@@ -350,7 +350,7 @@ def pagina(lang):
         f'<a href="{p}{TAALPAD[l] or "./"}" hreflang="{l}" lang="{l}"{" aria-current=page" if l == lang else ""}>{l.upper()}</a>'
         for l in ("nl", "en", "es"))
     alternates = "".join(
-        f'<link rel="alternate" hreflang="{l}" href="https://nestmundo.com/{TAALPAD[l]}">' for l in ("nl", "en", "es"))
+        f'<link rel="alternate" hreflang="{l}" href="https://www.nestmundo.com/{TAALPAD[l]}">' for l in ("nl", "en", "es"))
     zorgen = "".join(f'<div class="zorg"><q>{e(q)}</q><strong>{e(a)}</strong></div>' for q, a in t["zorgen"])
 
     feats = []
@@ -391,12 +391,12 @@ def pagina(lang):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(t["titel"])}</title>
 <meta name="description" content="{e(t["omschrijving"])}">
-<link rel="canonical" href="https://nestmundo.com/{TAALPAD[lang]}">
+<link rel="canonical" href="https://www.nestmundo.com/{TAALPAD[lang]}">
 {alternates}
 <meta property="og:title" content="{e(t["titel"])}">
 <meta property="og:description" content="{e(t["omschrijving"])}">
-<meta property="og:image" content="https://nestmundo.com/assets/foto/cover.webp">
-<meta property="og:url" content="https://nestmundo.com/{TAALPAD[lang]}">
+<meta property="og:image" content="https://www.nestmundo.com/assets/foto/cover.webp">
+<meta property="og:url" content="https://www.nestmundo.com/{TAALPAD[lang]}">
 <meta name="theme-color" content="#1f4e79">
 <link rel="icon" href="{p}assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{p}assets/site.css">
