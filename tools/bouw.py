@@ -431,14 +431,47 @@ def opties(lijst):
     return "".join(f'<option value="{e(v)}">{e(t)}</option>' for v, t in lijst)
 
 
-def apparaat(p, bestand, soort, onderschrift):
+# Logo op lichte achtergrond: N en woordmerk in navy in plaats van wit.
+LOGO_LICHT = LOGO.replace('#ffffff', '#1f4e79')
+
+# Kleine teksten voor het moderne ontwerp
+EXTRA2 = {
+    "nl": dict(badge="Nu founder-gezinnen gezocht", zwevend=[("0 reclames", "in alle spelletjes"), ("+10 min", "speeltijd verdiend met leren")],
+               stap="Fase", meer="Lees meer", formkop="Gratis aanmelden, nergens aan vast"),
+    "en": dict(badge="Now looking for founder families", zwevend=[("0 ads", "in every game"), ("+10 min", "play time earned by learning")],
+               stap="Stage", meer="Read more", formkop="Free to join, no strings attached"),
+    "es": dict(badge="Buscamos familias fundadoras", zwevend=[("0 anuncios", "en todos los juegos"), ("+10 min", "de juego ganados aprendiendo")],
+               stap="Fase", meer="Leer más", formkop="Gratis y sin compromiso"),
+}
+
+TINTEN = ["perzik", "lucht", "zon", "mint", "lucht", "perzik"]
+
+
+def apparaat(p, bestand, soort, alt, extra=""):
     w, h = (600, 1298) if soort == "tel" else (1200, 833)
-    return (f'<figure class="{soort}"><div class="scherm"><img src="{p}assets/img/{bestand}.webp" alt="{e(onderschrift)}" '
-            f'width="{w}" height="{h}" loading="lazy"></div><figcaption>{e(onderschrift)}</figcaption></figure>')
+    return (f'<figure class="{soort} {extra}"><div class="scherm"><img src="{p}assets/img/{bestand}.webp" alt="{e(alt)}" '
+            f'width="{w}" height="{h}" loading="lazy"></div></figure>')
+
+
+def visual(p, b, f, x):
+    """Afbeeldingskaart: sfeerfoto met hooguit twee schermen eroverheen."""
+    sch = b["schermen"]
+    tabs = [s for s, k in sch if k == "tab"]
+    tels = [s for s, k in sch if k == "tel"]
+    lagen = ""
+    if tabs:
+        lagen += apparaat(p, tabs[0], "tab", x["cap"][tabs[0]], "links")
+    if tels:
+        lagen += apparaat(p, tels[0], "tel", x["cap"][tels[0]], "rechts")
+    elif len(tabs) > 1:
+        lagen += apparaat(p, tabs[1], "tab", x["cap"][tabs[1]], "rechts")
+    foto = (f'<img class="foto" src="{p}assets/foto/{b["foto"]}.webp" alt="{e(f["alt"])}" width="1280" height="720" '
+            f'loading="lazy" style="object-position:{b["pos"]}">') if b["foto"] else ""
+    return f'<div class="visual">{foto}{lagen}</div>'
 
 
 def pagina(lang):
-    t, x = T[lang], EXTRA[lang]
+    t, x, y = T[lang], EXTRA[lang], EXTRA2[lang]
     p = t["pad"]
     talen = "".join(
         f'<a href="{p}{TAALPAD[l] or "./"}" hreflang="{l}" lang="{l}"{" aria-current=page" if l == lang else ""}>{l.upper()}</a>'
@@ -448,53 +481,59 @@ def pagina(lang):
     voettalen = " · ".join(f'<a href="{p}{TAALPAD[l] or "./"}" hreflang="{l}">{n}</a>'
                            for l, n in (("nl", "Nederlands"), ("en", "English"), ("es", "Español")))
 
+    # kop: laatste zin van de titel krijgt het kleurverloop
+    h1 = t["hero_h1"]
+    deel1, punt, deel2 = h1.partition(". ")
+    h1_html = f'{e(deel1)}.<br><span class="verloop">{e(deel2)}</span>' if punt else e(h1)
+
     zorgen = "".join(
-        f'<a class="zorg" href="#{ZORG_ANKERS[i]}"><span class="nr">{i + 1}</span><q>{e(q)}</q><span>{e(a)}</span></a>'
+        f'<a class="zorg reveal" href="#{ZORG_ANKERS[i]}" style="--d:{i * 60}ms"><span class="nr">{i + 1:02d}</span>'
+        f'<q>{e(q)}</q><span class="antw">{e(a)}</span></a>'
         for i, (q, a) in enumerate(t["zorgen"]))
     at, ap = x["anders"]
-    anders = f'<div class="anders"><h3>{e(at)}</h3>' + "".join(f"<div><b>{e(a)}</b><p>{e(b)}</p></div>" for a, b in ap) + "</div>"
+    anders = (f'<div class="anders reveal"><h3>{e(at)}</h3><div class="anders-rij">'
+              + "".join(f"<div><b>{e(a)}</b><p>{e(b)}</p></div>" for a, b in ap) + "</div></div>")
 
     blokken = []
+    teller = 0
     for i, f in enumerate(t["feats"]):
         b = BEELD[i]
         li = "".join(f"<li>{e(v)}</li>" for v in f["li"])
         eerlijk = f'<p class="eerlijk">{e(f["eerlijk"])}</p>' if f.get("eerlijk") else ""
-        pijn = (f'<div class="pijn"><div class="lbl">{e(x["herk"])}</div><q>{e(x["q"][i])}</q><p>{e(f["p"])}</p></div>')
-        opl = f'<div class="opl"><div class="lbl">{e(x["helpt"])}</div><ul>{li}</ul>{eerlijk}</div>'
-        sch = b["schermen"]
-        schermen = "".join(apparaat(p, s, k, x["cap"][s]) for s, k in sch)
-        drie = " drie" if len(sch) >= 3 else ""
+        tekst = (f'<div class="tekst reveal"><span class="pill">{e(f["label"])}</span><h2>{e(f["h"])}</h2>'
+                 f'<blockquote class="citaat"><q>{e(x["q"][i])}</q></blockquote><p class="zacht">{e(f["p"])}</p>'
+                 f'<ul class="vinkjes">{li}</ul>{eerlijk}</div>')
         if b["foto"] is None:
             cijfers = "".join(f"<div><b>{e(a)}</b><span>{e(c)}</span></div>" for a, c in t["cijfers"])
+            games = apparaat(p, "games", "tab", x["cap"]["games"])
             blokken.append(
-                f'<section class="donker" id="onderwerp-{i}"><div class="wrap"><div class="grid">'
-                f'<div><span class="label">{e(f["label"])}</span><h2>{e(f["h"])}</h2>{pijn}</div>'
-                f'<div>{schermen}</div></div>'
-                f'<div class="cols" style="margin-top:40px"><div class="cijfers" style="margin:0;grid-template-columns:1fr 1fr">{cijfers}</div>{opl}</div>'
-                f'</div></section>')
+                f'<section class="onderwerp" id="onderwerp-{i}"><div class="wrap"><div class="donker reveal">'
+                f'<div class="grid2">{tekst}<div class="reveal">{games}<div class="cijfers">{cijfers}</div></div></div>'
+                f'</div></div></section>')
         else:
+            om = " om" if teller % 2 else ""
+            teller += 1
             blokken.append(
-                f'<section class="onderwerp" id="onderwerp-{i}">'
-                f'<div class="band" style="background-image:url({p}assets/foto/{b["foto"]}.webp);background-position:{b["pos"]}" role="img" aria-label="{e(f["alt"])}"></div>'
-                f'<div class="wrap"><div class="kopblok"><span class="label">{e(f["label"])}</span><h2>{e(f["h"])}</h2></div>'
-                f'<div class="cols">{pijn}{opl}</div>'
-                f'<div class="schermen{drie}">{schermen}</div></div></section>')
+                f'<section class="onderwerp" id="onderwerp-{i}"><div class="wrap grid2{om}">{tekst}'
+                f'<div class="reveal tint {TINTEN[i]}">{visual(p, b, f, x)}</div></div></section>')
 
-    fases = "".join(f'<div class="fase"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["fases"])
+    fases = "".join(f'<div class="fase reveal" style="--d:{i * 80}ms"><span class="stap">{e(y["stap"])} {i + 1}</span>'
+                    f'<h3>{e(a)}</h3><p>{e(b)}</p></div>' for i, (a, b) in enumerate(t["fases"]))
     plannen = ""
     for pl in t["plannen"]:
         tag = f'<span class="tag">{e(pl["tag"])}</span>' if pl.get("tag") else ""
         soort = "founder" if pl["uit"] else "wachtlijst"
         knop = t["plan_knop_founder"] if pl["uit"] else t["plan_knop"]
-        cls = "btn" if pl["uit"] else "btn omlijnd"
-        plannen += (f'<div class="plan{" uit" if pl["uit"] else ""}">{tag}<h3>{e(pl["naam"])}</h3>'
+        cls = "btn" if pl["uit"] else "btn zacht"
+        plannen += (f'<div class="plan reveal{" uit" if pl["uit"] else ""}"><div class="plan-in">{tag}<h3>{e(pl["naam"])}</h3>'
                     f'<div class="prijs">{e(pl["prijs"])}<small>{e(pl["per"])}</small></div><p>{e(pl["tekst"])}</p>'
-                    f'<a class="{cls}" href="#aanmelden" data-soort="{soort}">{e(knop)}</a></div>')
-    beloftes = "".join(f'<div class="belofte"><span class="i">{ICOONTJES[i]}</span><div><b>{e(a)}</b><span>{e(b)}</span></div></div>'
+                    f'<a class="{cls}" href="#aanmelden" data-soort="{soort}">{e(knop)}</a></div></div>')
+    beloftes = "".join(f'<div class="belofte reveal" style="--d:{i * 60}ms"><span class="i">{ICOONTJES[i]}</span><b>{e(a)}</b><span>{e(b)}</span></div>'
                        for i, (a, b) in enumerate(t["beloftes"]))
     punten = "".join(f"<li>{e(v)}</li>" for v in t["form_punten"])
     teksten = json.dumps({"ok": t["t_ok"], "dubbel": t["t_dubbel"], "fout": t["t_fout"], "nietActief": t["t_niet"]}, ensure_ascii=False)
     ook_kop, _, ook_rest = t["ook"].partition(":")
+    zw = y["zwevend"]
 
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -509,72 +548,79 @@ def pagina(lang):
 <meta property="og:description" content="{e(t["omschrijving"])}">
 <meta property="og:image" content="{SITE}assets/foto/cover.webp">
 <meta property="og:url" content="{SITE}{TAALPAD[lang]}">
-<meta name="theme-color" content="#1f4e79">
+<meta name="theme-color" content="#fffaf5">
 <link rel="icon" href="{p}assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{p}assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.bunny.net">
 <link rel="stylesheet" href="https://fonts.bunny.net/css?family=inter:400,500,600,700,800&display=swap">
 <link rel="stylesheet" href="{p}assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#inhoud">{e(m[0])}</a>
-<header class="top"><div class="wrap">
-<a class="logo" href="{p}{TAALPAD[lang] or './'}">{LOGO}</a>
+<header class="top"><div class="balk">
+<a class="logo" href="{p}{TAALPAD[lang] or './'}">{LOGO_LICHT}</a>
 <nav class="menu"><a href="#functies">{e(m[0])}</a><a href="#prijzen">{e(m[1])}</a><a href="#aanmelden">{e(m[2])}</a></nav>
 <div class="talen">{talen}</div>
-<a class="btn" href="#aanmelden" data-soort="founder">{e(t["cta"])}</a>
+<a class="btn klein-btn" href="#aanmelden" data-soort="founder">{e(t["cta"])}</a>
 </div></header>
 
 <main id="inhoud">
-<section class="hero"><div class="wrap">
-<div class="tekst">
-<span class="label">{e(t["hero_label"])}</span>
-<h1>{e(t["hero_h1"])}</h1>
+<section class="hero">
+<div class="blobs" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+<div class="wrap">
+<div class="hero-tekst">
+<a class="badge" href="#aanmelden" data-soort="founder"><span class="punt"></span>{e(y["badge"])} <span class="pijl">→</span></a>
+<h1>{h1_html}</h1>
 <p class="lead">{e(t["hero_lead"])}</p>
+<div class="knoppen"><a class="btn groot" href="#aanmelden" data-soort="founder">{e(t["cta"])}</a><a class="btn zacht groot" href="#functies">{e(t["cta2"])}</a></div>
 <ul class="chips">{"".join(f"<li>{e(c)}</li>" for c in t["chips"])}</ul>
-<div class="knoppen"><a class="btn" href="#aanmelden" data-soort="founder">{e(t["cta"])}</a><a class="btn licht" href="#functies">{e(t["cta2"])}</a></div>
 </div>
 <div class="podium">
-<img class="foto" src="{p}assets/foto/cover.webp" alt="{e(t["hero_alt"])}" width="1280" height="720" fetchpriority="high">
-<figure class="tab"><div class="scherm"><img src="{p}assets/img/leren-es.webp" alt="{e(x["hero_tab"])}" width="1200" height="833"></div></figure>
-<figure class="tel"><div class="scherm"><img src="{p}assets/img/ouder-home.webp" alt="{e(x["hero_tel"])}" width="600" height="1298"></div></figure>
+<div class="podium-kader"><img class="foto" src="{p}assets/foto/cover.webp" alt="{e(t["hero_alt"])}" width="1280" height="720" fetchpriority="high"></div>
+<figure class="tab zweef1"><div class="scherm"><img src="{p}assets/img/leren-es.webp" alt="{e(x["hero_tab"])}" width="1200" height="833"></div></figure>
+<figure class="tel zweef2"><div class="scherm"><img src="{p}assets/img/ouder-home.webp" alt="{e(x["hero_tel"])}" width="600" height="1298"></div></figure>
+<div class="glas g1 zweef2"><b>{e(zw[0][0])}</b><span>{e(zw[0][1])}</span></div>
+<div class="glas g2 zweef1"><b>{e(zw[1][0])}</b><span>{e(zw[1][1])}</span></div>
 </div>
 </div></section>
 
-<section class="zorgen-sec" id="functies"><div class="wrap">
-<div class="kop"><span class="label">{e(t["zorgen_label"])}</span><h2>{e(t["zorgen_h2"])}</h2></div>
+<section class="sectie" id="functies"><div class="wrap">
+<div class="kop mid reveal"><span class="pill">{e(t["zorgen_label"])}</span><h2>{e(t["zorgen_h2"])}</h2></div>
 <div class="zorgen">{zorgen}</div>
 {anders}
 </div></section>
 
 {"".join(blokken)}
 
-<section class="reis" id="reis"><div class="wrap">
-<div class="kop mid"><span class="label">{e(t["reis_label"])}</span><h2>{e(t["reis_h2"])}</h2></div>
+<section class="sectie reis" id="reis"><div class="wrap">
+<div class="kop mid reveal"><span class="pill">{e(t["reis_label"])}</span><h2>{e(t["reis_h2"])}</h2></div>
 <div class="fasen">{fases}</div>
-<p class="ook"><b>{e(ook_kop)}:</b>{e(ook_rest)}</p>
+<p class="ook reveal"><b>{e(ook_kop)}:</b>{e(ook_rest)}</p>
 </div></section>
 
-<section class="prijzen" id="prijzen"><div class="wrap">
-<div class="kop mid"><span class="label">{e(t["prijs_label"])}</span><h2>{e(t["prijs_h2"])}</h2></div>
+<section class="sectie" id="prijzen"><div class="wrap">
+<div class="kop mid reveal"><span class="pill">{e(t["prijs_label"])}</span><h2>{e(t["prijs_h2"])}</h2></div>
 <div class="plannen">{plannen}</div>
-<p class="gratis">{t["prijs_noot"]}</p>
+<p class="gratis reveal">{t["prijs_noot"]}</p>
 </div></section>
 
-<section class="beloftes-sec"><div class="wrap">
-<div class="kop mid"><h2>{e(t["beloftes_h2"])}</h2></div>
+<section class="sectie kort"><div class="wrap">
+<div class="kop mid reveal"><h2>{e(t["beloftes_h2"])}</h2></div>
 <div class="beloftes">{beloftes}</div>
 </div></section>
 
-<section class="aanmelden" id="aanmelden"><div class="wrap">
+<section class="sectie" id="aanmelden"><div class="wrap">
+<div class="cta-paneel reveal">
+<div class="blobs" aria-hidden="true"><span class="b1"></span><span class="b2"></span></div>
 <div class="intro">
-<span class="label">{e(t["form_label"])}</span>
+<span class="pill licht">{e(t["form_label"])}</span>
 <h2>{e(t["form_h2"])}</h2>
 <p>{e(t["form_p"])}</p>
-<div class="opl"><ul>{punten}</ul></div>
-<figure class="tel"><div class="scherm"><img src="{p}assets/img/abonnement.webp" alt="" width="600" height="1298" loading="lazy"></div></figure>
+<ul class="vinkjes">{punten}</ul>
 </div>
 <form class="wl" id="wachtlijst-form" novalidate>
+<p class="formkop">{e(y["formkop"])}</p>
 <fieldset class="veld"><legend>{e(t["f_soort"])}</legend><div class="keuze">
 <label><input type="radio" name="soort" value="founder" checked><span><b>{e(t["f_founder"])}</b><br><span class="klein">{e(t["f_founder_uitleg"])}</span></span></label>
 <label><input type="radio" name="soort" value="wachtlijst"><span><b>{e(t["f_wacht"])}</b><br><span class="klein">{e(t["f_wacht_uitleg"])}</span></span></label>
@@ -589,16 +635,17 @@ def pagina(lang):
 <div class="veld"><label for="f-kinderen">{e(t["f_kinderen"])}</label><select id="f-kinderen" name="kinderen">{opties(t["f_kinderen_opties"])}</select></div>
 </div>
 <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-<div class="veld vink"><input type="checkbox" id="f-ok" name="toestemming" value="ja" required><label for="f-ok" style="font-weight:400;margin:0">{e(t["f_ok"])}</label></div>
-<button class="btn" type="submit">{e(t["f_knop"])}</button>
+<div class="veld vink"><input type="checkbox" id="f-ok" name="toestemming" value="ja" required><label for="f-ok">{e(t["f_ok"])}</label></div>
+<button class="btn groot" type="submit">{e(t["f_knop"])}</button>
 <div class="melding" id="wachtlijst-melding" role="status" aria-live="polite"></div>
 <p class="klein" style="margin:14px 0 0">{e(t["f_privacy"])}</p>
 </form>
+</div>
 </div></section>
 </main>
 
 <footer><div class="wrap">
-<div><span class="logo" style="display:inline-flex;vertical-align:middle">{LOGO}</span> · www.nestmundo.com · {voettalen}</div>
+<div class="voet-rij"><span class="logo">{LOGO}</span><span>www.nestmundo.com · {voettalen}</span></div>
 <div>{e(t["voet"])}</div>
 <div>© 2026 Nestmundo</div>
 </div></footer>
@@ -606,6 +653,7 @@ def pagina(lang):
 <script type="application/json" id="wachtlijst-teksten">{teksten}</script>
 <script src="{p}assets/config.js"></script>
 <script src="{p}assets/wachtlijst.js"></script>
+<script src="{p}assets/effecten.js"></script>
 </body>
 </html>
 """
