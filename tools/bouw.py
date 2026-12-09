@@ -734,6 +734,7 @@ PRIVACY = {
         nooit=["Gegevens verkopen of delen voor reclame.", "Reclame tonen in de app.", "Je adres vragen of de locatie van je kind bijhouden.",
                "Kinderen laten chatten met mensen die jij niet hebt goedgekeurd.", "Volgcookies op deze website gebruiken."],
         waar="Alle gegevens staan op servers in de Europese Unie.",
+        wie="Nestmundo is een product van Fransieee B.V. (KvK 82467218). Zij is verantwoordelijk voor je gegevens.",
         noot="Nestmundo is in ontwikkeling. Zo bouwen we de app. Bij de start komt er een volledige privacyverklaring.",
     ),
     "en": dict(
@@ -760,6 +761,7 @@ PRIVACY = {
         nooit=["Sell data or share it for advertising.", "Show ads in the app.", "Ask for your address or track your child's location.",
                "Let children chat with people you have not approved.", "Use tracking cookies on this website."],
         waar="All data is stored on servers in the European Union.",
+        wie="Nestmundo is a product of Fransieee B.V. (Dutch Chamber of Commerce 82467218), which is responsible for your data.",
         noot="Nestmundo is in development. This is how we are building the app. A full privacy policy will follow at launch.",
     ),
     "es": dict(
@@ -786,6 +788,7 @@ PRIVACY = {
         nooit=["Vender datos o compartirlos para publicidad.", "Mostrar anuncios en la app.", "Pedir tu dirección o seguir la ubicación de tu hijo.",
                "Dejar que los niños chateen con personas que no has aprobado.", "Usar cookies de seguimiento en esta web."],
         waar="Todos los datos se guardan en servidores de la Unión Europea.",
+        wie="Nestmundo es un producto de Fransieee B.V. (Cámara de Comercio de los Países Bajos 82467218), responsable de tus datos.",
         noot="Nestmundo está en desarrollo. Así estamos construyendo la app. Al lanzarla publicaremos una política de privacidad completa.",
     ),
 }
@@ -841,7 +844,7 @@ def privacy_pagina(lang):
 <section class="sectie kort"><div class="wrap smal">
 <div class="ptabel">{rijen}</div>
 <div class="pblok groen reveal"><h2>{e(v["weg_h"])}</h2><ul class="vinkjes">{weg}</ul></div>
-<div class="pblok reveal"><h2>{e(v["nooit_h"])}</h2><ul class="kruisjes">{nooit}</ul><p class="zacht" style="margin:16px 0 0">{e(v["waar"])}</p></div>
+<div class="pblok reveal"><h2>{e(v["nooit_h"])}</h2><ul class="kruisjes">{nooit}</ul><p class="zacht" style="margin:16px 0 0">{e(v["waar"])} {e(v["wie"])}</p></div>
 <p class="gratis">{e(v["noot"])}</p>
 </div></section>
 </main>
