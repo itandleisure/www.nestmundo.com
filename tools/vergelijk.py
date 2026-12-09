@@ -100,14 +100,21 @@ RIJEN = [
     (dict(nl="Klusjes, zakgeld en beloningen", en="Chores, pocket money and rewards", es="Tareas, paga y recompensas"), {
         "nm": C("j"), "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, False),
-    (dict(nl="Hulp bij het emigreren (prikbord, uitjes, gids)", en="Help with moving abroad (notice board, outings, guide)", es="Ayuda para emigrar (tablón, salidas, guía)"), {
+    (dict(nl="Uitjeskaart: speeltuinen, stranden, restaurants", en="Outings map: playgrounds, beaches, restaurants", es="Mapa de salidas: parques, playas, restaurantes"), {
+        "nm": C("j", "Getipt door andere ouders", "Tips from other parents", "Recomendados por otros padres"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, True),
+    (dict(nl="Hulp bij het emigreren (stappenplan, prikbord, gids)", en="Help with moving abroad (step-by-step plan, notice board, guide)", es="Ayuda para emigrar (plan paso a paso, tablón, guía)"), {
         "nm": C("j"), "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, True),
-    (dict(nl="Hulp voor ouders: vertaalzinnen en zelf leren", en="Help for parents: phrases and learning yourself", es="Ayuda para padres: frases y aprender tú"), {
-        "nm": C("j", "In dezelfde app als de kinderen", "In the same app as the children", "En la misma app que los niños"),
-        "duo": C("d", "Zelf een taal leren, geen vertaalhulp", "Learn a language, no translation help", "Aprender un idioma, sin ayuda para traducir"),
-        "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
-    }, False),
+    (dict(nl="Ouders leren zelf ook mee", en="Parents learn too", es="Los padres también aprenden"), {
+        "nm": C("j", "Iedereen in het gezin, plus vertaalzinnen", "Everyone in the family, plus ready-made phrases", "Toda la familia, más frases listas"),
+        "duo": C("j", "Sterk voor volwassenen, geen vertaalhulp", "Strong for adults, no translation help", "Fuerte para adultos, sin ayuda para traducir"),
+        "squla": C("n", "Alleen voor kinderen", "Children only", "Solo para niños"),
+        "anton": C("n", "Gemaakt voor schoolkinderen", "Made for school children", "Hecha para escolares"),
+        "khan": C("n", "Alleen voor kinderen", "Children only", "Solo para niños"),
+        "fl": C("n"),
+    }, True),
     (dict(nl="Echte taalcoach voor online les", en="Real language coach for online lessons", es="Profesor de idiomas real para clases online"), {
         "nm": C("j", "Extra, apart te boeken", "Extra, booked separately", "Extra, se reserva aparte"),
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
@@ -119,13 +126,28 @@ RIJEN = [
         "anton": C("j", "Plus is optioneel", "Plus is optional", "Plus es opcional"),
         "khan": C("j", "Helemaal gratis", "Completely free", "Totalmente gratis"),
         "fl": C("j"),
-    }, True),
-    (dict(nl="Prijs voor een gezin", en="Price for a family", es="Precio para una familia"), {
+    }, False),
+    (dict(nl="Betaal je per gezin of per kind?", en="Do you pay per family or per child?", es="¿Pagas por familia o por niño?"), {
+        "nm": C("t", "Per gezin: 2 ouders en 3 kinderen", "Per family: 2 parents and 3 children", "Por familia: 2 padres y 3 niños"),
+        "duo": C("t", "Per persoon, of Family tot 6 accounts", "Per person, or Family for up to 6 accounts", "Por persona, o Family hasta 6 cuentas"),
+        "squla": C("t", "Per kind", "Per child", "Por niño"),
+        "anton": C("t", "Gratis; Plus ook als gezinsversie", "Free; Plus also as a family version", "Gratis; Plus también en versión familiar"),
+        "khan": C("t", "Gratis", "Free", "Gratis"), "fl": C("t", "Gratis", "Free", "Gratis"),
+    }, False),
+    (dict(nl="Prijs voor een gezin met 3 kinderen", en="Price for a family with 3 children", es="Precio para una familia con 3 niños"), {
         "nm": C("t", "€40 per jaar of €5 per maand", "€40 a year or €5 a month", "40 € al año o 5 € al mes"),
-        "duo": C("t", "Super ca. €90 per jaar, Family ca. €123 per jaar", "Super approx. €90 a year, Family approx. €123 a year", "Super aprox. 90 € al año, Family aprox. 123 € al año"),
-        "squla": C("t", "Ca. €12 tot €18 per maand", "Approx. €12 to €18 a month", "Aprox. 12 a 18 € al mes"),
-        "anton": C("t", "Gratis; Plus kost een klein bedrag", "Free; Plus costs a small amount", "Gratis; Plus cuesta poco"),
+        "duo": C("t", "Family ca. €123 per jaar", "Family approx. €123 a year", "Family aprox. 123 € al año"),
+        "squla": C("t", "Ca. €370 per jaar", "Approx. €370 a year", "Aprox. 370 € al año"),
+        "anton": C("t", "Gratis", "Free", "Gratis"),
         "khan": C("t", "€0"), "fl": C("t", "€0"),
+    }, True),
+    (dict(nl="Wat zit erin?", en="What is included?", es="¿Qué incluye?"), {
+        "nm": C("t", "Alles: leren, spelletjes, bellen, voorlezen, uitjeskaart en hulp voor ouders. Extra kind €2 per maand", "Everything: learning, games, calls, read-aloud, outings map and help for parents. Extra child €2 a month", "Todo: aprender, juegos, llamadas, cuentos, mapa de salidas y ayuda para padres. Niño extra 2 € al mes"),
+        "duo": C("t", "Family: Super voor iedereen, dus geen reclame en onbeperkt oefenen. Alleen taal leren", "Family: Super for everyone, so no ads and unlimited practice. Language learning only", "Family: Super para todos, sin anuncios y práctica ilimitada. Solo idiomas"),
+        "squla": C("t", "Alle vakken voor één kind, ca. €11 per maand. Elk extra kind €1 per maand korting", "All subjects for one child, approx. €11 a month. Each extra child €1 a month off", "Todas las asignaturas para un niño, aprox. 11 € al mes. Cada niño extra 1 € al mes de descuento"),
+        "anton": C("t", "Alles gratis. Plus voegt offline leren en extra's toe", "Everything free. Plus adds offline learning and extras", "Todo gratis. Plus añade aprender sin conexión y extras"),
+        "khan": C("t", "Alles gratis", "Everything free", "Todo gratis"),
+        "fl": C("t", "Schermtijd, apps goedkeuren en locatie", "Screen time, app approval and location", "Tiempo de pantalla, aprobar apps y ubicación"),
     }, False),
     (dict(nl="Al jaren op de markt, met veel gebruikers", en="Established for years, with many users", es="Años en el mercado, con muchos usuarios"), {
         "nm": C("n", "Nee, we beginnen net", "No, we are just starting", "No, acabamos de empezar"),
@@ -233,21 +255,21 @@ VS_TEKST = {
         "nl": dict(
             lead="Squla is in Nederland dé leerapp voor de basisschool. Nestmundo is gemaakt voor gezinnen die naar het buitenland verhuizen. Hier eerlijk naast elkaar.",
             zij=["Heel veel oefenstof voor groep 1 tot en met 8.", "Alle vakken van de Nederlandse basisschool.", "Al jaren bekend bij Nederlandse ouders en scholen."],
-            wij=["Ook Spaans, op het niveau van de Spaanse school (cursos), met uitleg in twee talen.", "Speeltijd verdienen, filmpjes en spelletjes die jij kiest, en een speeltijdklok per kind.", "Opa en oma bellen en voorlezen, klusjes, en hulp bij het emigreren.", "Eén prijs voor het hele gezin: €40 per jaar."],
+            wij=["Ook Spaans, op het niveau van de Spaanse school (cursos), met uitleg in twee talen.", "Speeltijd verdienen, filmpjes en spelletjes die jij kiest, en een speeltijdklok per kind.", "Opa en oma bellen en voorlezen, klusjes, en hulp bij het emigreren.", "Eén prijs voor het hele gezin, niet per kind: €40 per jaar."],
             kies_zij="Je in Nederland woont en vooral extra wilt oefenen met de Nederlandse schoolstof.",
             kies_wij="Je gaat emigreren of al in het buitenland woont, en je kind de nieuwe taal wil leren zonder de eigen taal te verliezen.",
             samen="Woon je net in het buitenland en wil je de Nederlandse schoolstof heel grondig bijhouden? Dan kan Squla goed naast Nestmundo werken."),
         "en": dict(
             lead="Squla is the leading learning app for Dutch primary schools. Nestmundo is made for families moving abroad. Here they are, side by side.",
             zij=["A huge amount of practice material for years 1 to 8.", "Every subject of the Dutch primary school.", "Well known among Dutch parents and schools for years."],
-            wij=["Spanish too, at the level of Spanish schools (cursos), explained in two languages.", "Earn play time, videos and games you choose, and a play-time clock per child.", "Calls and read-aloud with grandparents, chores, and help with moving abroad.", "One price for the whole family: €40 a year."],
+            wij=["Spanish too, at the level of Spanish schools (cursos), explained in two languages.", "Earn play time, videos and games you choose, and a play-time clock per child.", "Calls and read-aloud with grandparents, chores, and help with moving abroad.", "One price for the whole family, not per child: €40 a year."],
             kies_zij="You live in the Netherlands and mostly want extra practice with Dutch school work.",
             kies_wij="You are moving abroad or already live there, and want your child to learn the new language without losing their own.",
             samen="Just moved abroad and want to keep up very thoroughly with Dutch school work? Then Squla can work well next to Nestmundo."),
         "es": dict(
             lead="Squla es la app de aprendizaje de referencia para la primaria en los Países Bajos. Nestmundo está hecha para familias que se mudan al extranjero. Aquí van lado a lado.",
             zij=["Muchísimos ejercicios para los grupos 1 a 8.", "Todas las asignaturas de la primaria neerlandesa.", "Conocida desde hace años por padres y colegios neerlandeses."],
-            wij=["También español, al nivel del colegio español (cursos), con explicaciones en dos idiomas.", "Ganar tiempo de juego, vídeos y juegos que eliges tú, y un reloj de juego por niño.", "Llamadas y cuentos con los abuelos, tareas y ayuda para emigrar.", "Un solo precio para toda la familia: 40 € al año."],
+            wij=["También español, al nivel del colegio español (cursos), con explicaciones en dos idiomas.", "Ganar tiempo de juego, vídeos y juegos que eliges tú, y un reloj de juego por niño.", "Llamadas y cuentos con los abuelos, tareas y ayuda para emigrar.", "Un solo precio para toda la familia, no por niño: 40 € al año."],
             kies_zij="Vives en los Países Bajos y sobre todo quieres practicar el temario escolar neerlandés.",
             kies_wij="Vas a emigrar o ya vives fuera, y quieres que tu hijo aprenda el nuevo idioma sin perder el suyo.",
             samen="¿Acabas de mudarte al extranjero y quieres seguir muy a fondo el temario neerlandés? Entonces Squla puede ir bien junto a Nestmundo."),
