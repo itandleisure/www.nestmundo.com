@@ -332,3 +332,4 @@ table.vt{width:100%;border-collapse:separate;border-spacing:0;font-size:.95rem}
 .okaart .tag{display:inline-block;font-size:.75rem;font-weight:800;color:#fff;background:var(--verloop);padding:4px 12px;border-radius:999px;margin-bottom:12px}
 @media(max-width:860px){.okaarten{grid-template-columns:1fr}}
 .vt tr.groep th{position:static;background:#fbf6f1;color:var(--terra2);font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:12px 16px}
+.vt-gepland{background:#ece9fb;color:#5b4fc4}
