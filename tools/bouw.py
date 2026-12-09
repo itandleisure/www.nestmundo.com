@@ -87,13 +87,14 @@ T["nl"] = dict(
            ("Jaar 1 en 2", "De taal blijft groeien, nieuwe vrienden, opa en oma op bezoek. Belastingaangifte in twee landen op een rij.")],
     ook="Ook als je niet verhuist werkt Nestmundo voor elk gezin: spelletjes zonder reclame, zelf bepalen wat je kind ziet, leren voor speeltijd en bellen met opa en oma. De verhuishulp zet je alleen aan als je emigreert.",
     prijs_label="Wat het kost", prijs_h2="Eén abonnement per gezin, alles erin",
+    prijs_sub="Eén gezin is 2 ouders en 3 kinderen. Elk abonnement hieronder geldt voor het hele gezin, niet per persoon. Opa en oma tellen niet mee.",
     plannen=[
-        dict(naam="Per jaar", prijs="€40", per="/jaar", tekst="2 ouders en 3 kinderen, alles erin. Komt neer op €3,33 per maand.", uit=False),
-        dict(naam="Founder-gezin", prijs="€25", per="/jaar", tekst="Voor de eerste 250 gezinnen: €89 voor de eerste 3 jaar, daarna altijd €25 per jaar. Plus een jaar cadeau voor een bevriend gezin, en meestemmen over nieuwe functies.", uit=True, tag="Eerste 250 gezinnen"),
-        dict(naam="Per maand", prijs="€5", per="/maand", tekst="Maandelijks opzegbaar.", uit=False),
+        dict(naam="Per jaar", prijs="€40", per="/jaar", tekst="Voor het hele gezin. Komt neer op €3,33 per maand.", uit=False),
+        dict(naam="Founder-gezin", prijs="€25", per="/jaar", tekst="Voor het hele gezin, alleen voor de eerste 250 gezinnen: €89 voor de eerste 3 jaar, daarna altijd €25 per jaar. Plus een jaar cadeau voor een bevriend gezin, en meestemmen over nieuwe functies.", uit=True, tag="Eerste 250 gezinnen"),
+        dict(naam="Per maand", prijs="€5", per="/maand", tekst="Voor het hele gezin. Maandelijks opzegbaar.", uit=False),
     ],
     plan_knop="Aanmelden", plan_knop_founder="Word founder-gezin",
-    prijs_noot="<strong>Eerst 14 dagen alles gratis, zonder creditcard.</strong> Extra kind €10 per jaar. Opa en oma tellen niet mee. Videobellen zit erbij. Prijzen onder voorbehoud.",
+    prijs_noot="<strong>Eerst 14 dagen alles gratis, zonder creditcard.</strong> Extra kind: €10 per jaar of €2 per maand. Videobellen zit erbij, tot 10 uur video per maand; daarboven gaat het gesprek door met alleen geluid. Alle prijzen zijn inclusief btw en onder voorbehoud.",
     beloftes_h2="Onze beloftes",
     beloftes=[("Zo weinig mogelijk gegevens", "Je e-mailadres, en je mobiele nummer alleen als je dat zelf invult. Geen adres."),
               ("Geen reclame van ons", "Nestmundo toont nooit reclame en heeft geen aankopen in de app."),
@@ -198,13 +199,14 @@ T["en"] = dict(
            ("Years 1 and 2", "The language keeps growing, new friends, grandparents visiting. Taxes in two countries explained.")],
     ook="Not moving? Nestmundo works for every family: games without ads, control over what your child sees, learning for play time and calls with grandparents. You only switch on the moving guide if you emigrate.",
     prijs_label="Pricing", prijs_h2="One subscription per family, everything included",
+    prijs_sub="A family is 2 parents and 3 children. Each plan below covers the whole family, not one person. Grandparents are free.",
     plannen=[
-        dict(naam="Yearly", prijs="€40", per="/year", tekst="2 parents and 3 children, everything included. That is €3.33 a month.", uit=False),
-        dict(naam="Founder family", prijs="€25", per="/year", tekst="For the first 250 families: €89 for the first 3 years, then €25 a year forever. Plus a free year for a friend's family, and a vote on new features.", uit=True, tag="First 250 families"),
-        dict(naam="Monthly", prijs="€5", per="/month", tekst="Cancel any month.", uit=False),
+        dict(naam="Yearly", prijs="€40", per="/year", tekst="For the whole family. That is €3.33 a month.", uit=False),
+        dict(naam="Founder family", prijs="€25", per="/year", tekst="For the whole family, only for the first 250 families: €89 for the first 3 years, then €25 a year forever. Plus a free year for a friend's family, and a vote on new features.", uit=True, tag="First 250 families"),
+        dict(naam="Monthly", prijs="€5", per="/month", tekst="For the whole family. Cancel any month.", uit=False),
     ],
     plan_knop="Sign up", plan_knop_founder="Become a founder family",
-    prijs_noot="<strong>Try everything free for 14 days, no credit card.</strong> Extra child €10 a year. Grandparents are free. Video calls included. Prices subject to change.",
+    prijs_noot="<strong>Try everything free for 14 days, no credit card.</strong> Extra child: €10 a year or €2 a month. Video calls included, up to 10 hours of video a month; beyond that the call continues with audio only. All prices include VAT and are subject to change.",
     beloftes_h2="Our promises",
     beloftes=[("As little data as possible", "Your email address, and your phone number only if you add it. No address."),
               ("No ads from us", "Nestmundo never shows ads and has no in-app purchases."),
@@ -309,13 +311,14 @@ T["es"] = dict(
            ("Años 1 y 2", "El idioma sigue creciendo, nuevos amigos, los abuelos de visita. Impuestos en dos países, explicados.")],
     ook="¿No os mudáis? Nestmundo sirve para cualquier familia: juegos sin anuncios, control sobre lo que ve tu hijo, aprender para ganar tiempo de juego y llamadas con los abuelos. La guía de mudanza solo se activa si emigras.",
     prijs_label="Precios", prijs_h2="Una suscripción por familia, todo incluido",
+    prijs_sub="Una familia son 2 padres y 3 hijos. Cada plan cubre a toda la familia, no a una persona. Los abuelos no cuentan.",
     plannen=[
-        dict(naam="Anual", prijs="€40", per="/año", tekst="2 padres y 3 hijos, todo incluido. Son €3,33 al mes.", uit=False),
-        dict(naam="Familia fundadora", prijs="€25", per="/año", tekst="Para las primeras 250 familias: €89 los primeros 3 años, después siempre €25 al año. Además, un año gratis para una familia amiga y voto sobre nuevas funciones.", uit=True, tag="Primeras 250 familias"),
-        dict(naam="Mensual", prijs="€5", per="/mes", tekst="Cancela cuando quieras.", uit=False),
+        dict(naam="Anual", prijs="€40", per="/año", tekst="Para toda la familia. Son €3,33 al mes.", uit=False),
+        dict(naam="Familia fundadora", prijs="€25", per="/año", tekst="Para toda la familia, solo para las primeras 250 familias: €89 los primeros 3 años, después siempre €25 al año. Además, un año gratis para una familia amiga y voto sobre nuevas funciones.", uit=True, tag="Primeras 250 familias"),
+        dict(naam="Mensual", prijs="€5", per="/mes", tekst="Para toda la familia. Cancela cuando quieras.", uit=False),
     ],
     plan_knop="Apúntate", plan_knop_founder="Sé familia fundadora",
-    prijs_noot="<strong>Prueba todo gratis durante 14 días, sin tarjeta.</strong> Hijo adicional €10 al año. Los abuelos no cuentan. Videollamadas incluidas. Precios sujetos a cambios.",
+    prijs_noot="<strong>Prueba todo gratis durante 14 días, sin tarjeta.</strong> Hijo adicional: €10 al año o €2 al mes. Videollamadas incluidas, hasta 10 horas de vídeo al mes; después la llamada sigue solo con audio. Todos los precios incluyen IVA y están sujetos a cambios.",
     beloftes_h2="Nuestras promesas",
     beloftes=[("Los mínimos datos posibles", "Tu correo, y tu móvil solo si lo añades tú. Sin dirección."),
               ("Sin anuncios nuestros", "Nestmundo nunca muestra anuncios ni tiene compras en la app."),
@@ -643,7 +646,7 @@ def pagina(lang):
 </div></section>
 
 <section class="sectie" id="prijzen"><div class="wrap">
-<div class="kop mid reveal"><span class="pill">{e(t["prijs_label"])}</span><h2>{e(t["prijs_h2"])}</h2></div>
+<div class="kop mid reveal"><span class="pill">{e(t["prijs_label"])}</span><h2>{e(t["prijs_h2"])}</h2><p class="zacht" style="font-size:1.1rem;margin:0">{e(t["prijs_sub"])}</p></div>
 <div class="plannen">{plannen}</div>
 <p class="gratis reveal">{t["prijs_noot"]}</p>
 </div></section>
