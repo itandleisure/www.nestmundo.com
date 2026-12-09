@@ -76,7 +76,7 @@ RIJEN = [
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, True),
     (dict(nl="Nederlandse schoolstof bijhouden (groep 1 t/m 8)", en="Keeping up with Dutch school work (years 1 to 8)", es="Seguir el temario escolar neerlandés (grupos 1 a 8)"), {
-        "nm": C("d", "Woordjes en rekenen op niveau; meer vakken gepland", "Words and maths at their level; more subjects planned", "Palabras y matemáticas a su nivel; más asignaturas previstas"),
+        "nm": C("d", "Taal, rekenen, aardrijkskunde, topografie, geschiedenis en natuur; spelling en lezen gepland", "Language, maths, geography, topography, history and nature; spelling and reading planned", "Lengua, matemáticas, geografía, topografía, historia y naturaleza; ortografía y lectura previstas"),
         "duo": C("n"),
         "squla": C("j", "Heel uitgebreid, alle vakken", "Very complete, all subjects", "Muy completo, todas las asignaturas"),
         "anton": C("n", "Duits leerplan", "German curriculum", "Temario alemán"),
@@ -132,7 +132,7 @@ RIJEN = [
         "fl": C("n", "", "", ""),
     }, False),
     (dict(nl="Aardrijkskunde en topografie", en="Geography and topography", es="Geografía y topografía"), {
-        "nm": C("p", "Van je oude en je nieuwe land", "Of your old and your new country", "De tu país de origen y del nuevo"),
+        "nm": C("j", "Per groep, met offline kaarten", "Per school year, with offline maps", "Por curso, con mapas sin conexión"),
         "duo": C("n", "", "", ""),
         "squla": C("j", "", "", ""),
         "anton": C("d", "Duits leerplan", "German curriculum", "Temario alemán"),
@@ -140,7 +140,7 @@ RIJEN = [
         "fl": C("n", "", "", ""),
     }, False),
     (dict(nl="Geschiedenis", en="History", es="Historia"), {
-        "nm": C("n", "", "", ""),
+        "nm": C("j", "Per groep, van groep 1-2 tot 7-8", "Per school year, from age 4 to 12", "Por curso, de 4 a 12 años"),
         "duo": C("n", "", "", ""),
         "squla": C("j", "", "", ""),
         "anton": C("d", "Duits leerplan", "German curriculum", "Temario alemán"),
@@ -148,7 +148,7 @@ RIJEN = [
         "fl": C("n", "", "", ""),
     }, False),
     (dict(nl="Natuur en techniek", en="Nature and technology", es="Naturaleza y tecnología"), {
-        "nm": C("n", "", "", ""),
+        "nm": C("j", "Per groep, van groep 1-2 tot 7-8", "Per school year, from age 4 to 12", "Por curso, de 4 a 12 años"),
         "duo": C("n", "", "", ""),
         "squla": C("j", "", "", ""),
         "anton": C("d", "Duits leerplan", "German curriculum", "Temario alemán"),
