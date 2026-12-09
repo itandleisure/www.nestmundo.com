@@ -19,6 +19,7 @@ def C(code, nl="", en="", es=""):
 
 # Elke rij: (label per taal, cellen per kolom). Rijen met thuis=True staan ook op de homepage.
 RIJEN = [
+    ("groep", dict(nl="Voor wie en wat kost het", en="Who it is for and what it costs", es="Para quién es y cuánto cuesta")),
     (dict(nl="Gemaakt voor", en="Made for", es="Pensada para"), {
         "nm": C("t", "Gezinnen die emigreren, met jonge kinderen", "Families moving abroad with young children", "Familias que emigran con niños pequeños"),
         "duo": C("t", "Tieners en volwassenen die een taal leren", "Teens and adults learning a language", "Adolescentes y adultos que aprenden un idioma"),
@@ -26,106 +27,6 @@ RIJEN = [
         "anton": C("t", "Schoolkinderen, vooral in Duitsland, Oostenrijk en Zwitserland", "School children, mainly in Germany, Austria and Switzerland", "Escolares, sobre todo en Alemania, Austria y Suiza"),
         "khan": C("t", "Kinderen van 2 tot 8 jaar, Engelstalig", "Children aged 2 to 8, in English", "Niños de 2 a 8 años, en inglés"),
         "fl": C("t", "Ouders die schermtijd en apps beheren", "Parents managing screen time and apps", "Padres que gestionan tiempo de pantalla y apps"),
-    }, False),
-    (dict(nl="Een nieuwe taal leren", en="Learning a new language", es="Aprender un idioma nuevo"), {
-        "nm": C("j", "Spaans en Nederlands, voor kinderen", "Spanish and Dutch, for children", "Español y neerlandés, para niños"),
-        "duo": C("j", "Veel talen, sterke methode", "Many languages, strong method", "Muchos idiomas, método sólido"),
-        "squla": C("d", "Engels, geen Spaans", "English, no Spanish", "Inglés, sin español"),
-        "anton": C("d", "Vooral Duits, ook als tweede taal", "Mainly German, also as a second language", "Sobre todo alemán, también como segunda lengua"),
-        "khan": C("d", "Engels lezen en schrijven", "English reading and writing", "Leer y escribir en inglés"),
-        "fl": C("n"),
-    }, True),
-    (dict(nl="Nederlandse schoolstof bijhouden (groep 1 t/m 8)", en="Keeping up with Dutch school work (years 1 to 8)", es="Seguir el temario escolar neerlandés (grupos 1 a 8)"), {
-        "nm": C("j", "Taal en rekenen op niveau", "Language and maths at their level", "Lengua y matemáticas a su nivel"),
-        "duo": C("n"),
-        "squla": C("j", "Heel uitgebreid, alle vakken", "Very complete, all subjects", "Muy completo, todas las asignaturas"),
-        "anton": C("n", "Duits leerplan", "German curriculum", "Temario alemán"),
-        "khan": C("n"), "fl": C("n"),
-    }, False),
-    (dict(nl="Spaanse schoolstof (cursos)", en="Spanish school level (cursos)", es="Nivel escolar español (cursos)"), {
-        "nm": C("j", "Met uitleg in twee talen", "Explained in two languages", "Con explicaciones en dos idiomas"),
-        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
-    }, True),
-    (dict(nl="Hoeveelheid lesstof", en="Amount of learning content", es="Cantidad de contenido"), {
-        "nm": C("d", "Kleiner, groeit elke maand", "Smaller, growing every month", "Menos, crece cada mes"),
-        "duo": C("j", "Zeer veel", "A lot", "Muchísimo"),
-        "squla": C("j", "Zeer veel", "A lot", "Muchísimo"),
-        "anton": C("j", "Zeer veel", "A lot", "Muchísimo"),
-        "khan": C("j", "Veel", "Plenty", "Mucho"),
-        "fl": C("-"),
-    }, True),
-    (dict(nl="Leren levert speeltijd op", en="Learning earns play time", es="Aprender da tiempo de juego"), {
-        "nm": C("j", "Vol stickerboek geeft echte speeltijd", "A full sticker book unlocks real play time", "Un álbum lleno da tiempo de juego real"),
-        "duo": C("n"),
-        "squla": C("d", "Beloningen en spelletjes in de app", "Rewards and games inside the app", "Premios y juegos dentro de la app"),
-        "anton": C("d", "Munten voor spelletjes in de app", "Coins for games inside the app", "Monedas para juegos dentro de la app"),
-        "khan": C("n"), "fl": C("n"),
-    }, True),
-    (dict(nl="Jij kiest de YouTube-kanalen", en="You choose the YouTube channels", es="Tú eliges los canales de YouTube"), {
-        "nm": C("j", "Per kind, zonder zoekbalk", "Per child, no search bar", "Por niño, sin buscador"),
-        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"),
-        "fl": C("d", "Via het toezicht van YouTube zelf", "Through YouTube's own supervision", "Con la supervisión de YouTube"),
-    }, False),
-    (dict(nl="Schermtijd en andere apps op het hele toestel", en="Screen time and other apps on the whole device", es="Tiempo de pantalla y otras apps en todo el dispositivo"), {
-        "nm": C("d", "Binnen Nestmundo; op Android als vast startscherm", "Inside Nestmundo; on Android as a locked home screen", "Dentro de Nestmundo; en Android como pantalla de inicio fija"),
-        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"),
-        "fl": C("j", "Daar is het voor gemaakt", "That is what it is built for", "Está hecha para eso"),
-    }, False),
-    (dict(nl="Spelletjes om gewoon te spelen", en="Games just for fun", es="Juegos solo para divertirse"), {
-        "nm": C("j", "Ruim 60, ook gewoon voor de lol", "Over 60, also just for fun", "Más de 60, también solo por diversión"),
-        "duo": C("n", "Alles draait om leren", "Everything is about learning", "Todo gira en torno a aprender"),
-        "squla": C("d", "Kleine spelletjes als beloning", "Small games as a reward", "Pequeños juegos como premio"),
-        "anton": C("d", "Mini-games met verdiende munten", "Mini-games with earned coins", "Minijuegos con monedas ganadas"),
-        "khan": C("n", "Leeractiviteiten, geen losse spelletjes", "Learning activities, no separate games", "Actividades de aprendizaje, no juegos aparte"),
-        "fl": C("-"),
-    }, False),
-    (dict(nl="Zonder reclame", en="No ads", es="Sin anuncios"), {
-        "nm": C("j"),
-        "duo": C("d", "Gratis versie heeft reclame, betaalde niet", "Free version has ads, paid does not", "La versión gratis tiene anuncios, la de pago no"),
-        "squla": C("j", "Betaald abonnement", "Paid subscription", "Suscripción de pago"),
-        "anton": C("j", "Ook de gratis versie", "Even the free version", "También la versión gratis"),
-        "khan": C("j", "Helemaal gratis, zonder reclame", "Completely free, no ads", "Totalmente gratis, sin anuncios"),
-        "fl": C("-"),
-    }, True),
-    (dict(nl="Videobellen met opa en oma", en="Video calls with grandparents", es="Videollamadas con los abuelos"), {
-        "nm": C("j", "En tegelijk samen spelen", "And play together during the call", "Y jugar juntos a la vez"),
-        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
-    }, True),
-    (dict(nl="Opa en oma lezen voor met hun eigen stem", en="Grandparents read aloud in their own voice", es="Los abuelos leen en voz alta con su propia voz"), {
-        "nm": C("j", "Via een link in WhatsApp", "Through a WhatsApp link", "Con un enlace de WhatsApp"),
-        "duo": C("n"), "squla": C("n"), "anton": C("n"),
-        "khan": C("n", "Wel voorleesboeken, niet in eigen stem", "Has read-along books, not in a family voice", "Tiene libros narrados, no con voz de la familia"),
-        "fl": C("n"),
-    }, True),
-    (dict(nl="Klusjes, zakgeld en beloningen", en="Chores, pocket money and rewards", es="Tareas, paga y recompensas"), {
-        "nm": C("j"), "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
-    }, False),
-    (dict(nl="Uitjeskaart: speeltuinen, stranden, restaurants", en="Outings map: playgrounds, beaches, restaurants", es="Mapa de salidas: parques, playas, restaurantes"), {
-        "nm": C("j", "Getipt door andere ouders", "Tips from other parents", "Recomendados por otros padres"),
-        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
-    }, True),
-    (dict(nl="Hulp bij het emigreren (stappenplan, prikbord, gids)", en="Help with moving abroad (step-by-step plan, notice board, guide)", es="Ayuda para emigrar (plan paso a paso, tablón, guía)"), {
-        "nm": C("j"), "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
-    }, True),
-    (dict(nl="Ouders leren zelf ook mee", en="Parents learn too", es="Los padres también aprenden"), {
-        "nm": C("j", "Iedereen in het gezin, plus vertaalzinnen", "Everyone in the family, plus ready-made phrases", "Toda la familia, más frases listas"),
-        "duo": C("j", "Sterk voor volwassenen, geen vertaalhulp", "Strong for adults, no translation help", "Fuerte para adultos, sin ayuda para traducir"),
-        "squla": C("n", "Alleen voor kinderen", "Children only", "Solo para niños"),
-        "anton": C("n", "Gemaakt voor schoolkinderen", "Made for school children", "Hecha para escolares"),
-        "khan": C("n", "Alleen voor kinderen", "Children only", "Solo para niños"),
-        "fl": C("n"),
-    }, True),
-    (dict(nl="Echte taalcoach voor online les", en="Real language coach for online lessons", es="Profesor de idiomas real para clases online"), {
-        "nm": C("j", "Extra, apart te boeken", "Extra, booked separately", "Extra, se reserva aparte"),
-        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
-    }, False),
-    (dict(nl="Gratis te gebruiken", en="Free to use", es="Gratis"), {
-        "nm": C("n", "14 dagen gratis proberen", "14-day free trial", "14 días de prueba gratis"),
-        "duo": C("j", "Basis gratis, met reclame", "Basic version free, with ads", "Versión básica gratis, con anuncios"),
-        "squla": C("n", "Gratis proefperiode", "Free trial", "Prueba gratuita"),
-        "anton": C("j", "Plus is optioneel", "Plus is optional", "Plus es opcional"),
-        "khan": C("j", "Helemaal gratis", "Completely free", "Totalmente gratis"),
-        "fl": C("j"),
     }, False),
     (dict(nl="Betaal je per gezin of per kind?", en="Do you pay per family or per child?", es="¿Pagas por familia o por niño?"), {
         "nm": C("t", "Per gezin: 2 ouders en 3 kinderen", "Per family: 2 parents and 3 children", "Por familia: 2 padres y 3 niños"),
@@ -149,9 +50,171 @@ RIJEN = [
         "khan": C("t", "Alles gratis", "Everything free", "Todo gratis"),
         "fl": C("t", "Schermtijd, apps goedkeuren en locatie", "Screen time, app approval and location", "Tiempo de pantalla, aprobar apps y ubicación"),
     }, False),
+    (dict(nl="Gratis te gebruiken", en="Free to use", es="Gratis"), {
+        "nm": C("n", "14 dagen gratis proberen", "14-day free trial", "14 días de prueba gratis"),
+        "duo": C("j", "Basis gratis, met reclame", "Basic version free, with ads", "Versión básica gratis, con anuncios"),
+        "squla": C("n", "Gratis proefperiode", "Free trial", "Prueba gratuita"),
+        "anton": C("j", "Plus is optioneel", "Plus is optional", "Plus es opcional"),
+        "khan": C("j", "Helemaal gratis", "Completely free", "Totalmente gratis"),
+        "fl": C("j"),
+    }, False),
     (dict(nl="Al jaren op de markt, met veel gebruikers", en="Established for years, with many users", es="Años en el mercado, con muchos usuarios"), {
         "nm": C("n", "Nee, we beginnen net", "No, we are just starting", "No, acabamos de empezar"),
         "duo": C("j"), "squla": C("j"), "anton": C("j"), "khan": C("j"), "fl": C("j"),
+    }, False),
+    ("groep", dict(nl="Leren voor kinderen", en="Learning for children", es="Aprender para niños")),
+    (dict(nl="Een nieuwe taal leren", en="Learning a new language", es="Aprender un idioma nuevo"), {
+        "nm": C("j", "Spaans en Nederlands, voor kinderen", "Spanish and Dutch, for children", "Español y neerlandés, para niños"),
+        "duo": C("j", "Veel talen, sterke methode", "Many languages, strong method", "Muchos idiomas, método sólido"),
+        "squla": C("d", "Engels, geen Spaans", "English, no Spanish", "Inglés, sin español"),
+        "anton": C("d", "Vooral Duits, ook als tweede taal", "Mainly German, also as a second language", "Sobre todo alemán, también como segunda lengua"),
+        "khan": C("d", "Engels lezen en schrijven", "English reading and writing", "Leer y escribir en inglés"),
+        "fl": C("n"),
+    }, True),
+    (dict(nl="Spaanse schoolstof (cursos)", en="Spanish school level (cursos)", es="Nivel escolar español (cursos)"), {
+        "nm": C("j", "Met uitleg in twee talen", "Explained in two languages", "Con explicaciones en dos idiomas"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, True),
+    (dict(nl="Nederlandse schoolstof bijhouden (groep 1 t/m 8)", en="Keeping up with Dutch school work (years 1 to 8)", es="Seguir el temario escolar neerlandés (grupos 1 a 8)"), {
+        "nm": C("j", "Taal en rekenen op niveau", "Language and maths at their level", "Lengua y matemáticas a su nivel"),
+        "duo": C("n"),
+        "squla": C("j", "Heel uitgebreid, alle vakken", "Very complete, all subjects", "Muy completo, todas las asignaturas"),
+        "anton": C("n", "Duits leerplan", "German curriculum", "Temario alemán"),
+        "khan": C("n"), "fl": C("n"),
+    }, False),
+    (dict(nl="Rekenen op schoolniveau", en="Maths at school level", es="Matemáticas a nivel escolar"), {
+        "nm": C("j", "Op het niveau van groep en curso", "At the level of the Dutch and Spanish school year", "Al nivel del grupo neerlandés y del curso español"),
+        "duo": C("d", "Losse rekencursus", "Separate maths course", "Curso de matemáticas aparte"),
+        "squla": C("j"), "anton": C("j"), "khan": C("j"), "fl": C("n"),
+    }, False),
+    (dict(nl="Aardrijkskunde van je oude en nieuwe land", en="Geography of your old and new country", es="Geografía de tu país de origen y del nuevo"), {
+        "nm": C("j", "Nederland en Spanje", "The Netherlands and Spain", "Países Bajos y España"),
+        "duo": C("n"),
+        "squla": C("d", "Topografie van Nederland", "Dutch topography", "Topografía de los Países Bajos"),
+        "anton": C("d", "Volgens het Duitse leerplan", "Following the German curriculum", "Según el temario alemán"),
+        "khan": C("n"), "fl": C("n"),
+    }, False),
+    (dict(nl="Uitleg in twee talen, ook voorgelezen", en="Explanations in two languages, also read aloud", es="Explicaciones en dos idiomas, también leídas"), {
+        "nm": C("j", "", "", ""),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, False),
+    (dict(nl="Hoeveelheid lesstof", en="Amount of learning content", es="Cantidad de contenido"), {
+        "nm": C("d", "Kleiner, groeit elke maand", "Smaller, growing every month", "Menos, crece cada mes"),
+        "duo": C("j", "Zeer veel", "A lot", "Muchísimo"),
+        "squla": C("j", "Zeer veel", "A lot", "Muchísimo"),
+        "anton": C("j", "Zeer veel", "A lot", "Muchísimo"),
+        "khan": C("j", "Veel", "Plenty", "Mucho"),
+        "fl": C("-"),
+    }, True),
+    (dict(nl="Leren levert speeltijd op", en="Learning earns play time", es="Aprender da tiempo de juego"), {
+        "nm": C("j", "Vol stickerboek geeft echte speeltijd", "A full sticker book unlocks real play time", "Un álbum lleno da tiempo de juego real"),
+        "duo": C("n"),
+        "squla": C("d", "Beloningen en spelletjes in de app", "Rewards and games inside the app", "Premios y juegos dentro de la app"),
+        "anton": C("d", "Munten voor spelletjes in de app", "Coins for games inside the app", "Monedas para juegos dentro de la app"),
+        "khan": C("n"), "fl": C("n"),
+    }, True),
+    ("groep", dict(nl="Voorlezen en luisterboeken", en="Read-aloud and audiobooks", es="Cuentos y audiolibros")),
+    (dict(nl="Prentenboeken met eigen verhalen, voorgelezen", en="Picture books with our own stories, read aloud", es="Libros ilustrados con historias propias, leídos en voz alta"), {
+        "nm": C("j", "Nieuwe verhalen, gemaakt door ons", "New stories, made by us", "Historias nuevas, hechas por nosotros"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"),
+        "khan": C("j", "Veel voorleesboeken, Engelstalig", "Many read-along books, in English", "Muchos libros narrados, en inglés"),
+        "fl": C("n"),
+    }, False),
+    (dict(nl="Opa en oma lezen voor met hun eigen stem", en="Grandparents read aloud in their own voice", es="Los abuelos leen en voz alta con su propia voz"), {
+        "nm": C("j", "Via een link in WhatsApp", "Through a WhatsApp link", "Con un enlace de WhatsApp"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"),
+        "khan": C("n", "Wel voorleesboeken, niet in eigen stem", "Has read-along books, not in a family voice", "Tiene libros narrados, no con voz de la familia"),
+        "fl": C("n"),
+    }, True),
+    (dict(nl="Opnames bewaren als geluidsbestand", en="Keep recordings as an audio file", es="Guardar las grabaciones como archivo de audio"), {
+        "nm": C("j", "Om voor altijd te houden", "To keep forever", "Para siempre"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, False),
+    ("groep", dict(nl="Familie op afstand", en="Family far away", es="La familia a distancia")),
+    (dict(nl="Videobellen met opa en oma", en="Video calls with grandparents", es="Videollamadas con los abuelos"), {
+        "nm": C("j", "En tegelijk samen spelen", "And play together during the call", "Y jugar juntos a la vez"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, True),
+    (dict(nl="Opa en oma doen mee zonder account of wachtwoord", en="Grandparents join without an account or password", es="Los abuelos participan sin cuenta ni contraseña"), {
+        "nm": C("j", "Via WhatsApp, e-mail, sms of QR-code", "Via WhatsApp, email, text or QR code", "Por WhatsApp, email, SMS o código QR"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, False),
+    (dict(nl="Opa en oma zien wat de kleinkinderen leren", en="Grandparents see what the grandchildren learn", es="Los abuelos ven lo que aprenden los nietos"), {
+        "nm": C("j", "En sturen een duim: knap!", "And send a thumbs-up", "Y envían un pulgar arriba"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, False),
+    ("groep", dict(nl="Spelen en schermtijd", en="Play and screen time", es="Juego y tiempo de pantalla")),
+    (dict(nl="Spelletjes om gewoon te spelen", en="Games just for fun", es="Juegos solo para divertirse"), {
+        "nm": C("j", "Ruim 60, ook gewoon voor de lol", "Over 60, also just for fun", "Más de 60, también solo por diversión"),
+        "duo": C("n", "Alles draait om leren", "Everything is about learning", "Todo gira en torno a aprender"),
+        "squla": C("d", "Kleine spelletjes als beloning", "Small games as a reward", "Pequeños juegos como premio"),
+        "anton": C("d", "Mini-games met verdiende munten", "Mini-games with earned coins", "Minijuegos con monedas ganadas"),
+        "khan": C("n", "Leeractiviteiten, geen losse spelletjes", "Learning activities, no separate games", "Actividades de aprendizaje, no juegos aparte"),
+        "fl": C("-"),
+    }, False),
+    (dict(nl="Zonder reclame", en="No ads", es="Sin anuncios"), {
+        "nm": C("j"),
+        "duo": C("d", "Gratis versie heeft reclame, betaalde niet", "Free version has ads, paid does not", "La versión gratis tiene anuncios, la de pago no"),
+        "squla": C("j", "Betaald abonnement", "Paid subscription", "Suscripción de pago"),
+        "anton": C("j", "Ook de gratis versie", "Even the free version", "También la versión gratis"),
+        "khan": C("j", "Helemaal gratis, zonder reclame", "Completely free, no ads", "Totalmente gratis, sin anuncios"),
+        "fl": C("-"),
+    }, True),
+    (dict(nl="Jij kiest de YouTube-kanalen", en="You choose the YouTube channels", es="Tú eliges los canales de YouTube"), {
+        "nm": C("j", "Per kind, zonder zoekbalk", "Per child, no search bar", "Por niño, sin buscador"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"),
+        "fl": C("d", "Via het toezicht van YouTube zelf", "Through YouTube's own supervision", "Con la supervisión de YouTube"),
+    }, False),
+    (dict(nl="Speeltijdklok per kind en per onderdeel", en="Play-time clock per child and per activity", es="Reloj de juego por niño y por actividad"), {
+        "nm": C("j", "Bijvoorbeeld filmpjes 30 minuten per dag", "For example videos 30 minutes a day", "Por ejemplo vídeos 30 minutos al día"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"),
+        "fl": C("j", "Per app op het toestel", "Per app on the device", "Por app en el dispositivo"),
+    }, False),
+    (dict(nl="Schermtijd en andere apps op het hele toestel", en="Screen time and other apps on the whole device", es="Tiempo de pantalla y otras apps en todo el dispositivo"), {
+        "nm": C("d", "Binnen Nestmundo; op Android als vast startscherm", "Inside Nestmundo; on Android as a locked home screen", "Dentro de Nestmundo; en Android como pantalla de inicio fija"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"),
+        "fl": C("j", "Daar is het voor gemaakt", "That is what it is built for", "Está hecha para eso"),
+    }, False),
+    ("groep", dict(nl="Structuur thuis", en="Routine at home", es="Rutina en casa")),
+    (dict(nl="Klusjes, zakgeld en beloningen", en="Chores, pocket money and rewards", es="Tareas, paga y recompensas"), {
+        "nm": C("j"), "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, False),
+    (dict(nl="Klusjes met plaatjes, ook voor wie nog niet leest", en="Picture chores, also for children who can't read yet", es="Tareas con dibujos, también para quien aún no lee"), {
+        "nm": C("j", "", "", ""),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, False),
+    ("groep", dict(nl="Hulp bij het emigreren", en="Help with moving abroad", es="Ayuda para emigrar")),
+    (dict(nl="Stappenplan op een tijdlijn", en="Step-by-step plan on a timeline", es="Plan paso a paso en una línea de tiempo"), {
+        "nm": C("j", "Van uitschrijven tot inschrijven in je nieuwe land", "From deregistering to registering in your new country", "Desde darte de baja hasta empadronarte en tu nuevo país"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, True),
+    (dict(nl="Vertaalzinnen voor huisarts, school en gemeente", en="Phrases for the doctor, school and town hall", es="Frases para el médico, el colegio y el ayuntamiento"), {
+        "nm": C("j", "In twee talen, ook voorgelezen", "In two languages, also read aloud", "En dos idiomas, también leídas"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, False),
+    (dict(nl="Ouders leren zelf ook mee", en="Parents learn too", es="Los padres también aprenden"), {
+        "nm": C("j", "Iedereen in het gezin, plus vertaalzinnen", "Everyone in the family, plus ready-made phrases", "Toda la familia, más frases listas"),
+        "duo": C("j", "Sterk voor volwassenen, geen vertaalhulp", "Strong for adults, no translation help", "Fuerte para adultos, sin ayuda para traducir"),
+        "squla": C("n", "Alleen voor kinderen", "Children only", "Solo para niños"),
+        "anton": C("n", "Gemaakt voor schoolkinderen", "Made for school children", "Hecha para escolares"),
+        "khan": C("n", "Alleen voor kinderen", "Children only", "Solo para niños"),
+        "fl": C("n"),
+    }, True),
+    (dict(nl="Echte taalcoach voor online les", en="Real language coach for online lessons", es="Profesor de idiomas real para clases online"), {
+        "nm": C("j", "Extra, apart te boeken", "Extra, booked separately", "Extra, se reserva aparte"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, False),
+    (dict(nl="Uitjeskaart: speeltuinen, stranden, restaurants", en="Outings map: playgrounds, beaches, restaurants", es="Mapa de salidas: parques, playas, restaurantes"), {
+        "nm": C("j", "Getipt door andere ouders", "Tips from other parents", "Recomendados por otros padres"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, True),
+    (dict(nl="Prikbord per regio", en="Notice board per region", es="Tablón por región"), {
+        "nm": C("j", "Hulpvraag, tip, samen iets doen, spullen te geef", "Ask for help, share a tip, meet up, give things away", "Pedir ayuda, dar un consejo, quedar, regalar cosas"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, False),
+    (dict(nl="Gids met aanbevolen bedrijven", en="Guide to recommended businesses", es="Guía de empresas recomendadas"), {
+        "nm": C("j", "Gestorías, artsen, makelaars; nooit te koop", "Gestorías, doctors, estate agents; never for sale", "Gestorías, médicos, inmobiliarias; nunca a la venta"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, False),
 ]
 
@@ -320,7 +383,12 @@ def bouw(g):
         v = TEKST[lang]
         kop = "".join(f'<th scope="col"{" class=wij" if k == "nm" else ""}>{e(NAMEN[k])}</th>' for k in kolommen)
         rijen = ""
-        for lab, cellen, thuis in RIJEN:
+        for lab, cellen, *rest in RIJEN:
+            if lab == "groep":
+                if not alleen_thuis:
+                    rijen += f'<tr class="groep"><th colspan="{len(kolommen) + 1}" scope="rowgroup">{e(cellen[lang])}</th></tr>'
+                continue
+            thuis = rest[0]
             if alleen_thuis and not thuis:
                 continue
             rijen += (f'<tr><th scope="row">{e(lab[lang])}</th>'
