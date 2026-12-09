@@ -29,7 +29,10 @@ T["nl"] = dict(
         ("Elke dertig seconden een reclame, en dan: koop 500 diamanten.", "Ruim 60 spelletjes zonder reclame en zonder aankopen."),
         ("Opa en oma missen alles.", "Videobellen, samen spelen en voorlezen, zonder wachtwoord."),
         ("We kennen hier nog niemand.", "Prikbord, uitjes en een gids van aanbevolen bedrijven."),
-        ("Wat moet ik nu weer regelen?", "Een stappenplan op een tijdlijn, van uitschrijven tot NIE-nummer."),
+        ("Wat moet ik nu weer regelen?", "Een stappenplan op een tijdlijn, van uitschrijven tot inschrijven in je nieuwe land."),
+        ("Ik versta zelf de huisarts niet.", "Vertaalzinnen voor de huisarts, de school en de gemeente, ook voorgelezen."),
+        ("Ik wil de taal ook zelf leren.", "Lessen voor ouders in dezelfde app, en een taalcoach als je wilt."),
+        ("Straks spreekt mijn kind geen Nederlands meer.", "De eigen taal blijven oefenen op schoolniveau, ook in het buitenland."),
     ],
     feats=[
         dict(label="Grip op wat je kind ziet", h="Jij bepaalt wat je kind ziet, en hoe lang",
@@ -82,7 +85,7 @@ T["nl"] = dict(
     ],
     cijfers=[("60+", "spelletjes"), ("0", "reclames"), ("0", "aankopen in de app"), ("100%", "offline speelbaar")],
     reis_label="De hele reis", reis_h2="Eén app voor het hele gezin, van het eerste plan tot twee jaar na aankomst",
-    fases=[("Voor vertrek", "Verhuisgids met tijdlijn: regio kiezen, NIE-nummer, school aanmelden, uitschrijven bij de gemeente. De kinderen beginnen alvast met Spaans."),
+    fases=[("Voor vertrek", "Verhuisgids met tijdlijn: land en regio kiezen, verblijfspapieren (zoals het NIE-nummer in Spanje), school aanmelden, uitschrijven bij de gemeente. De kinderen beginnen alvast met de nieuwe taal."),
            ("De eerste maanden", "Empadronamiento, huisarts en bank. De uitjeskaart en de eerste koffieafspraak met andere gezinnen."),
            ("Jaar 1 en 2", "De taal blijft groeien, nieuwe vrienden, opa en oma op bezoek. Belastingaangifte in twee landen op een rij.")],
     ook="Ook als je niet verhuist werkt Nestmundo voor elk gezin: spelletjes zonder reclame, zelf bepalen wat je kind ziet, leren voor speeltijd en bellen met opa en oma. De verhuishulp zet je alleen aan als je emigreert.",
@@ -94,7 +97,7 @@ T["nl"] = dict(
         dict(naam="Per maand", prijs="€5", per="/maand", tekst="Voor het hele gezin. Maandelijks opzegbaar.", uit=False),
     ],
     plan_knop="Aanmelden", plan_knop_founder="Word founder-gezin",
-    prijs_noot="<strong>Eerst 14 dagen alles gratis, zonder creditcard.</strong> Extra kind: €10 per jaar of €2 per maand. Videobellen zit erbij, tot 10 uur video per maand; daarboven gaat het gesprek door met alleen geluid. Alle prijzen zijn inclusief btw en onder voorbehoud.",
+    prijs_noot="<strong>Eerst 14 dagen alles gratis, je betaalt niets vooraf.</strong> Extra kind: €10 per jaar of €2 per maand. Videobellen zit erbij, tot 10 uur video per maand; daarboven gaat het gesprek door met alleen geluid. Alle prijzen zijn inclusief btw en onder voorbehoud.",
     beloftes_h2="Onze beloftes",
     beloftes=[("Zo weinig mogelijk gegevens", "Je e-mailadres, en je mobiele nummer alleen als je dat zelf invult. Geen adres."),
               ("Geen reclame van ons", "Nestmundo toont nooit reclame en heeft geen aankopen in de app."),
@@ -108,10 +111,10 @@ T["nl"] = dict(
     f_founder="Founder-gezin", f_founder_uitleg="Ik wil een van de eerste 250 zijn",
     f_wacht="Wachtlijst", f_wacht_uitleg="Laat me weten wanneer het kan",
     f_voornaam="Voornaam (mag leeg)", f_email="E-mailadres",
-    f_plan="Wanneer verhuizen jullie?",
-    f_plan_opties=[("", "Kies…"), ("binnen-6-maanden", "Binnen 6 maanden"), ("6-12-maanden", "Over 6 tot 12 maanden"), ("later", "Later"), ("al-verhuisd", "We wonen er al"), ("niet-verhuizen", "We verhuizen niet, maar willen de app wel")],
-    f_regio="Welke regio? (mag leeg)",
-    f_regio_opties=[("", "Weet ik nog niet"), ("Costa Blanca", "Costa Blanca"), ("Costa del Sol", "Costa del Sol en Axarquía"), ("Murcia", "Murcia en Costa Cálida"), ("Valencia", "Valencia"), ("Canarische Eilanden", "Canarische Eilanden"), ("Catalonië en Balearen", "Catalonië en Balearen"), ("Anders", "Ergens anders")],
+    f_plan="Wat past bij jullie?",
+    f_plan_opties=[("", "Kies…"), ("binnen-6-maanden", "We verhuizen binnen 6 maanden"), ("6-12-maanden", "We verhuizen over 6 tot 12 maanden"), ("later", "We verhuizen later"), ("al-verhuisd", "We wonen al in het buitenland"), ("niet-verhuizen", "We verhuizen niet, maar willen de app wel")],
+    f_regio="Welk land? (mag leeg)",
+    f_regio_opties=[("", "Weet ik nog niet"), ("Spanje", "Spanje"), ("Portugal", "Portugal"), ("Frankrijk", "Frankrijk"), ("Duitsland", "Duitsland"), ("Italië", "Italië"), ("Nederland", "Nederland"), ("België", "België"), ("Anders", "Ander land")],
     f_kinderen="Aantal kinderen", f_kinderen_opties=[("", "Kies…"), ("1", "1"), ("2", "2"), ("3", "3"), ("4", "4 of meer"), ("0", "Geen")],
     f_ok="Ja, Nestmundo mag me mailen over de start. Afmelden kan altijd.",
     f_knop="Aanmelden",
@@ -141,7 +144,10 @@ T["en"] = dict(
         ("An ad every thirty seconds, then: buy 500 diamonds.", "Over 60 games without ads and without purchases."),
         ("Grandma and grandpa miss everything.", "Video calls, playing together and bedtime stories, no password needed."),
         ("We don't know anyone here yet.", "Notice board, outings and a guide to recommended businesses."),
-        ("What do I need to sort out next?", "A step-by-step plan on a timeline."),
+        ("What do I need to sort out next?", "A step-by-step plan on a timeline, from deregistering to registering in your new country."),
+        ("I can't even understand the doctor myself.", 'Ready-made phrases for the doctor, the school and the town hall, also read aloud.'),
+        ("I want to learn the language too.", "Lessons for parents in the same app, and a language coach if you like."),
+        ("Soon my child won't speak our own language anymore.", 'Keep practising your own language at school level, even abroad.'),
     ],
     feats=[
         dict(label="Control over what your child sees", h="You decide what your child sees, and for how long",
@@ -194,7 +200,7 @@ T["en"] = dict(
     ],
     cijfers=[("60+", "games"), ("0", "ads"), ("0", "in-app purchases"), ("100%", "playable offline")],
     reis_label="The whole journey", reis_h2="One app for the whole family, from the first plan to two years after arrival",
-    fases=[("Before you leave", "A moving guide on a timeline: choose a region, NIE number, school registration. The children start with Spanish."),
+    fases=[("Before you leave", "A moving guide on a timeline: choose a country and region, residence papers (such as the NIE number in Spain), school registration. The children start with the new language."),
            ("The first months", "Town hall registration, GP and bank. The outings map and the first coffee with other families."),
            ("Years 1 and 2", "The language keeps growing, new friends, grandparents visiting. Taxes in two countries explained.")],
     ook="Not moving? Nestmundo works for every family: games without ads, control over what your child sees, learning for play time and calls with grandparents. You only switch on the moving guide if you emigrate.",
@@ -206,7 +212,7 @@ T["en"] = dict(
         dict(naam="Monthly", prijs="€5", per="/month", tekst="For the whole family. Cancel any month.", uit=False),
     ],
     plan_knop="Sign up", plan_knop_founder="Become a founder family",
-    prijs_noot="<strong>Try everything free for 14 days, no credit card.</strong> Extra child: €10 a year or €2 a month. Video calls included, up to 10 hours of video a month; beyond that the call continues with audio only. All prices include VAT and are subject to change.",
+    prijs_noot="<strong>Try everything free for 14 days, nothing to pay up front.</strong> Extra child: €10 a year or €2 a month. Video calls included, up to 10 hours of video a month; beyond that the call continues with audio only. All prices include VAT and are subject to change.",
     beloftes_h2="Our promises",
     beloftes=[("As little data as possible", "Your email address, and your phone number only if you add it. No address."),
               ("No ads from us", "Nestmundo never shows ads and has no in-app purchases."),
@@ -220,10 +226,10 @@ T["en"] = dict(
     f_founder="Founder family", f_founder_uitleg="I want to be one of the first 250",
     f_wacht="Waiting list", f_wacht_uitleg="Let me know when it's ready",
     f_voornaam="First name (optional)", f_email="Email address",
-    f_plan="When are you moving?",
-    f_plan_opties=[("", "Choose…"), ("binnen-6-maanden", "Within 6 months"), ("6-12-maanden", "In 6 to 12 months"), ("later", "Later"), ("al-verhuisd", "We already live there"), ("niet-verhuizen", "We're not moving, but want the app")],
-    f_regio="Which region? (optional)",
-    f_regio_opties=[("", "Not sure yet"), ("Costa Blanca", "Costa Blanca"), ("Costa del Sol", "Costa del Sol and Axarquía"), ("Murcia", "Murcia and Costa Cálida"), ("Valencia", "Valencia"), ("Canarische Eilanden", "Canary Islands"), ("Catalonië en Balearen", "Catalonia and Balearic Islands"), ("Anders", "Somewhere else")],
+    f_plan="What fits your family?",
+    f_plan_opties=[("", "Choose…"), ("binnen-6-maanden", "Moving within 6 months"), ("6-12-maanden", "Moving in 6 to 12 months"), ("later", "Moving later"), ("al-verhuisd", "We already live abroad"), ("niet-verhuizen", "We're not moving, but want the app")],
+    f_regio="Which country? (optional)",
+    f_regio_opties=[("", "Not sure yet"), ("Spanje", "Spain"), ("Portugal", "Portugal"), ("Frankrijk", "France"), ("Duitsland", "Germany"), ("Italië", "Italy"), ("Nederland", "Netherlands"), ("België", "Belgium"), ("Anders", "Another country")],
     f_kinderen="Number of children", f_kinderen_opties=[("", "Choose…"), ("1", "1"), ("2", "2"), ("3", "3"), ("4", "4 or more"), ("0", "None")],
     f_ok="Yes, Nestmundo may email me about the launch. I can unsubscribe at any time.",
     f_knop="Sign up",
@@ -253,7 +259,10 @@ T["es"] = dict(
         ("Un anuncio cada treinta segundos y luego: compra 500 diamantes.", "Más de 60 juegos sin anuncios ni compras."),
         ("Los abuelos se lo pierden todo.", "Videollamadas, juegos y cuentos leídos, sin contraseña."),
         ("Aquí todavía no conocemos a nadie.", "Tablón de anuncios, salidas y una guía de empresas recomendadas."),
-        ("¿Qué tengo que hacer ahora?", "Un plan paso a paso en una línea de tiempo."),
+        ("¿Qué tengo que hacer ahora?", "Un plan paso a paso en una línea de tiempo, desde darte de baja hasta empadronarte en tu nuevo país."),
+        ("Ni yo entiendo al médico.", "Frases listas para el médico, el colegio y el ayuntamiento, también leídas en voz alta."),
+        ("Yo también quiero aprender el idioma.", "Lecciones para padres en la misma app, y un profesor de idiomas si quieres."),
+        ("Mi hijo va a dejar de hablar nuestro idioma.", "Seguir practicando el idioma propio a nivel escolar, también en el extranjero."),
     ],
     feats=[
         dict(label="Control sobre lo que ve tu hijo", h="Tú decides qué ve tu hijo, y durante cuánto tiempo",
@@ -306,7 +315,7 @@ T["es"] = dict(
     ],
     cijfers=[("60+", "juegos"), ("0", "anuncios"), ("0", "compras en la app"), ("100%", "juego sin conexión")],
     reis_label="Todo el viaje", reis_h2="Una app para toda la familia, desde el primer plan hasta dos años después de llegar",
-    fases=[("Antes de irse", "Guía de mudanza con línea de tiempo: elegir región, NIE, inscripción escolar. Los niños empiezan con el español."),
+    fases=[("Antes de irse", "Guía de mudanza con línea de tiempo: elegir país y región, papeles de residencia (como el NIE en España), inscripción escolar. Los niños empiezan con el nuevo idioma."),
            ("Los primeros meses", "Empadronamiento, médico de cabecera y banco. El mapa de salidas y el primer café con otras familias."),
            ("Años 1 y 2", "El idioma sigue creciendo, nuevos amigos, los abuelos de visita. Impuestos en dos países, explicados.")],
     ook="¿No os mudáis? Nestmundo sirve para cualquier familia: juegos sin anuncios, control sobre lo que ve tu hijo, aprender para ganar tiempo de juego y llamadas con los abuelos. La guía de mudanza solo se activa si emigras.",
@@ -318,7 +327,7 @@ T["es"] = dict(
         dict(naam="Mensual", prijs="€5", per="/mes", tekst="Para toda la familia. Cancela cuando quieras.", uit=False),
     ],
     plan_knop="Apúntate", plan_knop_founder="Sé familia fundadora",
-    prijs_noot="<strong>Prueba todo gratis durante 14 días, sin tarjeta.</strong> Hijo adicional: €10 al año o €2 al mes. Videollamadas incluidas, hasta 10 horas de vídeo al mes; después la llamada sigue solo con audio. Todos los precios incluyen IVA y están sujetos a cambios.",
+    prijs_noot="<strong>Prueba todo gratis durante 14 días, sin pagar nada por adelantado.</strong> Hijo adicional: €10 al año o €2 al mes. Videollamadas incluidas, hasta 10 horas de vídeo al mes; después la llamada sigue solo con audio. Todos los precios incluyen IVA y están sujetos a cambios.",
     beloftes_h2="Nuestras promesas",
     beloftes=[("Los mínimos datos posibles", "Tu correo, y tu móvil solo si lo añades tú. Sin dirección."),
               ("Sin anuncios nuestros", "Nestmundo nunca muestra anuncios ni tiene compras en la app."),
@@ -332,10 +341,10 @@ T["es"] = dict(
     f_founder="Familia fundadora", f_founder_uitleg="Quiero ser una de las primeras 250",
     f_wacht="Lista de espera", f_wacht_uitleg="Avísame cuando esté lista",
     f_voornaam="Nombre (opcional)", f_email="Correo electrónico",
-    f_plan="¿Cuándo os mudáis?",
-    f_plan_opties=[("", "Elige…"), ("binnen-6-maanden", "En menos de 6 meses"), ("6-12-maanden", "En 6 a 12 meses"), ("later", "Más adelante"), ("al-verhuisd", "Ya vivimos allí"), ("niet-verhuizen", "No nos mudamos, pero queremos la app")],
-    f_regio="¿Qué región? (opcional)",
-    f_regio_opties=[("", "Aún no lo sé"), ("Costa Blanca", "Costa Blanca"), ("Costa del Sol", "Costa del Sol y Axarquía"), ("Murcia", "Murcia y Costa Cálida"), ("Valencia", "Valencia"), ("Canarische Eilanden", "Islas Canarias"), ("Catalonië en Balearen", "Cataluña y Baleares"), ("Anders", "En otro sitio")],
+    f_plan="¿Cuál es vuestra situación?",
+    f_plan_opties=[("", "Elige…"), ("binnen-6-maanden", "Nos mudamos en menos de 6 meses"), ("6-12-maanden", "Nos mudamos en 6 a 12 meses"), ("later", "Nos mudamos más adelante"), ("al-verhuisd", "Ya vivimos en el extranjero"), ("niet-verhuizen", "No nos mudamos, pero queremos la app")],
+    f_regio="¿Qué país? (opcional)",
+    f_regio_opties=[("", "Aún no lo sé"), ("Spanje", "España"), ("Portugal", "Portugal"), ("Frankrijk", "Francia"), ("Duitsland", "Alemania"), ("Italië", "Italia"), ("Nederland", "Países Bajos"), ("België", "Bélgica"), ("Anders", "Otro país")],
     f_kinderen="Número de hijos", f_kinderen_opties=[("", "Elige…"), ("1", "1"), ("2", "2"), ("3", "3"), ("4", "4 o más"), ("0", "Ninguno")],
     f_ok="Sí, Nestmundo puede escribirme sobre el lanzamiento. Puedo darme de baja cuando quiera.",
     f_knop="Apuntarme",
@@ -368,7 +377,7 @@ EXTRA = {
              "kaart-lijst": "De uitjeskaart", "prikbord": "Het prikbord in je regio", "chat-vertaald": "Chat, automatisch vertaald",
              "klusjes": "Klusjes met plaatjes", "klusjes-feest": "Feestje na goedkeuring"},
         anders=("Waarom Nestmundo anders is", [("Kinderen centraal", "Andere apps helpen ouders met papierwerk. Wij het hele gezin."),
-                                              ("In het Nederlands", "Van uitschrijven bij de gemeente tot de Spaanse school."),
+                                              ("In het Nederlands", "Van uitschrijven bij de gemeente tot de school in je nieuwe land."),
                                               ("Twee jaar lang", "Ook het eerste en tweede jaar, als het echte wennen begint.")]),
         hero_tel="Het ouderscherm van Nestmundo", hero_tab="Rekenen met uitleg in twee talen",
     ),
@@ -388,7 +397,7 @@ EXTRA = {
              "kaart-lijst": "The outings map", "prikbord": "Your regional notice board", "chat-vertaald": "Chat, translated automatically",
              "klusjes": "Chores with pictures", "klusjes-feest": "A party after approval"},
         anders=("Why Nestmundo is different", [("Children first", "Other apps help parents with paperwork. We help the whole family."),
-                                               ("In Dutch", "From deregistering at the town hall to the Spanish school."),
+                                               ("In Dutch", "From deregistering at the town hall to the school in your new country."),
                                                ("For two years", "Including the first and second year, when settling in really starts.")]),
         hero_tel="The Nestmundo parent screen", hero_tab="Maths explained in two languages",
     ),
@@ -408,7 +417,7 @@ EXTRA = {
              "kaart-lijst": "El mapa de salidas", "prikbord": "El tablón de tu región", "chat-vertaald": "Chat traducido automáticamente",
              "klusjes": "Tareas con imágenes", "klusjes-feest": "Fiesta tras la aprobación"},
         anders=("Por qué Nestmundo es diferente", [("Los niños primero", "Otras apps ayudan a los padres con el papeleo. Nosotros, a toda la familia."),
-                                                   ("En neerlandés", "Desde darse de baja en el ayuntamiento hasta el colegio español."),
+                                                   ("En neerlandés", "Desde darse de baja en el ayuntamiento hasta el colegio en tu nuevo país."),
                                                    ("Durante dos años", "También el primer y segundo año, cuando empieza la adaptación de verdad.")]),
         hero_tel="La pantalla para padres de Nestmundo", hero_tab="Matemáticas en dos idiomas",
     ),
@@ -425,7 +434,7 @@ BEELD = [
     dict(foto="klusjes", pos="center 65%", schermen=[("klusjes", "tab"), ("klusjes-feest", "tab")]),
 ]
 
-ZORG_ANKERS = ["onderwerp-2", "onderwerp-0", "onderwerp-1", "onderwerp-3", "onderwerp-5", "reis"]
+ZORG_ANKERS = ["onderwerp-2", "onderwerp-0", "onderwerp-1", "onderwerp-3", "onderwerp-5", "reis", "ouders", "ouders", "onderwerp-2"]
 
 # Logo: N met nestje, groen vogeltje en wereldbol, plus woordmerk (versie voor donkere achtergrond).
 # Alle logobestanden staan in logo/.
@@ -508,6 +517,67 @@ def voorlees_visual(m):
             f'<span class="afspelen" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></div>'
             f'<div class="golf" aria-hidden="true">{golf}</div><div class="tijd"><span>1:24</span><span>4:12</span></div></div></div>'
             f'<div class="labels"><span>{ico_link}{e(m["link"])}</span><span>{ico_slot}{e(m["prive"])}</span><span>{ico_down}{e(m["bewaar"])}</span></div></div>')
+
+
+# Betaalmethodes: op de website of in de app
+BETAAL = {
+    "nl": dict(h="Betalen zoals jij gewend bent",
+               p="Je betaalt straks op de website of gewoon in de app, met de betaalmethode die je kent. Wij zien je bank- of kaartgegevens nooit; dat regelt een erkende betaalpartij.",
+               opties=["iDEAL | Wero", "Bizum", "Tikkie", "Creditcard", "App Store", "Google Play"]),
+    "en": dict(h="Pay the way you are used to",
+               p="Soon you can pay on the website or right in the app, with the method you already use. We never see your bank or card details; a licensed payment provider handles that.",
+               opties=["iDEAL | Wero", "Bizum", "Tikkie", "Credit card", "App Store", "Google Play"]),
+    "es": dict(h="Paga como estás acostumbrado",
+               p="Pronto podrás pagar en la web o dentro de la app, con el método que ya usas. Nunca vemos tus datos bancarios ni de tarjeta; de eso se encarga un proveedor de pagos autorizado.",
+               opties=["iDEAL | Wero", "Bizum", "Tikkie", "Tarjeta", "App Store", "Google Play"]),
+}
+
+
+def betaal_blok(lang):
+    b = BETAAL[lang]
+    chips = "".join(f"<li>{e(o)}</li>" for o in b["opties"])
+    return (f'<div class="betaal reveal"><div><h3>{e(b["h"])}</h3><p class="zacht">{e(b["p"])}</p></div>'
+            f'<ul class="betaal-chips">{chips}</ul></div>')
+
+
+# Ook voor ouders: vertaalhulp, zelf leren en (extra) taalcoaches
+OUDERS = {
+    "nl": dict(label="Ook voor ouders", h2="En jij? Jij moet ook wennen.",
+               p="Nestmundo is er niet alleen voor de kinderen. Ook jij staat ineens bij de huisarts, op het schoolplein of aan het loket in een taal die je nog niet goed spreekt.",
+               kaarten=[("Vertaalhulp op zak", "Kant-en-klare zinnen voor de huisarts, de school, de gemeente en de buren. In twee talen en ook voorgelezen, zodat je weet hoe je het uitspreekt.", ""),
+                        ("Zelf de taal leren", "Lessen voor ouders in dezelfde app, op je eigen tempo. We bouwen dit uit tot een compleet lespakket, naast dat van de kinderen.", ""),
+                        ("Een taalcoach erbij", "Wil je sneller? Boek een echte taalcoach voor online lessen, voor je kind of voor jezelf. Een losse les of een pakket, gewoon te betalen in de app.", "Extra, apart te boeken")],
+               samen="Alles hangt samen: wat je kind leert zie je terug in de app, en als jij dat goed vindt kijkt de taalcoach mee waar je kind staat."),
+    "en": dict(label="For parents too", h2="And you? You need to settle in too.",
+               p="Nestmundo is not just for the children. You too suddenly find yourself at the doctor's, at the school gate or at the counter in a language you don't speak well yet.",
+               kaarten=[("Translation help in your pocket", "Ready-made phrases for the doctor, the school, the town hall and the neighbours. In two languages and read aloud, so you know how to say them.", ""),
+                        ("Learn the language yourself", "Lessons for parents in the same app, at your own pace. We are growing this into a full course, next to the children's.", ""),
+                        ("Add a language coach", "Want to go faster? Book a real language coach for online lessons, for your child or for yourself. A single lesson or a package, paid right in the app.", "Extra, booked separately")],
+               samen="It all fits together: you see what your child learns in the app and, if you agree, the language coach can see where your child is."),
+    "es": dict(label="También para los padres", h2="¿Y tú? Tú también tienes que adaptarte.",
+               p="Nestmundo no es solo para los niños. Tú también te ves de repente en el médico, en la puerta del colegio o en una ventanilla, en un idioma que aún no dominas.",
+               kaarten=[("Ayuda para traducir en el bolsillo", "Frases listas para el médico, el colegio, el ayuntamiento y los vecinos. En dos idiomas y leídas en voz alta, para que sepas cómo se dicen.", ""),
+                        ("Aprende tú también el idioma", "Lecciones para padres en la misma app, a tu ritmo. Lo estamos ampliando hasta un curso completo, junto al de los niños.", ""),
+                        ("Un profesor de idiomas", "¿Quieres ir más rápido? Reserva un profesor de idiomas real para clases online, para tu hijo o para ti. Una clase suelta o un paquete, que pagas en la app.", "Extra, se reserva aparte")],
+               samen="Todo encaja: ves en la app lo que aprende tu hijo y, si te parece bien, el profesor puede ver en qué punto está."),
+}
+
+
+def ouders_blok(lang):
+    o = OUDERS[lang]
+    kaarten = "".join(
+        f'<div class="okaart reveal{" extra" if tag else ""}" style="--d:{i * 80}ms">'
+        + (f'<span class="tag">{e(tag)}</span>' if tag else "")
+        + f'<h3>{e(h)}</h3><p class="zacht">{e(p)}</p></div>'
+        for i, (h, p, tag) in enumerate(o["kaarten"]))
+    return (f'<section class="sectie" id="ouders"><div class="wrap">'
+            f'<div class="kop mid reveal"><span class="pill">{e(o["label"])}</span><h2>{e(o["h2"])}</h2>'
+            f'<p class="zacht" style="font-size:1.1rem;margin:0">{e(o["p"])}</p></div>'
+            f'<div class="okaarten">{kaarten}</div><p class="ook reveal">{e(o["samen"])}</p></div></section>')
+
+
+import vergelijk
+VERGELIJK_PAGINAS, VTABEL = None, None
 
 
 def pagina(lang):
@@ -606,7 +676,7 @@ def pagina(lang):
 <a class="skip" href="#inhoud">{e(m[0])}</a>
 <header class="top"><div class="balk">
 <a class="logo" href="{p}{TAALPAD[lang] or './'}">{LOGO_LICHT}</a>
-<nav class="menu"><a href="#functies">{e(m[0])}</a><a href="#prijzen">{e(m[1])}</a><a href="#aanmelden">{e(m[2])}</a></nav>
+<nav class="menu"><a href="#functies">{e(m[0])}</a><a href="#prijzen">{e(m[1])}</a><a href="{p}{vergelijk.MAP[lang]}">{e(vergelijk.TEKST[lang]["menu"])}</a><a href="#aanmelden">{e(m[2])}</a></nav>
 <div class="talen">{talen}</div>
 <a class="btn klein-btn" href="#aanmelden" data-soort="founder">{e(t["cta"])}</a>
 </div></header>
@@ -639,15 +709,20 @@ def pagina(lang):
 
 {"".join(blokken)}
 
+{ouders_blok(lang)}
+
 <section class="sectie reis" id="reis"><div class="wrap">
 <div class="kop mid reveal"><span class="pill">{e(t["reis_label"])}</span><h2>{e(t["reis_h2"])}</h2></div>
 <div class="fasen">{fases}</div>
 <p class="ook reveal"><b>{e(ook_kop)}:</b>{e(ook_rest)}</p>
 </div></section>
 
+{vergelijk.thuis_blok(globals(), lang, p, VTABEL)}
+
 <section class="sectie" id="prijzen"><div class="wrap">
 <div class="kop mid reveal"><span class="pill">{e(t["prijs_label"])}</span><h2>{e(t["prijs_h2"])}</h2><p class="zacht" style="font-size:1.1rem;margin:0">{e(t["prijs_sub"])}</p></div>
 <div class="plannen">{plannen}</div>
+{betaal_blok(lang)}
 <p class="gratis reveal">{t["prijs_noot"]}</p>
 </div></section>
 
@@ -858,6 +933,13 @@ def privacy_pagina(lang):
 </html>
 """
 
+
+VERGELIJK_PAGINAS, VTABEL = vergelijk.bouw(globals())
+for pad, inhoud in VERGELIJK_PAGINAS.items():
+    uit = ROOT / pad
+    uit.parent.mkdir(parents=True, exist_ok=True)
+    uit.write_text(inhoud, encoding="utf-8")
+    print("geschreven:", pad)
 
 for lang in ("nl", "en", "es"):
     uit = ROOT / TAALPAD[lang] / "index.html"

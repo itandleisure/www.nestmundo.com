@@ -1,0 +1,441 @@
+# Vergelijkingspagina's: Nestmundo eerlijk naast andere apps.
+# Alleen namen van andere apps, geen logo's of huisstijl.
+# Wordt aangeroepen vanuit bouw.py met diens globals (e, T, LOGO, ...).
+
+KOLOMMEN = ["nm", "duo", "squla", "anton", "khan", "fl"]
+NAMEN = {"nm": "Nestmundo", "duo": "Duolingo", "squla": "Squla", "anton": "ANTON",
+         "khan": "Khan Academy Kids", "fl": "Google Family Link"}
+
+# Map per taal; vs-pagina's staan eronder (bv. vergelijken/duolingo/)
+MAP = {"nl": "vergelijken/", "en": "en/compare/", "es": "es/comparar/"}
+VS = ["duo", "squla", "anton"]
+VS_SLUG = {"duo": "duolingo", "squla": "squla", "anton": "anton"}
+
+
+def C(code, nl="", en="", es=""):
+    """code: j (ja), d (deels), n (nee), - (niet van toepassing), t (alleen tekst)"""
+    return (code, {"nl": nl, "en": en, "es": es})
+
+
+# Elke rij: (label per taal, cellen per kolom). Rijen met thuis=True staan ook op de homepage.
+RIJEN = [
+    (dict(nl="Gemaakt voor", en="Made for", es="Pensada para"), {
+        "nm": C("t", "Gezinnen die emigreren, met jonge kinderen", "Families moving abroad with young children", "Familias que emigran con niños pequeños"),
+        "duo": C("t", "Tieners en volwassenen die een taal leren", "Teens and adults learning a language", "Adolescentes y adultos que aprenden un idioma"),
+        "squla": C("t", "Basisschoolkinderen in Nederland", "Primary school children in the Netherlands", "Niños de primaria en los Países Bajos"),
+        "anton": C("t", "Schoolkinderen, vooral in Duitsland, Oostenrijk en Zwitserland", "School children, mainly in Germany, Austria and Switzerland", "Escolares, sobre todo en Alemania, Austria y Suiza"),
+        "khan": C("t", "Kinderen van 2 tot 8 jaar, Engelstalig", "Children aged 2 to 8, in English", "Niños de 2 a 8 años, en inglés"),
+        "fl": C("t", "Ouders die schermtijd en apps beheren", "Parents managing screen time and apps", "Padres que gestionan tiempo de pantalla y apps"),
+    }, False),
+    (dict(nl="Een nieuwe taal leren", en="Learning a new language", es="Aprender un idioma nuevo"), {
+        "nm": C("j", "Spaans en Nederlands, voor kinderen", "Spanish and Dutch, for children", "Español y neerlandés, para niños"),
+        "duo": C("j", "Veel talen, sterke methode", "Many languages, strong method", "Muchos idiomas, método sólido"),
+        "squla": C("d", "Engels, geen Spaans", "English, no Spanish", "Inglés, sin español"),
+        "anton": C("d", "Vooral Duits, ook als tweede taal", "Mainly German, also as a second language", "Sobre todo alemán, también como segunda lengua"),
+        "khan": C("d", "Engels lezen en schrijven", "English reading and writing", "Leer y escribir en inglés"),
+        "fl": C("n"),
+    }, True),
+    (dict(nl="Nederlandse schoolstof bijhouden (groep 1 t/m 8)", en="Keeping up with Dutch school work (years 1 to 8)", es="Seguir el temario escolar neerlandés (grupos 1 a 8)"), {
+        "nm": C("j", "Taal en rekenen op niveau", "Language and maths at their level", "Lengua y matemáticas a su nivel"),
+        "duo": C("n"),
+        "squla": C("j", "Heel uitgebreid, alle vakken", "Very complete, all subjects", "Muy completo, todas las asignaturas"),
+        "anton": C("n", "Duits leerplan", "German curriculum", "Temario alemán"),
+        "khan": C("n"), "fl": C("n"),
+    }, False),
+    (dict(nl="Spaanse schoolstof (cursos)", en="Spanish school level (cursos)", es="Nivel escolar español (cursos)"), {
+        "nm": C("j", "Met uitleg in twee talen", "Explained in two languages", "Con explicaciones en dos idiomas"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, True),
+    (dict(nl="Hoeveelheid lesstof", en="Amount of learning content", es="Cantidad de contenido"), {
+        "nm": C("d", "Kleiner, groeit elke maand", "Smaller, growing every month", "Menos, crece cada mes"),
+        "duo": C("j", "Zeer veel", "A lot", "Muchísimo"),
+        "squla": C("j", "Zeer veel", "A lot", "Muchísimo"),
+        "anton": C("j", "Zeer veel", "A lot", "Muchísimo"),
+        "khan": C("j", "Veel", "Plenty", "Mucho"),
+        "fl": C("-"),
+    }, True),
+    (dict(nl="Leren levert speeltijd op", en="Learning earns play time", es="Aprender da tiempo de juego"), {
+        "nm": C("j", "Vol stickerboek geeft echte speeltijd", "A full sticker book unlocks real play time", "Un álbum lleno da tiempo de juego real"),
+        "duo": C("n"),
+        "squla": C("d", "Beloningen en spelletjes in de app", "Rewards and games inside the app", "Premios y juegos dentro de la app"),
+        "anton": C("d", "Munten voor spelletjes in de app", "Coins for games inside the app", "Monedas para juegos dentro de la app"),
+        "khan": C("n"), "fl": C("n"),
+    }, True),
+    (dict(nl="Jij kiest de YouTube-kanalen", en="You choose the YouTube channels", es="Tú eliges los canales de YouTube"), {
+        "nm": C("j", "Per kind, zonder zoekbalk", "Per child, no search bar", "Por niño, sin buscador"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"),
+        "fl": C("d", "Via het toezicht van YouTube zelf", "Through YouTube's own supervision", "Con la supervisión de YouTube"),
+    }, False),
+    (dict(nl="Schermtijd en andere apps op het hele toestel", en="Screen time and other apps on the whole device", es="Tiempo de pantalla y otras apps en todo el dispositivo"), {
+        "nm": C("d", "Binnen Nestmundo; op Android als vast startscherm", "Inside Nestmundo; on Android as a locked home screen", "Dentro de Nestmundo; en Android como pantalla de inicio fija"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"),
+        "fl": C("j", "Daar is het voor gemaakt", "That is what it is built for", "Está hecha para eso"),
+    }, False),
+    (dict(nl="Spelletjes zonder reclame", en="Games without ads", es="Juegos sin anuncios"), {
+        "nm": C("j"),
+        "duo": C("d", "Gratis versie heeft reclame", "Free version has ads", "La versión gratis tiene anuncios"),
+        "squla": C("j"), "anton": C("j"), "khan": C("j"), "fl": C("-"),
+    }, False),
+    (dict(nl="Videobellen met opa en oma", en="Video calls with grandparents", es="Videollamadas con los abuelos"), {
+        "nm": C("j", "En tegelijk samen spelen", "And play together during the call", "Y jugar juntos a la vez"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, True),
+    (dict(nl="Opa en oma lezen voor met hun eigen stem", en="Grandparents read aloud in their own voice", es="Los abuelos leen en voz alta con su propia voz"), {
+        "nm": C("j", "Via een link in WhatsApp", "Through a WhatsApp link", "Con un enlace de WhatsApp"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"),
+        "khan": C("n", "Wel voorleesboeken, niet in eigen stem", "Has read-along books, not in a family voice", "Tiene libros narrados, no con voz de la familia"),
+        "fl": C("n"),
+    }, True),
+    (dict(nl="Klusjes, zakgeld en beloningen", en="Chores, pocket money and rewards", es="Tareas, paga y recompensas"), {
+        "nm": C("j"), "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, False),
+    (dict(nl="Hulp bij het emigreren (prikbord, uitjes, gids)", en="Help with moving abroad (notice board, outings, guide)", es="Ayuda para emigrar (tablón, salidas, guía)"), {
+        "nm": C("j"), "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, True),
+    (dict(nl="Hulp voor ouders: vertaalzinnen en zelf leren", en="Help for parents: phrases and learning yourself", es="Ayuda para padres: frases y aprender tú"), {
+        "nm": C("j", "In dezelfde app als de kinderen", "In the same app as the children", "En la misma app que los niños"),
+        "duo": C("d", "Zelf een taal leren, geen vertaalhulp", "Learn a language, no translation help", "Aprender un idioma, sin ayuda para traducir"),
+        "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, False),
+    (dict(nl="Echte taalcoach voor online les", en="Real language coach for online lessons", es="Profesor de idiomas real para clases online"), {
+        "nm": C("j", "Extra, apart te boeken", "Extra, booked separately", "Extra, se reserva aparte"),
+        "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
+    }, False),
+    (dict(nl="Gratis te gebruiken", en="Free to use", es="Gratis"), {
+        "nm": C("n", "14 dagen gratis proberen", "14-day free trial", "14 días de prueba gratis"),
+        "duo": C("j", "Basis gratis, met reclame", "Basic version free, with ads", "Versión básica gratis, con anuncios"),
+        "squla": C("n", "Gratis proefperiode", "Free trial", "Prueba gratuita"),
+        "anton": C("j", "Plus is optioneel", "Plus is optional", "Plus es opcional"),
+        "khan": C("j", "Helemaal gratis", "Completely free", "Totalmente gratis"),
+        "fl": C("j"),
+    }, True),
+    (dict(nl="Prijs voor een gezin", en="Price for a family", es="Precio para una familia"), {
+        "nm": C("t", "€40 per jaar of €5 per maand", "€40 a year or €5 a month", "40 € al año o 5 € al mes"),
+        "duo": C("t", "Super ca. €90 per jaar, Family ca. €123 per jaar", "Super approx. €90 a year, Family approx. €123 a year", "Super aprox. 90 € al año, Family aprox. 123 € al año"),
+        "squla": C("t", "Ca. €12 tot €18 per maand", "Approx. €12 to €18 a month", "Aprox. 12 a 18 € al mes"),
+        "anton": C("t", "Gratis; Plus kost een klein bedrag", "Free; Plus costs a small amount", "Gratis; Plus cuesta poco"),
+        "khan": C("t", "€0"), "fl": C("t", "€0"),
+    }, False),
+    (dict(nl="Al jaren op de markt, met veel gebruikers", en="Established for years, with many users", es="Años en el mercado, con muchos usuarios"), {
+        "nm": C("n", "Nee, we beginnen net", "No, we are just starting", "No, acabamos de empezar"),
+        "duo": C("j"), "squla": C("j"), "anton": C("j"), "khan": C("j"), "fl": C("j"),
+    }, False),
+]
+
+TEKST = {
+    "nl": dict(
+        menu="Vergelijken", label="Eerlijk vergeleken",
+        titel="Nestmundo vergeleken met Duolingo, Squla, ANTON en meer",
+        h1="Nestmundo naast andere apps, eerlijk vergeleken",
+        intro="We zijn trots op Nestmundo, maar andere apps zijn op sommige punten echt beter. Dat zeggen we er gewoon bij. Zo kies je wat bij jullie gezin past, of gebruik je ze samen.",
+        legenda=("Ja", "Deels", "Nee", "Niet van toepassing"),
+        functie="Functie",
+        thuis_h="Hoe verhoudt Nestmundo zich tot andere apps?",
+        thuis_p="Een paar punten op een rij. Waar anderen sterker zijn, staat het er ook.",
+        thuis_link="Bekijk de hele vergelijking",
+        vs_h="Eén op één vergeleken", vs_knop="Lees de vergelijking",
+        vs_kaart={"duo": "De bekendste taalapp, naast een gezinsapp voor emigranten.",
+                  "squla": "Dé leerapp van de Nederlandse basisschool.",
+                  "anton": "De grote gratis leerapp uit Duitsland."},
+        noot="Gecontroleerd in december 2026. Prijzen en functies van andere apps kunnen veranderen, kijk voor de actuele stand op hun eigen website. Duolingo, Squla, ANTON, Khan Academy Kids en Google Family Link zijn merken van hun eigenaren. Nestmundo is niet met hen verbonden. Zie je iets dat niet klopt? Laat het ons weten, dan passen we het aan.",
+        vs_titel="Nestmundo of {x}? Wat is het verschil",
+        vs_h1="Nestmundo of {x}?",
+        zij_h="Waar {x} sterker is", wij_h="Waar Nestmundo sterker is",
+        kies_zij_h="Kies {x} als…", kies_wij_h="Kies Nestmundo als…",
+        samen_h="Of gebruik ze samen", tabel_h="Alles naast elkaar",
+        ander_h="Meer vergelijkingen", alles="Alle apps in één tabel",
+        cta_h="Benieuwd hoe Nestmundo voor jullie werkt?", cta_p="Probeer het straks 14 dagen gratis, of word een van de eerste 250 founder-gezinnen.",
+    ),
+    "en": dict(
+        menu="Compare", label="An honest comparison",
+        titel="Nestmundo compared with Duolingo, Squla, ANTON and more",
+        h1="Nestmundo next to other apps, compared honestly",
+        intro="We are proud of Nestmundo, but other apps are genuinely better at some things. We simply say so. That way you can pick what suits your family, or use them together.",
+        legenda=("Yes", "Partly", "No", "Not applicable"),
+        functie="Feature",
+        thuis_h="How does Nestmundo compare with other apps?",
+        thuis_p="A few points side by side. Where others are stronger, we say so.",
+        thuis_link="See the full comparison",
+        vs_h="One-to-one comparisons", vs_knop="Read the comparison",
+        vs_kaart={"duo": "The best-known language app, next to a family app for expats.",
+                  "squla": "The leading learning app for Dutch primary schools.",
+                  "anton": "The big free learning app from Germany."},
+        noot="Checked in December 2026. Prices and features of other apps can change, so check their own websites for the latest. Duolingo, Squla, ANTON, Khan Academy Kids and Google Family Link are trademarks of their owners. Nestmundo is not affiliated with them. Spotted a mistake? Let us know and we will fix it.",
+        vs_titel="Nestmundo or {x}? What's the difference",
+        vs_h1="Nestmundo or {x}?",
+        zij_h="Where {x} is stronger", wij_h="Where Nestmundo is stronger",
+        kies_zij_h="Choose {x} if…", kies_wij_h="Choose Nestmundo if…",
+        samen_h="Or use them together", tabel_h="Everything side by side",
+        ander_h="More comparisons", alles="All apps in one table",
+        cta_h="Curious how Nestmundo would work for your family?", cta_p="Try it free for 14 days soon, or become one of the first 250 founder families.",
+    ),
+    "es": dict(
+        menu="Comparar", label="Comparación honesta",
+        titel="Nestmundo comparada con Duolingo, Squla, ANTON y más",
+        h1="Nestmundo frente a otras apps, con honestidad",
+        intro="Estamos orgullosos de Nestmundo, pero otras apps son mejores en algunas cosas. Lo decimos sin más. Así eliges lo que encaja con tu familia, o las usas juntas.",
+        legenda=("Sí", "En parte", "No", "No aplica"),
+        functie="Función",
+        thuis_h="¿Cómo se compara Nestmundo con otras apps?",
+        thuis_p="Algunos puntos lado a lado. Donde otras son mejores, también lo decimos.",
+        thuis_link="Ver la comparación completa",
+        vs_h="Comparaciones una a una", vs_knop="Leer la comparación",
+        vs_kaart={"duo": "La app de idiomas más conocida, frente a una app familiar para emigrantes.",
+                  "squla": "La app de aprendizaje de la primaria neerlandesa.",
+                  "anton": "La gran app de aprendizaje gratuita de Alemania."},
+        noot="Comprobado en diciembre de 2026. Los precios y funciones de otras apps pueden cambiar; consulta su propia web. Duolingo, Squla, ANTON, Khan Academy Kids y Google Family Link son marcas de sus propietarios. Nestmundo no tiene relación con ellos. ¿Ves algo incorrecto? Avísanos y lo corregimos.",
+        vs_titel="¿Nestmundo o {x}? Las diferencias",
+        vs_h1="¿Nestmundo o {x}?",
+        zij_h="Donde {x} es mejor", wij_h="Donde Nestmundo es mejor",
+        kies_zij_h="Elige {x} si…", kies_wij_h="Elige Nestmundo si…",
+        samen_h="O úsalas juntas", tabel_h="Todo lado a lado",
+        ander_h="Más comparaciones", alles="Todas las apps en una tabla",
+        cta_h="¿Quieres ver cómo funcionaría Nestmundo para tu familia?", cta_p="Pruébala gratis 14 días muy pronto, o sé una de las primeras 250 familias fundadoras.",
+    ),
+}
+
+VS_TEKST = {
+    "duo": {
+        "nl": dict(
+            lead="Duolingo is de bekendste taalapp ter wereld. Nestmundo is een gezinsapp voor gezinnen die emigreren. Ze lijken op elkaar, maar doen iets anders. Hier eerlijk naast elkaar.",
+            zij=["Een bewezen methode, gebruikt door miljoenen mensen.", "Heel veel talen en heel veel lessen.", "Sterk voor tieners en volwassenen die zelf een taal willen leren.", "Er is een gratis versie, met reclame."],
+            wij=["Gemaakt voor jonge kinderen, ook als ze nog niet lezen.", "Spaans én Nederlands op het niveau van de Spaanse en de Nederlandse school, zodat je kind de eigen taal niet kwijtraakt.", "Leren levert echte speeltijd op, en jij bepaalt wat je kind kijkt en speelt.", "Opa en oma bellen en lezen voor, en hulp bij het emigreren, in één app voor het hele gezin."],
+            kies_zij="Jij als ouder zelf Spaans wilt leren, of je tiener er een taal bij wil oefenen.",
+            kies_wij="Je jonge kinderen hebt die mee verhuizen, en je één veilige plek wilt voor leren, spelen en contact met familie.",
+            samen="Veel ouders leren zelf met Duolingo, terwijl de kinderen Nestmundo gebruiken. Dat werkt prima naast elkaar."),
+        "en": dict(
+            lead="Duolingo is the best-known language app in the world. Nestmundo is a family app for families moving abroad. They look alike, but do different things. Here they are, side by side.",
+            zij=["A proven method used by millions of people.", "Many languages and a huge number of lessons.", "Great for teens and adults who want to learn a language themselves.", "There is a free version, with ads."],
+            wij=["Made for young children, even before they can read.", "Spanish and Dutch at the level of Spanish and Dutch schools, so your child keeps their own language.", "Learning earns real play time, and you decide what your child watches and plays.", "Video calls and read-aloud with grandparents, plus help with moving abroad, in one app for the whole family."],
+            kies_zij="You as a parent want to learn Spanish yourself, or your teenager wants to practise another language.",
+            kies_wij="You have young children moving with you and want one safe place for learning, playing and staying close to family.",
+            samen="Many parents learn with Duolingo themselves while the children use Nestmundo. They work fine side by side."),
+        "es": dict(
+            lead="Duolingo es la app de idiomas más conocida del mundo. Nestmundo es una app para familias que emigran. Se parecen, pero hacen cosas distintas. Aquí van lado a lado.",
+            zij=["Un método probado que usan millones de personas.", "Muchos idiomas y muchísimas lecciones.", "Muy buena para adolescentes y adultos que quieren aprender un idioma.", "Tiene una versión gratis, con anuncios."],
+            wij=["Hecha para niños pequeños, incluso antes de saber leer.", "Español y neerlandés al nivel del colegio español y del neerlandés, para que tu hijo no pierda su idioma.", "Aprender da tiempo de juego real, y tú decides qué ve y a qué juega.", "Videollamadas y cuentos leídos por los abuelos, y ayuda para emigrar, en una sola app para toda la familia."],
+            kies_zij="Tú quieres aprender español, o tu hijo adolescente quiere practicar otro idioma.",
+            kies_wij="Tienes niños pequeños que se mudan contigo y quieres un solo sitio seguro para aprender, jugar y estar cerca de la familia.",
+            samen="Muchos padres aprenden con Duolingo mientras los niños usan Nestmundo. Funcionan bien juntas."),
+    },
+    "squla": {
+        "nl": dict(
+            lead="Squla is in Nederland dé leerapp voor de basisschool. Nestmundo is gemaakt voor gezinnen die naar het buitenland verhuizen. Hier eerlijk naast elkaar.",
+            zij=["Heel veel oefenstof voor groep 1 tot en met 8.", "Alle vakken van de Nederlandse basisschool.", "Al jaren bekend bij Nederlandse ouders en scholen."],
+            wij=["Ook Spaans, op het niveau van de Spaanse school (cursos), met uitleg in twee talen.", "Speeltijd verdienen, filmpjes en spelletjes die jij kiest, en een speeltijdklok per kind.", "Opa en oma bellen en voorlezen, klusjes, en hulp bij het emigreren.", "Eén prijs voor het hele gezin: €40 per jaar."],
+            kies_zij="Je in Nederland woont en vooral extra wilt oefenen met de Nederlandse schoolstof.",
+            kies_wij="Je gaat emigreren of al in het buitenland woont, en je kind de nieuwe taal wil leren zonder de eigen taal te verliezen.",
+            samen="Woon je net in het buitenland en wil je de Nederlandse schoolstof heel grondig bijhouden? Dan kan Squla goed naast Nestmundo werken."),
+        "en": dict(
+            lead="Squla is the leading learning app for Dutch primary schools. Nestmundo is made for families moving abroad. Here they are, side by side.",
+            zij=["A huge amount of practice material for years 1 to 8.", "Every subject of the Dutch primary school.", "Well known among Dutch parents and schools for years."],
+            wij=["Spanish too, at the level of Spanish schools (cursos), explained in two languages.", "Earn play time, videos and games you choose, and a play-time clock per child.", "Calls and read-aloud with grandparents, chores, and help with moving abroad.", "One price for the whole family: €40 a year."],
+            kies_zij="You live in the Netherlands and mostly want extra practice with Dutch school work.",
+            kies_wij="You are moving abroad or already live there, and want your child to learn the new language without losing their own.",
+            samen="Just moved abroad and want to keep up very thoroughly with Dutch school work? Then Squla can work well next to Nestmundo."),
+        "es": dict(
+            lead="Squla es la app de aprendizaje de referencia para la primaria en los Países Bajos. Nestmundo está hecha para familias que se mudan al extranjero. Aquí van lado a lado.",
+            zij=["Muchísimos ejercicios para los grupos 1 a 8.", "Todas las asignaturas de la primaria neerlandesa.", "Conocida desde hace años por padres y colegios neerlandeses."],
+            wij=["También español, al nivel del colegio español (cursos), con explicaciones en dos idiomas.", "Ganar tiempo de juego, vídeos y juegos que eliges tú, y un reloj de juego por niño.", "Llamadas y cuentos con los abuelos, tareas y ayuda para emigrar.", "Un solo precio para toda la familia: 40 € al año."],
+            kies_zij="Vives en los Países Bajos y sobre todo quieres practicar el temario escolar neerlandés.",
+            kies_wij="Vas a emigrar o ya vives fuera, y quieres que tu hijo aprenda el nuevo idioma sin perder el suyo.",
+            samen="¿Acabas de mudarte al extranjero y quieres seguir muy a fondo el temario neerlandés? Entonces Squla puede ir bien junto a Nestmundo."),
+    },
+    "anton": {
+        "nl": dict(
+            lead="ANTON is een grote, gratis leerapp uit Duitsland. Nestmundo is een gezinsapp voor gezinnen die emigreren. Hier eerlijk naast elkaar.",
+            zij=["Gratis en zonder reclame.", "Heel veel oefeningen, volgens het Duitse leerplan.", "Sterk in Duits als tweede taal, voor kinderen die in Duitsland gaan wonen.", "Veel gebruikt op scholen."],
+            wij=["Gemaakt voor gezinnen die emigreren: de nieuwe taal en de eigen taal op schoolniveau, nu met Spaans en Nederlands.", "Leren levert echte speeltijd op, en jij bepaalt welke filmpjes en spelletjes er zijn.", "Opa en oma bellen en lezen voor, ook van ver weg.", "Hulp bij het emigreren: prikbord, uitjes en een gids per regio."],
+            kies_zij="Je naar Duitsland verhuist, of een gratis app zoekt met veel oefenstof.",
+            kies_wij="Je naar het buitenland verhuist en één app wilt voor leren, spelen, familie en je nieuwe leven daar.",
+            samen="ANTON is gratis, dus je kunt het gerust naast Nestmundo gebruiken."),
+        "en": dict(
+            lead="ANTON is a large, free learning app from Germany. Nestmundo is a family app for families moving abroad. Here they are, side by side.",
+            zij=["Free and without ads.", "A huge number of exercises, following the German curriculum.", "Strong in German as a second language, for children moving to Germany.", "Widely used in schools."],
+            wij=["Made for families moving abroad: the new language and their own language at school level, starting with Spanish and Dutch.", "Learning earns real play time, and you decide which videos and games are there.", "Calls and read-aloud with grandparents, even from far away.", "Help with moving abroad: notice board, outings and a local guide."],
+            kies_zij="You are moving to Germany, or want a free app with lots of practice material.",
+            kies_wij="You are moving abroad and want one app for learning, playing, family and your new life there.",
+            samen="ANTON is free, so you can happily use it next to Nestmundo."),
+        "es": dict(
+            lead="ANTON es una gran app de aprendizaje gratuita de Alemania. Nestmundo es una app para familias que emigran. Aquí van lado a lado.",
+            zij=["Gratis y sin anuncios.", "Muchísimos ejercicios, según el temario alemán.", "Fuerte en alemán como segunda lengua, para niños que se mudan a Alemania.", "Muy usada en colegios."],
+            wij=["Hecha para familias que emigran: el nuevo idioma y el propio a nivel escolar, empezando por español y neerlandés.", "Aprender da tiempo de juego real, y tú decides qué vídeos y juegos hay.", "Llamadas y cuentos leídos por los abuelos, aunque estén lejos.", "Ayuda para emigrar: tablón, salidas y una guía por región."],
+            kies_zij="Te mudas a Alemania, o buscas una app gratis con muchos ejercicios.",
+            kies_wij="Te mudas al extranjero y quieres una sola app para aprender, jugar, la familia y tu nueva vida allí.",
+            samen="ANTON es gratis, así que puedes usarla tranquilamente junto a Nestmundo."),
+    },
+}
+
+TEKEN = {"j": ("ja", "✓"), "d": ("deels", "◐"), "n": ("nee", "–"), "-": ("nvt", "·")}
+
+
+def bouw(g):
+    e, T, TAALPAD, SITE = g["e"], g["T"], g["TAALPAD"], g["SITE"]
+    LOGO, LOGO_LICHT, PRIVACY = g["LOGO"], g["LOGO_LICHT"], g["PRIVACY"]
+
+    def cel(c, lang, k):
+        code, noot = c
+        n = noot[lang]
+        if code == "t":
+            return f'<td><span class="vnoot sterk">{e(n)}</span></td>'
+        cls, teken = TEKEN[code]
+        lab = TEKST[lang]["legenda"]["jdn-".index(code)]
+        return (f'<td><span class="vt-{cls}" title="{e(lab)}" aria-label="{e(lab)}">{teken}</span>'
+                + (f'<span class="vnoot">{e(n)}</span>' if n else "") + "</td>")
+
+    def tabel(lang, kolommen, alleen_thuis=False):
+        v = TEKST[lang]
+        kop = "".join(f'<th scope="col"{" class=wij" if k == "nm" else ""}>{e(NAMEN[k])}</th>' for k in kolommen)
+        rijen = ""
+        for lab, cellen, thuis in RIJEN:
+            if alleen_thuis and not thuis:
+                continue
+            rijen += (f'<tr><th scope="row">{e(lab[lang])}</th>'
+                      + "".join(cel(cellen[k], lang, k).replace("<td>", '<td class="wij">' if k == "nm" else "<td>", 1) for k in kolommen)
+                      + "</tr>")
+        leg = v["legenda"]
+        legenda = (f'<p class="legenda"><span><span class="vt-ja">✓</span> {e(leg[0])}</span>'
+                   f'<span><span class="vt-deels">◐</span> {e(leg[1])}</span>'
+                   f'<span><span class="vt-nee">–</span> {e(leg[2])}</span></p>')
+        breed = " breed" if len(kolommen) > 4 else ""
+        return (f'<div class="vtabel{breed} reveal"><table class="vt"><thead><tr><th scope="col">{e(v["functie"])}</th>{kop}</tr></thead>'
+                f'<tbody>{rijen}</tbody></table></div>{legenda}')
+
+    def schil(lang, pad, titel, omschrijving, alt, body):
+        """pad: pad van deze pagina vanaf de root, bv. 'vergelijken/duolingo/'"""
+        t = T[lang]
+        p = "../" * pad.count("/")
+        home = f'{p}{TAALPAD[lang] or "./"}'
+        talen = "".join(
+            f'<a href="{p}{alt[l]}" hreflang="{l}" lang="{l}"{" aria-current=page" if l == lang else ""}>{l.upper()}</a>'
+            for l in ("nl", "en", "es"))
+        alternates = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{alt[l]}">' for l in ("nl", "en", "es"))
+        voettalen = " · ".join(f'<a href="{p}{alt[l]}" hreflang="{l}">{n}</a>'
+                               for l, n in (("nl", "Nederlands"), ("en", "English"), ("es", "Español")))
+        m = t["menu"]
+        return p, f"""<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(titel)}</title>
+<meta name="description" content="{e(omschrijving)}">
+<link rel="canonical" href="{SITE}{pad}">
+{alternates}
+<meta property="og:title" content="{e(titel)}">
+<meta property="og:description" content="{e(omschrijving)}">
+<meta property="og:image" content="{SITE}assets/foto/cover.webp">
+<meta name="theme-color" content="#fffaf5">
+<link rel="icon" href="{p}assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{p}assets/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=inter:400,500,600,700,800&display=swap">
+<link rel="stylesheet" href="{p}assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="vergelijk">
+<header class="top"><div class="balk">
+<a class="logo" href="{home}">{LOGO_LICHT}</a>
+<nav class="menu"><a href="{home}#functies">{e(m[0])}</a><a href="{home}#prijzen">{e(m[1])}</a><a href="{p}{MAP[lang]}" aria-current="page">{e(TEKST[lang]["menu"])}</a></nav>
+<div class="talen">{talen}</div>
+<a class="btn klein-btn" href="{home}#aanmelden">{e(t["cta"])}</a>
+</div></header>
+<main id="inhoud">
+{body}
+<section class="sectie kort"><div class="wrap smal"><div class="pblok groen reveal mid-tekst">
+<h2>{e(TEKST[lang]["cta_h"])}</h2><p class="zacht">{e(TEKST[lang]["cta_p"])}</p>
+<a class="btn groot" href="{home}#aanmelden">{e(t["cta"])}</a>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div class="voet-rij"><span class="logo">{LOGO}</span><span>www.nestmundo.com · {voettalen} · <a href="{p}{TAALPAD[lang]}privacy/">{e(PRIVACY[lang]["menu"])}</a></span></div>
+<div>{e(t["voet"])}</div>
+<div>© 2026 Nestmundo</div>
+</div></footer>
+<script src="{p}assets/effecten.js"></script>
+</body>
+</html>
+"""
+
+    def vs_kaarten(lang, p, behalve=None):
+        v = TEKST[lang]
+        return "".join(
+            f'<a class="vskaart reveal" href="{p}{MAP[lang]}{VS_SLUG[k]}/"><b>Nestmundo <span>vs</span> {e(NAMEN[k])}</b>'
+            f'<span class="zacht">{e(v["vs_kaart"][k])}</span><span class="pijl-link">{e(v["vs_knop"])} →</span></a>'
+            for k in VS if k != behalve)
+
+    uit = {}
+    for lang in ("nl", "en", "es"):
+        v = TEKST[lang]
+        # overzichtspagina
+        alt = {l: MAP[l] for l in MAP}
+        body_p = "../" * MAP[lang].count("/")
+        body = f"""<section class="hero klein-hero">
+<div class="blobs" aria-hidden="true"><span class="b1"></span><span class="b2"></span></div>
+<div class="wrap"><div class="hero-tekst">
+<span class="pill">{e(v["label"])}</span>
+<h1>{e(v["h1"])}</h1>
+<p class="lead">{e(v["intro"])}</p>
+</div></div></section>
+<section class="sectie kort"><div class="wrap">
+{tabel(lang, KOLOMMEN)}
+<p class="gratis">{e(v["noot"])}</p>
+</div></section>
+<section class="sectie kort"><div class="wrap">
+<div class="kop mid reveal"><h2>{e(v["vs_h"])}</h2></div>
+<div class="vskaarten">{vs_kaarten(lang, body_p)}</div>
+</div></section>"""
+        _, html = schil(lang, MAP[lang], v["titel"], v["intro"], alt, body)
+        uit[MAP[lang] + "index.html"] = html
+
+        # één-op-één pagina's
+        for k in VS:
+            x = NAMEN[k]
+            w = VS_TEKST[k][lang]
+            pad = f"{MAP[lang]}{VS_SLUG[k]}/"
+            alt = {l: f"{MAP[l]}{VS_SLUG[k]}/" for l in MAP}
+            bp = "../" * pad.count("/")
+            zij = "".join(f"<li>{e(a)}</li>" for a in w["zij"])
+            wij = "".join(f"<li>{e(a)}</li>" for a in w["wij"])
+            body = f"""<section class="hero klein-hero">
+<div class="blobs" aria-hidden="true"><span class="b1"></span><span class="b2"></span></div>
+<div class="wrap"><div class="hero-tekst">
+<span class="pill">{e(v["label"])}</span>
+<h1>{e(v["vs_h1"].format(x=x))}</h1>
+<p class="lead">{e(w["lead"])}</p>
+</div></div></section>
+<section class="sectie kort"><div class="wrap smal">
+<div class="vs-twee">
+<div class="pblok reveal"><h2>{e(v["zij_h"].format(x=x))}</h2><ul class="vinkjes grijs">{zij}</ul></div>
+<div class="pblok groen reveal"><h2>{e(v["wij_h"])}</h2><ul class="vinkjes">{wij}</ul></div>
+</div>
+<div class="vs-twee">
+<div class="pblok reveal"><h3>{e(v["kies_zij_h"].format(x=x))}</h3><p class="zacht" style="margin:0">{e(w["kies_zij"])}</p></div>
+<div class="pblok reveal"><h3>{e(v["kies_wij_h"])}</h3><p class="zacht" style="margin:0">{e(w["kies_wij"])}</p></div>
+</div>
+<div class="pblok reveal"><h3>{e(v["samen_h"])}</h3><p class="zacht" style="margin:0">{e(w["samen"])}</p></div>
+</div></section>
+<section class="sectie kort"><div class="wrap smal">
+<div class="kop mid reveal"><h2>{e(v["tabel_h"])}</h2></div>
+{tabel(lang, ["nm", k])}
+<p class="gratis">{e(v["noot"])}</p>
+</div></section>
+<section class="sectie kort"><div class="wrap">
+<div class="kop mid reveal"><h2>{e(v["ander_h"])}</h2></div>
+<div class="vskaarten">{vs_kaarten(lang, bp, behalve=k)}<a class="vskaart reveal" href="{bp}{MAP[lang]}"><b>{e(v["alles"])}</b><span class="zacht">{e(", ".join(NAMEN[c] for c in KOLOMMEN[1:]))}</span><span class="pijl-link">{e(v["menu"])} →</span></a></div>
+</div></section>"""
+            _, html = schil(lang, pad, v["vs_titel"].format(x=x), w["lead"], alt, body)
+            uit[pad + "index.html"] = html
+    return uit, tabel
+
+
+def thuis_blok(g, lang, p, tabel):
+    e = g["e"]
+    v = TEKST[lang]
+    kaartjes = "".join(
+        f'<a href="{p}{MAP[lang]}{VS_SLUG[k]}/">Nestmundo vs {e(NAMEN[k])}</a>' for k in VS)
+    return f"""<section class="sectie" id="vergelijken"><div class="wrap">
+<div class="kop mid reveal"><span class="pill">{e(v["label"])}</span><h2>{e(v["thuis_h"])}</h2><p class="zacht" style="font-size:1.1rem;margin:0">{e(v["thuis_p"])}</p></div>
+{tabel(lang, ["nm", "duo", "squla", "anton"], alleen_thuis=True)}
+<p class="meer-link reveal"><a href="{p}{MAP[lang]}">{e(v["thuis_link"])} →</a></p>
+<p class="vs-links reveal">{kaartjes}</p>
+</div></section>"""
