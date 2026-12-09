@@ -236,3 +236,44 @@ footer .logo svg.merk{height:28px}
 .js .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.2,1) var(--d,0ms),transform .8s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
 .js .reveal.zichtbaar{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
+
+/* voorlezen: nagebouwd scherm van een ingesproken prentenboek */
+.voorlees{padding:8px 4px 4px}
+.boekkaart{background:#fff;border-radius:24px;box-shadow:var(--schaduw2);overflow:hidden;max-width:460px;margin:0 auto}
+.omslag svg{display:block;width:100%;height:auto}
+.speler{padding:20px 22px 18px}
+.sp-kop{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.sp-kop b{display:block;font-size:1.08rem;letter-spacing:-.02em}
+.sp-kop span{font-size:.88rem;color:var(--zacht)}
+.afspelen{flex:none;width:52px;height:52px;border-radius:50%;background:var(--verloop);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px -8px rgba(200,100,59,.6)}
+.afspelen svg{width:24px;height:24px;margin-left:3px}
+.golf{display:flex;align-items:center;gap:4px;height:46px;margin:18px 0 6px}
+.golf i{flex:1;height:calc(var(--h) * 1%);border-radius:4px;background:#e7dcd3}
+.golf i:nth-child(-n+9){background:linear-gradient(180deg,#e2766b,#c8643b)}
+.voorlees .golf i:nth-child(-n+9){animation:golfje 1.6s ease-in-out infinite}
+.golf i:nth-child(3n){animation-delay:.3s}.golf i:nth-child(3n+1){animation-delay:.6s}
+@keyframes golfje{50%{transform:scaleY(.6)}}
+.tijd{display:flex;justify-content:space-between;font-size:.78rem;color:var(--zacht);font-variant-numeric:tabular-nums}
+.labels{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+.labels span{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.85);border:1px solid rgba(255,255,255,.9);border-radius:999px;padding:7px 13px;font-size:.82rem;font-weight:600;box-shadow:0 4px 12px -6px rgba(20,33,58,.2)}
+.labels svg{width:16px;height:16px;color:var(--terra)}
+
+/* privacy */
+.meer-link{text-align:center;margin:28px 0 0;font-weight:700}
+.meer-link a{color:var(--terra2);text-decoration:none;border-bottom:2px solid rgba(200,100,59,.3)}
+.meer-link a:hover{border-color:var(--terra)}
+.klein-hero{padding-bottom:10px}
+.klein-hero h1{font-size:clamp(2.2rem,5vw,3.6rem)}
+.wrap.smal{max-width:960px}
+.ptabel{display:grid;gap:12px}
+.prow{display:grid;grid-template-columns:200px 1.3fr 1fr 1fr;gap:20px;background:#fff;border:1px solid var(--lijn);border-radius:var(--r2);padding:20px 24px;box-shadow:var(--schaduw);font-size:.95rem;align-items:start}
+.prow h3{margin:0;font-size:1.02rem}
+.pk{display:block;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--zacht);margin-bottom:4px}
+.duur{font-weight:600;color:var(--groen)}
+.pblok{margin-top:28px;background:#fff;border:1px solid var(--lijn);border-radius:var(--r);padding:32px;box-shadow:var(--schaduw)}
+.pblok.groen{background:linear-gradient(140deg,#e1f5ec,#f4fbf7)}
+.pblok h2{font-size:1.6rem}
+.kruisjes{margin:0;padding:0;list-style:none}
+.kruisjes li{position:relative;padding-left:36px;margin-bottom:10px}
+.kruisjes li::before{content:"×";position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;background:#fde8e1;color:var(--terra);font-weight:800;display:flex;align-items:center;justify-content:center;line-height:1}
+@media(max-width:800px){.prow{grid-template-columns:1fr;gap:10px}}

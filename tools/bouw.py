@@ -27,7 +27,7 @@ T["nl"] = dict(
         ("Mijn kind verstaat de juf niet.", "Al voor vertrek leren, met beloning, in twee talen."),
         ("Ik weet niet wat hij allemaal ziet op die tablet.", "Alleen kanalen en spelletjes die jij goedkeurt."),
         ("Elke dertig seconden een reclame, en dan: koop 500 diamanten.", "Ruim 60 spelletjes zonder reclame en zonder aankopen."),
-        ("Opa en oma missen alles.", "Videobellen en samen spelen, zonder wachtwoord."),
+        ("Opa en oma missen alles.", "Videobellen, samen spelen en voorlezen, zonder wachtwoord."),
         ("We kennen hier nog niemand.", "Prikbord, uitjes en een gids van aanbevolen bedrijven."),
         ("Wat moet ik nu weer regelen?", "Een stappenplan op een tijdlijn, van uitschrijven tot NIE-nummer."),
     ],
@@ -61,6 +61,10 @@ T["nl"] = dict(
                  "Alleen met jullie gezin, nooit opgenomen, via Europese servers.",
                  "Opa en oma zien wat de kleinkinderen leren en sturen een duim: knap!"],
              foto="opaoma", scherm="bellen-spelen", staand=False, alt="Grootouders aan het videobellen", salt="Videobellen en samen spelen"),
+        dict(label='Voorlezen door opa en oma', h='Opa en oma lezen voor, ook van 2.000 kilometer ver',
+             p='Een verhaaltje voor het slapen gaan, in de stem van opa of oma. Juist dat mis je als je ver weg woont.',
+             li=['Prentenboeken met eigen, nieuwe verhalen, gewoon in de app.', 'Opa en oma spreken een boek in, of een eigen verhaal, via een link in WhatsApp. Geen account of wachtwoord nodig.', 'Je kind luistert naar de stem van opa of oma en bladert mee door het boek.', 'De opnames blijven privé, alleen binnen jullie gezin. Je verwijdert ze met één tik.', "Bewaar een boek in oma's stem als geluidsbestand, om voor altijd te houden."],
+             foto=None, scherm=None, staand=False, alt='', salt="", mock={'titel': 'Het grote verhuisavontuur', 'door': 'Voorgelezen door oma Ans', 'link': 'Link via WhatsApp', 'prive': 'Alleen voor jullie gezin', 'bewaar': 'Bewaren als geluidsbestand'}),
         dict(label="Prikbord, uitjes en gids", h="Je weg vinden en nieuwe gezinnen leren kennen",
              p="In een nieuw land begin je sociaal bij nul. Facebookgroepen zijn druk en rommelig, en Google toont vooral toeristische plekken.",
              li=["Een prikbord per regio: een hulpvraag, een tip, samen iets doen of spullen te geef.",
@@ -83,13 +87,14 @@ T["nl"] = dict(
            ("Jaar 1 en 2", "De taal blijft groeien, nieuwe vrienden, opa en oma op bezoek. Belastingaangifte in twee landen op een rij.")],
     ook="Ook als je niet verhuist werkt Nestmundo voor elk gezin: spelletjes zonder reclame, zelf bepalen wat je kind ziet, leren voor speeltijd en bellen met opa en oma. De verhuishulp zet je alleen aan als je emigreert.",
     prijs_label="Wat het kost", prijs_h2="Eén abonnement per gezin, alles erin",
+    prijs_sub="Eén gezin is 2 ouders en 3 kinderen. Elk abonnement hieronder geldt voor het hele gezin, niet per persoon. Opa en oma tellen niet mee.",
     plannen=[
-        dict(naam="Per jaar", prijs="€40", per="/jaar", tekst="2 ouders en 3 kinderen, alles erin. Komt neer op €3,33 per maand.", uit=False),
-        dict(naam="Founder-gezin", prijs="€25", per="/jaar", tekst="Voor de eerste 250 gezinnen: €89 voor de eerste 3 jaar, daarna altijd €25 per jaar. Plus een jaar cadeau voor een bevriend gezin, en meestemmen over nieuwe functies.", uit=True, tag="Eerste 250 gezinnen"),
-        dict(naam="Per maand", prijs="€5", per="/maand", tekst="Maandelijks opzegbaar.", uit=False),
+        dict(naam="Per jaar", prijs="€40", per="/jaar", tekst="Voor het hele gezin. Komt neer op €3,33 per maand.", uit=False),
+        dict(naam="Founder-gezin", prijs="€25", per="/jaar", tekst="Voor het hele gezin, alleen voor de eerste 250 gezinnen: €89 voor de eerste 3 jaar, daarna altijd €25 per jaar. Plus een jaar cadeau voor een bevriend gezin, en meestemmen over nieuwe functies.", uit=True, tag="Eerste 250 gezinnen"),
+        dict(naam="Per maand", prijs="€5", per="/maand", tekst="Voor het hele gezin. Maandelijks opzegbaar.", uit=False),
     ],
     plan_knop="Aanmelden", plan_knop_founder="Word founder-gezin",
-    prijs_noot="<strong>Eerst 14 dagen alles gratis, zonder creditcard.</strong> Extra kind €10 per jaar. Opa en oma tellen niet mee. Videobellen zit erbij. Prijzen onder voorbehoud.",
+    prijs_noot="<strong>Eerst 14 dagen alles gratis, zonder creditcard.</strong> Extra kind: €10 per jaar of €2 per maand. Videobellen zit erbij, tot 10 uur video per maand; daarboven gaat het gesprek door met alleen geluid. Alle prijzen zijn inclusief btw en onder voorbehoud.",
     beloftes_h2="Onze beloftes",
     beloftes=[("Zo weinig mogelijk gegevens", "Je e-mailadres, en je mobiele nummer alleen als je dat zelf invult. Geen adres."),
               ("Geen reclame van ons", "Nestmundo toont nooit reclame en heeft geen aankopen in de app."),
@@ -134,7 +139,7 @@ T["en"] = dict(
         ("My child can't understand the teacher.", "Start learning before you leave, with rewards, in two languages."),
         ("I don't really know what he watches on that tablet.", "Only channels and games you approve."),
         ("An ad every thirty seconds, then: buy 500 diamonds.", "Over 60 games without ads and without purchases."),
-        ("Grandma and grandpa miss everything.", "Video calls and playing together, no password needed."),
+        ("Grandma and grandpa miss everything.", "Video calls, playing together and bedtime stories, no password needed."),
         ("We don't know anyone here yet.", "Notice board, outings and a guide to recommended businesses."),
         ("What do I need to sort out next?", "A step-by-step plan on a timeline."),
     ],
@@ -168,6 +173,10 @@ T["en"] = dict(
                  "Only with your family, never recorded, via European servers.",
                  "They see what the grandchildren learn and can send a thumbs-up."],
              foto="opaoma", scherm="bellen-spelen", staand=False, alt="Grandparents on a video call", salt="Video call and playing together"),
+        dict(label='Read aloud by grandparents', h='Grandparents read bedtime stories, even 2,000 kilometres away',
+             p="A bedtime story in grandma's or grandpa's voice. That is exactly what you miss when you live far away.",
+             li=['Picture books with their own new stories, right in the app.', 'Grandparents record a book, or a story of their own, through a link in WhatsApp. No account or password needed.', "Your child listens to grandma's or grandpa's voice and turns the pages along.", 'Recordings stay private, only within your family. Delete them with one tap.', "Save a book in grandma's voice as an audio file, to keep forever."],
+             foto=None, scherm=None, staand=False, alt='', salt="", mock={'titel': 'The big moving adventure', 'door': 'Read by grandma Ans', 'link': 'Link via WhatsApp', 'prive': 'Only for your family', 'bewaar': 'Save as audio file'}),
         dict(label="Notice board, outings and guide", h="Find your way and meet other families",
              p="In a new country you start from zero socially.",
              li=["A notice board per region: ask for help, share a tip, do something together.",
@@ -190,13 +199,14 @@ T["en"] = dict(
            ("Years 1 and 2", "The language keeps growing, new friends, grandparents visiting. Taxes in two countries explained.")],
     ook="Not moving? Nestmundo works for every family: games without ads, control over what your child sees, learning for play time and calls with grandparents. You only switch on the moving guide if you emigrate.",
     prijs_label="Pricing", prijs_h2="One subscription per family, everything included",
+    prijs_sub="A family is 2 parents and 3 children. Each plan below covers the whole family, not one person. Grandparents are free.",
     plannen=[
-        dict(naam="Yearly", prijs="€40", per="/year", tekst="2 parents and 3 children, everything included. That is €3.33 a month.", uit=False),
-        dict(naam="Founder family", prijs="€25", per="/year", tekst="For the first 250 families: €89 for the first 3 years, then €25 a year forever. Plus a free year for a friend's family, and a vote on new features.", uit=True, tag="First 250 families"),
-        dict(naam="Monthly", prijs="€5", per="/month", tekst="Cancel any month.", uit=False),
+        dict(naam="Yearly", prijs="€40", per="/year", tekst="For the whole family. That is €3.33 a month.", uit=False),
+        dict(naam="Founder family", prijs="€25", per="/year", tekst="For the whole family, only for the first 250 families: €89 for the first 3 years, then €25 a year forever. Plus a free year for a friend's family, and a vote on new features.", uit=True, tag="First 250 families"),
+        dict(naam="Monthly", prijs="€5", per="/month", tekst="For the whole family. Cancel any month.", uit=False),
     ],
     plan_knop="Sign up", plan_knop_founder="Become a founder family",
-    prijs_noot="<strong>Try everything free for 14 days, no credit card.</strong> Extra child €10 a year. Grandparents are free. Video calls included. Prices subject to change.",
+    prijs_noot="<strong>Try everything free for 14 days, no credit card.</strong> Extra child: €10 a year or €2 a month. Video calls included, up to 10 hours of video a month; beyond that the call continues with audio only. All prices include VAT and are subject to change.",
     beloftes_h2="Our promises",
     beloftes=[("As little data as possible", "Your email address, and your phone number only if you add it. No address."),
               ("No ads from us", "Nestmundo never shows ads and has no in-app purchases."),
@@ -241,7 +251,7 @@ T["es"] = dict(
         ("Mi hijo no entiende a la profe.", "Aprender antes de la mudanza, con recompensas, en dos idiomas."),
         ("No sé qué ve en la tableta.", "Solo los canales y juegos que tú apruebas."),
         ("Un anuncio cada treinta segundos y luego: compra 500 diamantes.", "Más de 60 juegos sin anuncios ni compras."),
-        ("Los abuelos se lo pierden todo.", "Videollamadas y jugar juntos, sin contraseña."),
+        ("Los abuelos se lo pierden todo.", "Videollamadas, juegos y cuentos leídos, sin contraseña."),
         ("Aquí todavía no conocemos a nadie.", "Tablón de anuncios, salidas y una guía de empresas recomendadas."),
         ("¿Qué tengo que hacer ahora?", "Un plan paso a paso en una línea de tiempo."),
     ],
@@ -275,6 +285,10 @@ T["es"] = dict(
                  "Solo con tu familia, nunca grabadas, en servidores europeos.",
                  "Ven lo que aprenden los nietos y pueden mandar un pulgar arriba."],
              foto="opaoma", scherm="bellen-spelen", staand=False, alt="Abuelos en videollamada", salt="Videollamada y juego"),
+        dict(label='Los abuelos leen en voz alta', h='Los abuelos leen cuentos, aunque estén a 2.000 kilómetros',
+             p='Un cuento antes de dormir con la voz del abuelo o la abuela. Justo lo que más se echa de menos cuando vives lejos.',
+             li=['Libros ilustrados con historias propias y nuevas, dentro de la app.', 'Los abuelos graban un libro, o un cuento suyo, con un enlace de WhatsApp. Sin cuenta ni contraseña.', 'Tu hijo escucha la voz de los abuelos y pasa las páginas a la vez.', 'Las grabaciones son privadas, solo para tu familia. Se borran con un toque.', 'Guarda un libro con la voz de la abuela como archivo de audio, para siempre.'],
+             foto=None, scherm=None, staand=False, alt='', salt="", mock={'titel': 'La gran aventura de la mudanza', 'door': 'Leído por la abuela Ans', 'link': 'Enlace por WhatsApp', 'prive': 'Solo para tu familia', 'bewaar': 'Guardar como audio'}),
         dict(label="Tablón, salidas y guía", h="Orientarte y conocer a otras familias",
              p="En un país nuevo empiezas socialmente desde cero.",
              li=["Un tablón por región: pedir ayuda, compartir un consejo, hacer algo juntos.",
@@ -297,13 +311,14 @@ T["es"] = dict(
            ("Años 1 y 2", "El idioma sigue creciendo, nuevos amigos, los abuelos de visita. Impuestos en dos países, explicados.")],
     ook="¿No os mudáis? Nestmundo sirve para cualquier familia: juegos sin anuncios, control sobre lo que ve tu hijo, aprender para ganar tiempo de juego y llamadas con los abuelos. La guía de mudanza solo se activa si emigras.",
     prijs_label="Precios", prijs_h2="Una suscripción por familia, todo incluido",
+    prijs_sub="Una familia son 2 padres y 3 hijos. Cada plan cubre a toda la familia, no a una persona. Los abuelos no cuentan.",
     plannen=[
-        dict(naam="Anual", prijs="€40", per="/año", tekst="2 padres y 3 hijos, todo incluido. Son €3,33 al mes.", uit=False),
-        dict(naam="Familia fundadora", prijs="€25", per="/año", tekst="Para las primeras 250 familias: €89 los primeros 3 años, después siempre €25 al año. Además, un año gratis para una familia amiga y voto sobre nuevas funciones.", uit=True, tag="Primeras 250 familias"),
-        dict(naam="Mensual", prijs="€5", per="/mes", tekst="Cancela cuando quieras.", uit=False),
+        dict(naam="Anual", prijs="€40", per="/año", tekst="Para toda la familia. Son €3,33 al mes.", uit=False),
+        dict(naam="Familia fundadora", prijs="€25", per="/año", tekst="Para toda la familia, solo para las primeras 250 familias: €89 los primeros 3 años, después siempre €25 al año. Además, un año gratis para una familia amiga y voto sobre nuevas funciones.", uit=True, tag="Primeras 250 familias"),
+        dict(naam="Mensual", prijs="€5", per="/mes", tekst="Para toda la familia. Cancela cuando quieras.", uit=False),
     ],
     plan_knop="Apúntate", plan_knop_founder="Sé familia fundadora",
-    prijs_noot="<strong>Prueba todo gratis durante 14 días, sin tarjeta.</strong> Hijo adicional €10 al año. Los abuelos no cuentan. Videollamadas incluidas. Precios sujetos a cambios.",
+    prijs_noot="<strong>Prueba todo gratis durante 14 días, sin tarjeta.</strong> Hijo adicional: €10 al año o €2 al mes. Videollamadas incluidas, hasta 10 horas de vídeo al mes; después la llamada sigue solo con audio. Todos los precios incluyen IVA y están sujetos a cambios.",
     beloftes_h2="Nuestras promesas",
     beloftes=[("Los mínimos datos posibles", "Tu correo, y tu móvil solo si lo añades tú. Sin dirección."),
               ("Sin anuncios nuestros", "Nestmundo nunca muestra anuncios ni tiene compras en la app."),
@@ -343,6 +358,7 @@ EXTRA = {
            "Na dertig seconden spelen kwam er een reclame van dertig seconden. En daarna: koop 500 diamanten.",
            "De eerste week kwam ze huilend thuis. Ze had de hele dag niks verstaan.",
            "Het afscheid op Schiphol was het zwaarst. Voor ons, maar vooral voor opa en oma.",
+           'Elke avond las oma voor. Nu woont zij in Utrecht en wij in Málaga.',
            "Ik wil best afspreken met andere ouders. Maar niet meteen in vijf WhatsApp-groepen met mensen die ik niet ken.",
            "Thuis had alles zijn plek. Hier weet niemand meer wie de tafel afruimt."],
         cap={"kind-home": "Je kind ziet zelf hoeveel speeltijd er nog is", "vastzetten": "Per apparaat: vastzetten of niet",
@@ -362,6 +378,7 @@ EXTRA = {
            "After thirty seconds of play came a thirty-second ad. Then: buy 500 diamonds.",
            "The first week she came home in tears. She hadn't understood a thing all day.",
            "Saying goodbye at the airport was the hardest part. For us, but mostly for the grandparents.",
+           'Grandma read to them every night. Now she lives in Utrecht and we live in Málaga.',
            "I'd love to meet other parents. Just not in five WhatsApp groups with strangers straight away.",
            "At home everything had its place. Here nobody knows who clears the table anymore."],
         cap={"kind-home": "Your child sees how much play time is left", "vastzetten": "Per device: lock it or not",
@@ -381,6 +398,7 @@ EXTRA = {
            "Tras treinta segundos de juego, un anuncio de treinta segundos. Y luego: compra 500 diamantes.",
            "La primera semana volvía a casa llorando. No había entendido nada en todo el día.",
            "La despedida en el aeropuerto fue lo más duro. Para nosotros, pero sobre todo para los abuelos.",
+           'La abuela les leía cada noche. Ahora ella vive en Utrecht y nosotros en Málaga.',
            "Me encantaría quedar con otros padres. Pero no en cinco grupos de WhatsApp con desconocidos.",
            "En casa todo tenía su sitio. Aquí ya nadie sabe quién recoge la mesa."],
         cap={"kind-home": "Tu hijo ve cuánto tiempo de juego le queda", "vastzetten": "Por dispositivo: bloquear o no",
@@ -402,11 +420,12 @@ BEELD = [
     dict(foto=None, pos="", schermen=[("games", "tab")]),
     dict(foto="taal", pos="center 35%", schermen=[("leren-sommen", "tab"), ("topo", "tab"), ("taal-ouders", "tel")]),
     dict(foto="opaoma", pos="center 30%", schermen=[("bellen-spelen", "tab"), ("opa-home", "tel"), ("uitnodiging", "tel")]),
+    dict(foto=None, pos="", schermen=[], voorlezen=True),
     dict(foto="contacten", pos="center 75%", schermen=[("kaart-lijst", "tab"), ("prikbord", "tel"), ("chat-vertaald", "tel")]),
     dict(foto="klusjes", pos="center 65%", schermen=[("klusjes", "tab"), ("klusjes-feest", "tab")]),
 ]
 
-ZORG_ANKERS = ["onderwerp-2", "onderwerp-0", "onderwerp-1", "onderwerp-3", "onderwerp-4", "reis"]
+ZORG_ANKERS = ["onderwerp-2", "onderwerp-0", "onderwerp-1", "onderwerp-3", "onderwerp-5", "reis"]
 
 # Logo: N met nestje, groen vogeltje en wereldbol, plus woordmerk (versie voor donkere achtergrond).
 # Alle logobestanden staan in logo/.
@@ -444,7 +463,7 @@ EXTRA2 = {
                stap="Fase", meer="Leer más", formkop="Gratis y sin compromiso"),
 }
 
-TINTEN = ["perzik", "lucht", "zon", "mint", "lucht", "perzik"]
+TINTEN = ["perzik", "lucht", "zon", "mint", "perzik", "lucht", "perzik"]
 
 
 def apparaat(p, bestand, soort, alt, extra=""):
@@ -468,6 +487,27 @@ def visual(p, b, f, x):
     foto = (f'<img class="foto" src="{p}assets/foto/{b["foto"]}.webp" alt="{e(f["alt"])}" width="1280" height="720" '
             f'loading="lazy" style="object-position:{b["pos"]}">') if b["foto"] else ""
     return f'<div class="visual">{foto}{lagen}</div>'
+
+
+def voorlees_visual(m):
+    """Nagebouwd scherm van een ingesproken prentenboek (geen echte schermafbeelding)."""
+    golf = "".join(f'<i style="--h:{h}"></i>' for h in (30, 55, 40, 75, 60, 90, 45, 70, 35, 80, 50, 65, 25, 55, 85, 40, 60, 30, 70, 45, 55, 35, 65, 40))
+    ico_link = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>'
+    ico_slot = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>'
+    ico_down = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>'
+    omslag = ('<svg viewBox="0 0 200 150" aria-hidden="true"><defs><linearGradient id="nacht" x1="0" y1="0" x2="0" y2="1">'
+              '<stop offset="0" stop-color="#1f4e79"/><stop offset="1" stop-color="#6b5ca5"/></linearGradient></defs>'
+              '<rect width="200" height="150" fill="url(#nacht)"/><circle cx="160" cy="32" r="14" fill="#ffe2a8"/><circle cx="166" cy="27" r="12" fill="#3c4f8a"/>'
+              '<g fill="#fff" opacity=".8"><circle cx="30" cy="25" r="1.6"/><circle cx="62" cy="14" r="1.2"/><circle cx="110" cy="30" r="1.4"/><circle cx="88" cy="52" r="1"/></g>'
+              '<path d="M0 118 Q50 96 100 112 T200 104 V150 H0Z" fill="#2c6a5a"/><rect x="64" y="84" width="44" height="34" fill="#f6c9ad"/>'
+              '<path d="M58 88 L86 64 L114 88Z" fill="#c8643b"/><rect x="80" y="100" width="12" height="18" fill="#7a3518"/><rect x="70" y="92" width="8" height="8" fill="#ffe2a8"/>'
+              '<rect x="96" y="92" width="8" height="8" fill="#ffe2a8"/><path d="M130 118 l14-30 l14 30z" fill="#1f5848"/></svg>')
+    return (f'<div class="visual voorlees"><div class="boekkaart">'
+            f'<div class="omslag">{omslag}</div>'
+            f'<div class="speler"><div class="sp-kop"><div><b>{e(m["titel"])}</b><span>{e(m["door"])}</span></div>'
+            f'<span class="afspelen" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></div>'
+            f'<div class="golf" aria-hidden="true">{golf}</div><div class="tijd"><span>1:24</span><span>4:12</span></div></div></div>'
+            f'<div class="labels"><span>{ico_link}{e(m["link"])}</span><span>{ico_slot}{e(m["prive"])}</span><span>{ico_down}{e(m["bewaar"])}</span></div></div>')
 
 
 def pagina(lang):
@@ -503,7 +543,13 @@ def pagina(lang):
         tekst = (f'<div class="tekst reveal"><span class="pill">{e(f["label"])}</span><h2>{e(f["h"])}</h2>'
                  f'<blockquote class="citaat"><q>{e(x["q"][i])}</q></blockquote><p class="zacht">{e(f["p"])}</p>'
                  f'<ul class="vinkjes">{li}</ul>{eerlijk}</div>')
-        if b["foto"] is None:
+        if b.get("voorlezen"):
+            om = " om" if teller % 2 else ""
+            teller += 1
+            blokken.append(
+                f'<section class="onderwerp" id="onderwerp-{i}"><div class="wrap grid2{om}">{tekst}'
+                f'<div class="reveal tint {TINTEN[i]}">{voorlees_visual(f["mock"])}</div></div></section>')
+        elif b["foto"] is None:
             cijfers = "".join(f"<div><b>{e(a)}</b><span>{e(c)}</span></div>" for a, c in t["cijfers"])
             games = apparaat(p, "games", "tab", x["cap"]["games"])
             blokken.append(
@@ -600,7 +646,7 @@ def pagina(lang):
 </div></section>
 
 <section class="sectie" id="prijzen"><div class="wrap">
-<div class="kop mid reveal"><span class="pill">{e(t["prijs_label"])}</span><h2>{e(t["prijs_h2"])}</h2></div>
+<div class="kop mid reveal"><span class="pill">{e(t["prijs_label"])}</span><h2>{e(t["prijs_h2"])}</h2><p class="zacht" style="font-size:1.1rem;margin:0">{e(t["prijs_sub"])}</p></div>
 <div class="plannen">{plannen}</div>
 <p class="gratis reveal">{t["prijs_noot"]}</p>
 </div></section>
@@ -608,6 +654,7 @@ def pagina(lang):
 <section class="sectie kort"><div class="wrap">
 <div class="kop mid reveal"><h2>{e(t["beloftes_h2"])}</h2></div>
 <div class="beloftes">{beloftes}</div>
+<p class="meer-link reveal"><a href="{p}{TAALPAD[lang]}privacy/">{e(PRIVACY[lang]["link"])} →</a></p>
 </div></section>
 
 <section class="sectie" id="aanmelden"><div class="wrap">
@@ -638,14 +685,14 @@ def pagina(lang):
 <div class="veld vink"><input type="checkbox" id="f-ok" name="toestemming" value="ja" required><label for="f-ok">{e(t["f_ok"])}</label></div>
 <button class="btn groot" type="submit">{e(t["f_knop"])}</button>
 <div class="melding" id="wachtlijst-melding" role="status" aria-live="polite"></div>
-<p class="klein" style="margin:14px 0 0">{e(t["f_privacy"])}</p>
+<p class="klein" style="margin:14px 0 0">{e(t["f_privacy"])} <a href="{p}{TAALPAD[lang]}privacy/">{e(PRIVACY[lang]["menu"])}</a></p>
 </form>
 </div>
 </div></section>
 </main>
 
 <footer><div class="wrap">
-<div class="voet-rij"><span class="logo">{LOGO}</span><span>www.nestmundo.com · {voettalen}</span></div>
+<div class="voet-rij"><span class="logo">{LOGO}</span><span>www.nestmundo.com · {voettalen} · <a href="{p}{TAALPAD[lang]}privacy/">{e(PRIVACY[lang]["menu"])}</a></span></div>
 <div>{e(t["voet"])}</div>
 <div>© 2026 Nestmundo</div>
 </div></footer>
@@ -659,8 +706,162 @@ def pagina(lang):
 """
 
 
+# ---------------------------------------------------------------------------
+# Privacypagina: wat we bewaren, waarom en hoe lang
+# ---------------------------------------------------------------------------
+PRIVACY = {
+    "nl": dict(
+        titel="Privacy · wat Nestmundo bewaart en hoe lang", menu="Privacy", terug="Terug naar de homepage",
+        link="Wat we bewaren en hoe lang", label="Privacy",
+        h1="Wat we bewaren, waarom en hoe lang",
+        intro="Nestmundo is een app voor gezinnen met kinderen. Daarom gaan we zuinig om met gegevens: we bewaren alleen wat nodig is om de app te laten werken, en jij kunt het altijd zelf weer weghalen.",
+        kol=("Wat", "Waarom", "Hoe lang"),
+        rijen=[
+            ("Wachtlijst", "Je e-mailadres, en als je die invult je voornaam, verhuisplan, regio en aantal kinderen.", "Om je te laten weten wanneer je kunt beginnen.", "Tot de start, of tot je je afmeldt."),
+            ("Account van ouders", "Je e-mailadres. Je mobiele nummer alleen als je dat zelf invult. Geen adres.", "Om in te loggen en je gezin te beheren.", "Zolang je account bestaat."),
+            ("Kinderen", "Een voornaam of bijnaam, de groep of het niveau, en voortgang zoals stickers en speeltijd. Kinderen hebben geen e-mailadres of telefoonnummer.", "Zodat de app weet wat je kind al kan en hoeveel speeltijd er nog is.", "Zolang je account bestaat."),
+            ("Voorleesopnames", "De opnames waarin opa, oma of jij een boek of verhaal voorleest.", "Zodat je kind ze kan terugluisteren. Alleen jullie gezin hoort ze.", "Tot jij ze verwijdert. Dat kan per opname, met één tik."),
+            ("Videobellen", "Niets. Gesprekken worden nooit opgenomen.", "", "Niet van toepassing."),
+            ("Prikbord", "Je bericht en hooguit 4 foto's. De locatie halen we uit de foto's.", "Om iets te vragen of aan te bieden in je regio.", "Een bericht verdwijnt na 14 dagen."),
+            ("Chat", "Berichten tussen ouders.", "Om contact te houden met andere gezinnen.", "Tot je ze verwijdert of je account opheft."),
+            ("Betalingen", "Wie betaald heeft en welk abonnement. Kaart- en bankgegevens regelt de betaalprovider; die zien wij niet.", "Voor je abonnement en de facturen.", "Facturen 7 jaar, omdat de wet dat vraagt."),
+        ],
+        weg_h="Verwijderen is echt verwijderen",
+        weg=["Een voorleesopname, foto of bericht verwijder je zelf, op elk moment.",
+             "Verwijder je je account, dan halen we alles van je gezin direct weg: profielen, voortgang, foto's, opnames en berichten.",
+             "Uit onze back-ups is het binnen 30 dagen ook verdwenen. Alleen facturen bewaren we langer, omdat de wet dat vraagt."],
+        nooit_h="Wat we nooit doen",
+        nooit=["Gegevens verkopen of delen voor reclame.", "Reclame tonen in de app.", "Je adres vragen of de locatie van je kind bijhouden.",
+               "Kinderen laten chatten met mensen die jij niet hebt goedgekeurd.", "Volgcookies op deze website gebruiken."],
+        waar="Alle gegevens staan op servers in de Europese Unie.",
+        noot="Nestmundo is in ontwikkeling. Zo bouwen we de app. Bij de start komt er een volledige privacyverklaring.",
+    ),
+    "en": dict(
+        titel="Privacy · what Nestmundo keeps and for how long", menu="Privacy", terug="Back to the homepage",
+        link="What we keep and for how long", label="Privacy",
+        h1="What we keep, why, and for how long",
+        intro="Nestmundo is an app for families with children. So we are careful with data: we only keep what the app needs to work, and you can always remove it yourself.",
+        kol=("What", "Why", "How long"),
+        rijen=[
+            ("Waiting list", "Your email address, and if you fill them in, your first name, moving plans, region and number of children.", "To tell you when you can start.", "Until launch, or until you unsubscribe."),
+            ("Parent account", "Your email address. Your phone number only if you add it. No address.", "To log in and manage your family.", "As long as your account exists."),
+            ("Children", "A first name or nickname, school level, and progress such as stickers and play time. Children have no email address or phone number.", "So the app knows what your child can do and how much play time is left.", "As long as your account exists."),
+            ("Read-aloud recordings", "Recordings of grandparents, or you, reading a book or story.", "So your child can listen again. Only your family hears them.", "Until you delete them, one tap per recording."),
+            ("Video calls", "Nothing. Calls are never recorded.", "", "Not applicable."),
+            ("Notice board", "Your post and up to 4 photos. We remove the location from photos.", "To ask for or offer something in your region.", "A post disappears after 14 days."),
+            ("Chat", "Messages between parents.", "To stay in touch with other families.", "Until you delete them or close your account."),
+            ("Payments", "Who paid and which plan. Card and bank details are handled by the payment provider; we never see them.", "For your subscription and invoices.", "Invoices 7 years, because the law requires it."),
+        ],
+        weg_h="Deleting really means deleting",
+        weg=["You can delete a recording, photo or post yourself, at any time.",
+             "Close your account and we remove everything of your family straight away: profiles, progress, photos, recordings and messages.",
+             "It is also gone from our backups within 30 days. Only invoices are kept longer, because the law requires it."],
+        nooit_h="What we never do",
+        nooit=["Sell data or share it for advertising.", "Show ads in the app.", "Ask for your address or track your child's location.",
+               "Let children chat with people you have not approved.", "Use tracking cookies on this website."],
+        waar="All data is stored on servers in the European Union.",
+        noot="Nestmundo is in development. This is how we are building the app. A full privacy policy will follow at launch.",
+    ),
+    "es": dict(
+        titel="Privacidad · qué guarda Nestmundo y durante cuánto tiempo", menu="Privacidad", terug="Volver a la página principal",
+        link="Qué guardamos y durante cuánto tiempo", label="Privacidad",
+        h1="Qué guardamos, por qué y durante cuánto tiempo",
+        intro="Nestmundo es una app para familias con niños. Por eso cuidamos los datos: solo guardamos lo necesario para que la app funcione, y siempre puedes borrarlo tú.",
+        kol=("Qué", "Por qué", "Cuánto tiempo"),
+        rijen=[
+            ("Lista de espera", "Tu correo y, si los rellenas, tu nombre, planes de mudanza, región y número de hijos.", "Para avisarte cuando puedas empezar.", "Hasta el lanzamiento o hasta que te des de baja."),
+            ("Cuenta de los padres", "Tu correo. Tu móvil solo si lo añades tú. Sin dirección.", "Para entrar y gestionar tu familia.", "Mientras exista tu cuenta."),
+            ("Hijos", "Un nombre o apodo, el nivel escolar y el progreso, como pegatinas y tiempo de juego. Los niños no tienen correo ni teléfono.", "Para que la app sepa qué sabe tu hijo y cuánto tiempo de juego le queda.", "Mientras exista tu cuenta."),
+            ("Grabaciones de lectura", "Las grabaciones de los abuelos, o tuyas, leyendo un libro o un cuento.", "Para que tu hijo las vuelva a escuchar. Solo tu familia las oye.", "Hasta que las borres, con un toque por grabación."),
+            ("Videollamadas", "Nada. Las llamadas nunca se graban.", "", "No aplica."),
+            ("Tablón", "Tu anuncio y hasta 4 fotos. Quitamos la ubicación de las fotos.", "Para pedir u ofrecer algo en tu región.", "Un anuncio desaparece a los 14 días."),
+            ("Chat", "Mensajes entre padres.", "Para mantener el contacto con otras familias.", "Hasta que los borres o cierres tu cuenta."),
+            ("Pagos", "Quién pagó y qué plan. Los datos de tarjeta y banco los gestiona el proveedor de pagos; nosotros no los vemos.", "Para tu suscripción y las facturas.", "Facturas 7 años, porque lo exige la ley."),
+        ],
+        weg_h="Borrar es borrar de verdad",
+        weg=["Puedes borrar tú una grabación, foto o mensaje en cualquier momento.",
+             "Si cierras tu cuenta, borramos todo lo de tu familia al instante: perfiles, progreso, fotos, grabaciones y mensajes.",
+             "En 30 días también desaparece de nuestras copias de seguridad. Solo guardamos las facturas más tiempo, porque lo exige la ley."],
+        nooit_h="Lo que nunca hacemos",
+        nooit=["Vender datos o compartirlos para publicidad.", "Mostrar anuncios en la app.", "Pedir tu dirección o seguir la ubicación de tu hijo.",
+               "Dejar que los niños chateen con personas que no has aprobado.", "Usar cookies de seguimiento en esta web."],
+        waar="Todos los datos se guardan en servidores de la Unión Europea.",
+        noot="Nestmundo está en desarrollo. Así estamos construyendo la app. Al lanzarla publicaremos una política de privacidad completa.",
+    ),
+}
+
+
+def privacy_pagina(lang):
+    t, v = T[lang], PRIVACY[lang]
+    p = t["pad"] + "../"
+    home = f'{p}{TAALPAD[lang] or "./"}'
+    talen = "".join(
+        f'<a href="{p}{TAALPAD[l]}privacy/" hreflang="{l}" lang="{l}"{" aria-current=page" if l == lang else ""}>{l.upper()}</a>'
+        for l in ("nl", "en", "es"))
+    voettalen = " · ".join(f'<a href="{p}{TAALPAD[l]}privacy/" hreflang="{l}">{n}</a>'
+                           for l, n in (("nl", "Nederlands"), ("en", "English"), ("es", "Español")))
+    k = v["kol"]
+    rijen = "".join(
+        f'<div class="prow reveal"><h3>{e(a)}</h3><div><span class="pk">{e(k[0])}</span>{e(b)}</div>'
+        + (f'<div><span class="pk">{e(k[1])}</span>{e(c)}</div>' if c else '<div></div>')
+        + f'<div class="duur"><span class="pk">{e(k[2])}</span>{e(d)}</div></div>'
+        for a, b, c, d in v["rijen"])
+    weg = "".join(f"<li>{e(x)}</li>" for x in v["weg"])
+    nooit = "".join(f"<li>{e(x)}</li>" for x in v["nooit"])
+    return f"""<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(v["titel"])}</title>
+<meta name="description" content="{e(v["intro"])}">
+<link rel="canonical" href="{SITE}{TAALPAD[lang]}privacy/">
+<meta name="theme-color" content="#fffaf5">
+<link rel="icon" href="{p}assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{p}assets/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=inter:400,500,600,700,800&display=swap">
+<link rel="stylesheet" href="{p}assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="privacy">
+<header class="top"><div class="balk">
+<a class="logo" href="{home}">{LOGO_LICHT}</a>
+<nav class="menu"><a href="{home}">{e(v["terug"])}</a></nav>
+<div class="talen">{talen}</div>
+<a class="btn klein-btn" href="{home}#aanmelden">{e(t["cta"])}</a>
+</div></header>
+<main>
+<section class="hero klein-hero">
+<div class="blobs" aria-hidden="true"><span class="b1"></span><span class="b2"></span></div>
+<div class="wrap"><div class="hero-tekst">
+<span class="pill">{e(v["label"])}</span>
+<h1>{e(v["h1"])}</h1>
+<p class="lead">{e(v["intro"])}</p>
+</div></div></section>
+<section class="sectie kort"><div class="wrap smal">
+<div class="ptabel">{rijen}</div>
+<div class="pblok groen reveal"><h2>{e(v["weg_h"])}</h2><ul class="vinkjes">{weg}</ul></div>
+<div class="pblok reveal"><h2>{e(v["nooit_h"])}</h2><ul class="kruisjes">{nooit}</ul><p class="zacht" style="margin:16px 0 0">{e(v["waar"])}</p></div>
+<p class="gratis">{e(v["noot"])}</p>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div class="voet-rij"><span class="logo">{LOGO}</span><span>www.nestmundo.com · {voettalen}</span></div>
+<div>{e(t["voet"])}</div>
+<div>© 2026 Nestmundo</div>
+</div></footer>
+<script src="{p}assets/effecten.js"></script>
+</body>
+</html>
+"""
+
+
 for lang in ("nl", "en", "es"):
     uit = ROOT / TAALPAD[lang] / "index.html"
     uit.parent.mkdir(parents=True, exist_ok=True)
     uit.write_text(pagina(lang), encoding="utf-8")
+    print("geschreven:", uit.relative_to(ROOT))
+    uit = ROOT / TAALPAD[lang] / "privacy" / "index.html"
+    uit.parent.mkdir(parents=True, exist_ok=True)
+    uit.write_text(privacy_pagina(lang), encoding="utf-8")
     print("geschreven:", uit.relative_to(ROOT))
