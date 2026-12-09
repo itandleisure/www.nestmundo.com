@@ -71,11 +71,22 @@ RIJEN = [
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"),
         "fl": C("j", "Daar is het voor gemaakt", "That is what it is built for", "Está hecha para eso"),
     }, False),
-    (dict(nl="Spelletjes zonder reclame", en="Games without ads", es="Juegos sin anuncios"), {
-        "nm": C("j"),
-        "duo": C("d", "Gratis versie heeft reclame", "Free version has ads", "La versión gratis tiene anuncios"),
-        "squla": C("j"), "anton": C("j"), "khan": C("j"), "fl": C("-"),
+    (dict(nl="Spelletjes om gewoon te spelen", en="Games just for fun", es="Juegos solo para divertirse"), {
+        "nm": C("j", "Ruim 60, ook gewoon voor de lol", "Over 60, also just for fun", "Más de 60, también solo por diversión"),
+        "duo": C("n", "Alles draait om leren", "Everything is about learning", "Todo gira en torno a aprender"),
+        "squla": C("d", "Kleine spelletjes als beloning", "Small games as a reward", "Pequeños juegos como premio"),
+        "anton": C("d", "Mini-games met verdiende munten", "Mini-games with earned coins", "Minijuegos con monedas ganadas"),
+        "khan": C("n", "Leeractiviteiten, geen losse spelletjes", "Learning activities, no separate games", "Actividades de aprendizaje, no juegos aparte"),
+        "fl": C("-"),
     }, False),
+    (dict(nl="Zonder reclame", en="No ads", es="Sin anuncios"), {
+        "nm": C("j"),
+        "duo": C("d", "Gratis versie heeft reclame, betaalde niet", "Free version has ads, paid does not", "La versión gratis tiene anuncios, la de pago no"),
+        "squla": C("j", "Betaald abonnement", "Paid subscription", "Suscripción de pago"),
+        "anton": C("j", "Ook de gratis versie", "Even the free version", "También la versión gratis"),
+        "khan": C("j", "Helemaal gratis, zonder reclame", "Completely free, no ads", "Totalmente gratis, sin anuncios"),
+        "fl": C("-"),
+    }, True),
     (dict(nl="Videobellen met opa en oma", en="Video calls with grandparents", es="Videollamadas con los abuelos"), {
         "nm": C("j", "En tegelijk samen spelen", "And play together during the call", "Y jugar juntos a la vez"),
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
