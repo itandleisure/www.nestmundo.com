@@ -370,6 +370,246 @@ PAGINAS["ouderlijk-toezicht-tablet/"] = dict(
 )
 
 
+PAGINAS["emigreren-naar-spanje-met-kinderen/"] = dict(
+    lang="nl",
+    titel="Emigreren naar Spanje met kinderen: stap voor stap · Nestmundo",
+    omschrijving="Emigreren naar Spanje met kinderen? Uitschrijven, school, NIE-nummer, zorgverzekering: in Nestmundo staat alles op een tijdlijn bij je vertrekdatum, met uitleg en de officiële bron.",
+    label="Emigreren naar Spanje",
+    kaart="Uitschrijven, een school, een NIE-nummer, de zorgverzekering. Waar begin je? Alles op een tijdlijn, bij jullie vertrekdatum.",
+    h1="Emigreren naar Spanje met kinderen: stap voor stap",
+    lead="Uitschrijven, een school zoeken, een NIE-nummer aanvragen, de zorgverzekering regelen. En dat allemaal naast je werk en de kinderen. Waar begin je, en wat moet eerst? In Nestmundo staat het op een tijdlijn, bij jullie eigen vertrekdatum.",
+    film=dict(bestand="emigreren-naar-spanje-met-kinderen-nl", duur="PT32S", datum="2026-12-10",
+              naam="Emigreren naar Spanje met kinderen, stap voor stap",
+              uitleg="Kort filmpje met Mila, Teo en Nesto over de verhuisgids in Nestmundo."),
+    blokken=[
+        dict(h="Waarom emigreren met kinderen zo veel lijkt", p=[
+            "Alleen al de papieren zijn een flinke lijst. En met kinderen komt er nog meer bij: een school kiezen, ze afmelden bij de oude school, de kinderbijslag, de huisarts.",
+            "Veel informatie staat verspreid over websites van gemeentes, ministeries en forums. Wat geldt er voor jullie, en in welke volgorde? Dat moet je zelf uitzoeken.",
+        ]),
+        dict(h="Wat er ongeveer wanneer aan de beurt is", p=[
+            "Elk gezin is anders, maar zo ziet de volgorde er voor een verhuizing van Nederland naar Spanje meestal uit:",
+        ], tabel=[
+            ("Een half jaar ervoor", "Paspoorten en ID-kaarten nakijken, een school kiezen en aanmelden, het NIE-nummer aanvragen, de kinderen alvast Spaans laten oefenen"),
+            ("Drie maanden ervoor", "Zorgverzekering in Spanje regelen, een verhuizer boeken, een gestor of fiscalist zoeken"),
+            ("Een maand ervoor", "Kinderen afmelden bij school, de kinderbijslag (SVB) en toeslagen regelen, de Nederlandse zorgverzekering stoppen, medische papieren verzamelen"),
+            ("Vlak voor vertrek", "Uitschrijven bij de gemeente, je DigiD houden"),
+            ("De eerste maanden", "Inschrijven bij de gemeente (empadronamiento), een bankrekening openen, de school afronden, registreren als EU-burger, zorgkaart en huisarts"),
+        ], na=[
+            "Regels veranderen. Kijk daarom bij elke stap altijd even op de officiële website. In Nestmundo staat die link er steeds bij.",
+        ]),
+        dict(h="Zo helpt de verhuisgids in Nestmundo", lijst=[
+            "Je kiest waar jullie nu wonen en waar jullie heen gaan. Bijvoorbeeld van Nederland naar Spanje.",
+            "Je vult (ongeveer) jullie vertrekdatum in. Dan zie je bij elke stap wanneer hij aan de beurt is, en wat er binnenkort komt.",
+            "Bij elke stap staat uitleg in gewone taal en een link naar de officiële bron.",
+            "Je zet een stap op “Hier ben ik mee bezig” of vinkt hem af als hij klaar is. Bovenaan zie je waar je staat.",
+            "Ergens niet uit? Stel je vraag bij die stap aan andere gezinnen die het al gedaan hebben.",
+        ]),
+    ],
+    wij=dict(h="Zo doet Nestmundo het", lijst=[
+        "De stappen zijn in december 2026 nagekeken, en we houden ze bij.",
+        "Andere gezinnen zien nooit je naam. Bij een vraag of antwoord staat alleen “Een gezin”.",
+        "Telefoonnummers, e-mailadressen en links worden automatisch uit vragen en antwoorden gehaald.",
+        "De verhuisgids werkt ook zonder internet, met de laatst bewaarde stand.",
+        "Voor de kinderen is er het verhuisavontuur: korte hoofdstukken die ze voorbereiden op de grote reis.",
+    ], eerlijk="De verhuisgids geeft uitleg en de volgorde, maar is geen juridisch of fiscaal advies. Voor je eigen situatie blijft een gestor of adviseur slim."),
+    vragen=[
+        ("Werkt de verhuisgids ook voor andere landen?",
+         "Ja. Je kiest waar jullie nu wonen (Nederland, Spanje, Italië of een ander land) en waar jullie heen gaan (Spanje, Italië of Nederland). De stappen passen zich daarop aan."),
+        ("Wat is een NIE-nummer?",
+         "Het NIE is je Spaanse identificatienummer, een soort BSN. Je hebt het nodig voor bijna alles, van een huurcontract tot een bankrekening. Je vraagt het aan bij het Spaanse consulaat, of na aankomst bij de politie (Extranjería)."),
+        ("Moet ik eerst een school hebben voordat we gaan?",
+         "Het is slim om dat ruim van tevoren te regelen. Aanmelden voor openbare scholen gaat per regio en heeft vaste periodes, vaak in het voorjaar. In de verhuisgids staat dit daarom een half jaar voor vertrek."),
+    ],
+    verder=[("kind-voorbereiden-op-verhuizing/", "Je kind voorbereiden op de verhuizing"), ("kind-naar-spaanse-school/", "Je kind naar een Spaanse school: zo went het sneller")],
+)
+
+
+PAGINAS["opa-en-oma-op-afstand/"] = dict(
+    lang="nl",
+    titel="Opa en oma op afstand: voorlezen in hun eigen stem · Nestmundo",
+    omschrijving="Opa en oma wonen ver weg? In Nestmundo lezen ze een boekje voor in hun eigen stem, via een link in WhatsApp. Zonder account, en de opnames blijven binnen jullie gezin.",
+    label="Opa en oma op afstand",
+    kaart="Oma woont in Nederland, jullie in Spanje. Zo leest oma toch voor het slapengaan voor, in haar eigen stem.",
+    h1="Opa en oma op afstand: toch samen voorlezen",
+    lead="Voorlezen voor het slapengaan, dat deden ze altijd samen. Nu woont oma in Nederland en jullie in Spanje. In Nestmundo leest oma gewoon voor, in haar eigen stem. Ook als ze niet naast het bed zit.",
+    film=dict(bestand="opa-en-oma-op-afstand-nl", duur="PT30S", datum="2026-12-10",
+              naam="Oma's stem, altijd dichtbij",
+              uitleg="Kort filmpje met Mila, Oma Rosa en Nesto over voorlezen op afstand."),
+    blokken=[
+        dict(h="Waarom de afstand zo voelt", p=[
+            "Voor opa en oma is een verhuizing van de kleinkinderen vaak het zwaarst. Even langskomen kan niet meer, en een videogesprek met een kleuter duurt meestal maar een paar minuten.",
+            "Kinderen vergeten snel. Juist kleine, vaste dingen, zoals de stem van oma bij het slapengaan, houden het contact warm.",
+        ]),
+        dict(h="Zo leest oma voor in Nestmundo", lijst=[
+            "Jij maakt in de app een persoonlijke inspreeklink voor opa of oma, en stuurt die via WhatsApp.",
+            "Opa of oma opent de link en spreekt een boekje in, bladzijde voor bladzijde. Zonder account en zonder wachtwoord.",
+            "Ze mogen de tekst ook aanpassen, of op hun eigen manier vertellen.",
+            "Je kind kiest daarna wie er voorleest: “Oma leest voor”. De bladzijde slaat vanzelf om als oma klaar is.",
+            "De opname staat ook op de tablet, dus voorlezen werkt ook zonder internet.",
+        ]),
+        dict(h="Welke boekjes?", p=[
+            "Nestmundo heeft eigen voorleesboekjes, zelf geschreven en getekend, voor elke leeftijdsgroep. Bestaande boeken van uitgevers staan er niet in: die mogen we niet zonder licentie aan andere gezinnen aanbieden.",
+        ]),
+    ],
+    wij=dict(h="Zo blijft het privé", lijst=[
+        "Alleen jullie eigen gezin hoort de opnames.",
+        "Met de link kan opa of oma alleen de eigen opnames maken, beluisteren en weghalen. Verder niets van het gezin.",
+        "Je kunt een link altijd intrekken.",
+        "Haal je opa of oma weg uit het gezin, dan gaan ook alle opnames weg.",
+        "Wil je een ingesproken boekje bewaren? Dan zet je het als bestand op je eigen telefoon.",
+    ]),
+    vragen=[
+        ("Moet oma een app installeren?",
+         "Nee. Oma opent gewoon de link uit WhatsApp op haar telefoon. Geen account, geen wachtwoord."),
+        ("Kan opa ook voorlezen?",
+         "Ja. Opa, oma, jijzelf of je partner: iedereen kan een boekje inspreken. Je kind kiest wie er voorleest."),
+        ("Wat als er nog geen opname is?",
+         "Dan leest de voorleesstem van de tablet voor, en licht het woord op dat wordt gelezen. Vanaf 6 jaar kan je kind ook zelf lezen: tik op een woord om het te horen."),
+    ],
+    verder=[("nederlands-blijven-spreken/", "Nederlands blijven spreken, ook als je kind de hele dag Spaans hoort"), ("samen-spelen-met-vriendjes/", "Online spelen met vrienden, ook als je ver weg woont")],
+)
+
+
+PAGINAS["kind-naar-spaanse-school/"] = dict(
+    lang="nl",
+    titel="Je kind naar een Spaanse school: zo went het sneller · Nestmundo",
+    omschrijving="Je kind gaat naar een Spaanse school en verstaat nog bijna niets? In Nestmundo leert het Spaanse woordjes met spelletjes en plaatjes, alles voorgelezen, op het eigen niveau.",
+    label="Naar een Spaanse school",
+    kaart="De juf praat snel, en je kind verstaat er bijna niets van. Zo leert het thuis alvast Spaans, met spelletjes en plaatjes.",
+    h1="Je kind naar een Spaanse school: zo voelt het sneller vertrouwd",
+    lead="De eerste dag op een Spaanse school. De juf praat snel, de andere kinderen kennen elkaar al, en je kind verstaat er bijna niets van. Elke dag een beetje Spaans oefenen maakt die eerste weken een stuk makkelijker.",
+    film=dict(bestand="kind-naar-spaanse-school-nl", duur="PT27S", datum="2026-12-10",
+              naam="Je kind naar een Spaanse school",
+              uitleg="Kort filmpje met Teo, de juf en Nesto over Spaans leren voor de nieuwe school."),
+    blokken=[
+        dict(h="Waarom de eerste weken zo zwaar zijn", p=[
+            "Kinderen leren een nieuwe taal snel, maar niet in een week. In het begin snappen ze de uitleg niet, durven ze niets te vragen en spelen ze in de pauze soms alleen.",
+            "Een paar honderd woordjes maken al veel verschil: jas, wc, eten, drinken, spelen, de getallen en de kleuren. Dan kan je kind zich redden, en durft het meer.",
+        ]),
+        dict(h="Zo oefent je kind Spaans in Nestmundo", lijst=[
+            "Je zet in de app de taal die je kind leert op Spaans.",
+            "Je kind hoort een Spaans woord en kiest het goede plaatje. Alles wordt voorgelezen, dus ook kleuters die nog niet lezen kunnen meedoen.",
+            "Ook klokkijken en het winkeltje kunnen in het Spaans, met de uitleg in het Nederlands erbij.",
+            "Het niveau past zich aan: gaat het goed, dan wordt het moeilijker. Gaat het nog niet, dan oefent je kind wat langer op hetzelfde niveau.",
+            "Bij goed oefenen verdient je kind een sticker en extra speeltijd.",
+        ]),
+        dict(h="Wil je meer? Een taalcoach", p=[
+            "Wil je dat je kind sneller vooruitgaat, of heeft het extra hulp nodig bij de nieuwe school? Dan boek je in de app online les bij een taalcoach Spaans. Je begint met een gratis kennismaking van 15 minuten.",
+            "Tijdens de les kun je meekijken op je telefoon, als je wilt. Na elke les lees je het verslag van de coach.",
+        ]),
+    ],
+    wij=dict(h="Zo doet Nestmundo het", lijst=[
+        "Geen reclame, en geen knoppen die je kind naar andere apps of filmpjes sturen.",
+        "Alle taalcoaches zijn door ons gescreend, met een bewijs van goed gedrag.",
+        "De verhuisgids herinnert je er een half jaar voor vertrek aan om je kind alvast Spaans te laten oefenen.",
+    ]),
+    vragen=[
+        ("Vanaf welke leeftijd kan mijn kind Spaans oefenen?",
+         "Vanaf 3 jaar. Voor kleuters gaat alles met plaatjes en wordt alles voorgelezen. Hoe ouder je kind, hoe meer uitdaging."),
+        ("Vergeet mijn kind dan zijn Nederlands niet?",
+         "Daar letten we ook op. Je kunt kiezen welke taal je kind oefent, en met een taalcoach Nederlands blijft het Nederlands op peil."),
+        ("Hoe kies ik een school in Spanje?",
+         "Je kind wordt meestal ingedeeld bij een school in de buurt van jullie adres. Aanmelden gaat per regio, met vaste periodes. In de verhuisgids van Nestmundo staat precies wanneer je wat doet, met de officiële bron."),
+    ],
+    verder=[("nederlands-blijven-spreken/", "Nederlands blijven spreken, ook als je kind de hele dag Spaans hoort"), ("online-bijles-meekijken/", "Online bijles: zie zelf wat er in de les gebeurt")],
+)
+
+
+PAGINAS["kind-voorbereiden-op-verhuizing/"] = dict(
+    lang="nl",
+    titel="Je kind voorbereiden op de verhuizing naar het buitenland · Nestmundo",
+    omschrijving="Verhuizen naar het buitenland is voor je kind een grote stap. In Nestmundo gaat je kind op verhuisavontuur: 18 korte hoofdstukken op weg naar de vertrekdatum, met een praatkaartje voor jou.",
+    label="Je kind voorbereiden op de verhuizing",
+    kaart="Voor jou een avontuur, voor je kind een hele grote stap. Zo bereid je je kind voor, met korte hoofdstukken tot de vertrekdatum.",
+    h1="Je kind voorbereiden op de verhuizing: samen klaar voor de grote reis",
+    lead="Voor jou is de verhuizing een avontuur. Voor je kind is het een hele grote stap. Wie ga ik missen? Hoe ziet mijn nieuwe kamer eruit? In Nestmundo gaat je kind op verhuisavontuur, en zie jij wat je kind bezighoudt.",
+    film=dict(bestand="kind-voorbereiden-op-verhuizing-nl", duur="PT29S", datum="2026-12-10",
+              naam="Samen klaar voor de grote reis",
+              uitleg="Kort filmpje met Mila en Nesto over het verhuisavontuur in Nestmundo."),
+    blokken=[
+        dict(h="Waarom kinderen het moeilijk vinden", p=[
+            "Kinderen kiezen niet zelf voor een verhuizing. Ze laten vriendjes, school, opa en oma en hun eigen kamer achter, en weten niet goed wat er komt.",
+            "Vaak praten ze er niet uit zichzelf over. Dan merk je het pas aan slecht slapen, boosheid of stil zijn. Het helpt als je kind er rustig en stap voor stap aan kan wennen, en als jij weet wat er in dat hoofdje omgaat.",
+        ]),
+        dict(h="Zo werkt het verhuisavontuur", lijst=[
+            "Het avontuur heeft 18 korte hoofdstukken: waarom we gaan, het nieuwe land, wie ga ik missen, gevoelens, een herinneringen-doos, de koffer, afscheid, contact houden, de reis en de eerste weken.",
+            "De hoofdstukken gaan vanzelf open, op weg naar de vertrekdatum. In het half jaar ervoor ongeveer eens per tien dagen. Is de aanloop korter, dan worden ze eerlijk over de tijd verdeeld.",
+            "Voor 3 tot 7 jaar wordt alles voorgelezen, kiest je kind met plaatjes en tekent het in plaats van te schrijven.",
+            "Voor 8 tot 12 jaar zijn er dagboekvragen, en vanaf 10 jaar diepere vragen.",
+            "Elk hoofdstuk geeft een stempel op het eigen pad. Geen punten of speeltijd: het gaat om het verhaal.",
+        ]),
+        dict(h="Wat jij als ouder ziet", lijst=[
+            "Per hoofdstuk zie je wat je kind koos en schreef.",
+            "Je krijgt een praatkaartje voor aan tafel, met een vraag om samen over te praten.",
+            "De dag voordat een hoofdstuk opengaat, krijg je een melding met uitleg hoe je je kind kunt begeleiden.",
+            "Wil je een hoofdstuk eerder openzetten? Dat kan.",
+        ]),
+    ],
+    wij=dict(h="Zo doet Nestmundo het", lijst=[
+        "Wat je kind kiest en schrijft, blijft binnen jullie gezin.",
+        "Het avontuur werkt ook zonder internet.",
+        "Het begint vanzelf zodra je in de verhuisgids een vertrekdatum invult.",
+    ]),
+    vragen=[
+        ("Vanaf welke leeftijd is het verhuisavontuur?",
+         "Vanaf 3 jaar. Er zijn twee niveaus: 3 tot 7 jaar met plaatjes en voorlezen, en 8 tot 12 jaar met dagboekvragen."),
+        ("Hoe lang van tevoren begin ik?",
+         "Het liefst een half jaar voor vertrek. Dan gaat er ongeveer elke tien dagen een hoofdstuk open. Is het korter, dan past het avontuur zich aan."),
+        ("Kunnen broertjes en zusjes het allebei doen?",
+         "Ja. Elk kind heeft een eigen pad, op het eigen niveau. Jij ziet per kind wat het koos en schreef."),
+    ],
+    verder=[("emigreren-naar-spanje-met-kinderen/", "Emigreren naar Spanje met kinderen: stap voor stap"), ("opa-en-oma-op-afstand/", "Opa en oma op afstand: toch samen voorlezen")],
+)
+
+
+PAGINAS["nieuw-in-spanje/"] = dict(
+    lang="nl",
+    titel="Nieuw in Spanje met kinderen: uitjes en vragen aan andere gezinnen · Nestmundo",
+    omschrijving="Net verhuisd naar Spanje? Vind speeltuinen, stranden en restaurants met speelhoek, getipt door andere gezinnen. En stel je vragen over school, papieren of de huisarts.",
+    label="Nieuw in Spanje",
+    kaart="Waar is een leuke speeltuin? En hoe vind je een huisarts? Uitjes getipt door gezinnen, en antwoorden van wie je voorging.",
+    h1="Nieuw in Spanje met kinderen: zo voel je je sneller thuis",
+    lead="Net verhuisd. Waar is een leuke speeltuin? Een strand voor kleine kinderen? Een restaurant met een speelhoek? En hoe zit het met school, papieren of de huisarts? In Nestmundo helpen gezinnen die je voorgingen.",
+    film=dict(bestand="nieuw-in-spanje-nl", duur="PT29S", datum="2026-12-10",
+              naam="Nieuw in Spanje: uitjes en vragen",
+              uitleg="Kort filmpje met Mila, Teo en Nesto over de uitjeskaart en de community in Nestmundo."),
+    blokken=[
+        dict(h="Waarom de eerste maanden zo zoeken is", p=[
+            "In een nieuw land weet je de weg nog niet. Welke speeltuin is leuk? Waar kun je met kleine kinderen eten? Kaarten en reviewsites zijn vaak niet voor gezinnen gemaakt.",
+            "En voor de echte vragen, over school, papieren of de huisarts, kom je op grote groepen op sociale media terecht. Met je naam en foto erbij, en tussen honderden berichten.",
+        ]),
+        dict(h="De uitjeskaart", lijst=[
+            "Eén kaart met leuke plekken van alle gezinnen: speeltuinen, stranden, pretparken, dierentuinen, zwembaden, restaurants met speelhoek, minigolf en meer.",
+            "Filter op soort, of bekijk wat er bij jou in de buurt is.",
+            "Per plek zie je foto's, duimpjes en tips van andere gezinnen. Met één tik naar de route.",
+            "Zelf een plek toevoegen kan ook, als het een openbare plek is.",
+        ]),
+        dict(h="Vragen aan andere gezinnen", lijst=[
+            "In de community stel je vragen per onderwerp: papieren, verhuizen, wonen, school, zorg, geld en belasting, de auto, taal.",
+            "Antwoorden komen van gezinnen die het al hebben meegemaakt.",
+            "Alles wordt vertaald naar je eigen taal. Met “Toon origineel” zie je de oorspronkelijke tekst.",
+            "Je volgt je eigen vraag, en ziet in de app wanneer er een nieuw antwoord is.",
+        ]),
+    ],
+    wij=dict(h="Zo blijft het veilig en privé", lijst=[
+        "Andere gezinnen zien nooit je naam. Er staat alleen “Een gezin”.",
+        "Telefoonnummers, e-mailadressen, links en jullie namen worden automatisch uit berichten gehaald.",
+        "Gezichten op foto's worden op je eigen telefoon vervaagd, voordat er iets wordt gedeeld.",
+        "Je locatie blijft op je eigen toestel.",
+        "Eén melding is genoeg om een bericht of plek direct te verbergen.",
+    ], eerlijk="De eerste plekken liggen rond Málaga. Speeltuinen, minigolf en bowlingbanen uit OpenStreetMap staan er overal bij. Hoe meer gezinnen plekken toevoegen, hoe voller de kaart wordt."),
+    vragen=[
+        ("Kunnen mijn kinderen de kaart en de community zien?",
+         "Nee. De uitjeskaart en de community zijn alleen voor ouders. Opa en oma kunnen de uitjeskaart wel bekijken."),
+        ("Wie ziet de plekken die ik toevoeg?",
+         "Alle gezinnen in Nestmundo, maar niemand ziet wie een plek of een duimpje gaf."),
+        ("Hoe werkt het vertalen?",
+         "Een tip of bericht wordt automatisch vertaald naar de taal van de lezer. Naar de vertaaldienst gaat alleen de tekst zelf, niet wie het schreef."),
+    ],
+    verder=[("emigreren-naar-spanje-met-kinderen/", "Emigreren naar Spanje met kinderen: stap voor stap"), ("kind-naar-spaanse-school/", "Je kind naar een Spaanse school: zo went het sneller")],
+)
+
+
 def bouw(g):
     e, T, SITE = g["e"], g["T"], g["SITE"]
     LOGO, LOGO_LICHT, PRIVACY = g["LOGO"], g["LOGO_LICHT"], g["PRIVACY"]
