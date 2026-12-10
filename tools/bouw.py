@@ -58,7 +58,8 @@ T["nl"] = dict(
                  "Uitleg in beide talen, ook voorgelezen.",
                  "Een vol stickerboek geeft extra speeltijd. Leren loont dus echt.",
                  "Begin al voor vertrek. Ook voor ouders: de zinnen voor de huisarts, het schoolplein en de gemeente."],
-             foto="taal", scherm="leren-sommen", staand=False, alt="Kind leert met tablet aan tafel", salt="Topografie per groep, met mascotte Pip"),
+             foto="taal", scherm="leren-sommen", staand=False, alt="Kind leert met tablet aan tafel", salt="Topografie per groep, met mascotte Pip",
+             meer=("nederlands-blijven-spreken/", "Hoe houd je het Nederlands op peil?")),
         dict(label="Bellen met opa en oma", h="Opa en oma blijven erbij, ook op 2.000 kilometer",
              p="Een app met e-mailadres en wachtwoord is voor veel grootouders een drempel. En videobellen met een vijfjarige duurt meestal precies twee minuten.",
              li=["Uitnodigen via WhatsApp, e-mail, sms of QR-code. Geen wachtwoord nodig.",
@@ -649,6 +650,7 @@ def pagina(lang):
         plannen += (f'<div class="plan reveal{" uit" if pl["uit"] else ""}"><div class="plan-in">{tag}<h3>{e(pl["naam"])}</h3>'
                     f'<div class="prijs">{e(pl["prijs"])}<small>{e(pl["per"])}</small></div><p>{e(pl["tekst"])}</p>'
                     f'<a class="{cls}" href="#aanmelden" data-soort="{soort}">{e(knop)}</a></div></div>')
+    veilig_link = f' &nbsp;·&nbsp; <a href="{p}veilig-en-prive/">Bekijk het filmpje over veiligheid en privacy →</a>' if lang == "nl" else ""
     beloftes = "".join(f'<div class="belofte reveal" style="--d:{i * 60}ms"><span class="i">{ICOONTJES[i]}</span><b>{e(a)}</b><span>{e(b)}</span></div>'
                        for i, (a, b) in enumerate(t["beloftes"]))
     punten = "".join(f"<li>{e(v)}</li>" for v in t["form_punten"])
@@ -734,7 +736,7 @@ def pagina(lang):
 <section class="sectie kort"><div class="wrap">
 <div class="kop mid reveal"><h2>{e(t["beloftes_h2"])}</h2></div>
 <div class="beloftes">{beloftes}</div>
-<p class="meer-link reveal"><a href="{p}{TAALPAD[lang]}privacy/">{e(PRIVACY[lang]["link"])} →</a></p>
+<p class="meer-link reveal"><a href="{p}{TAALPAD[lang]}privacy/">{e(PRIVACY[lang]["link"])} →</a>{veilig_link}</p>
 </div></section>
 
 <section class="sectie" id="aanmelden"><div class="wrap">
