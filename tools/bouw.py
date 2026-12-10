@@ -579,6 +579,7 @@ def ouders_blok(lang):
 
 
 import vergelijk
+import pijnpunten
 VERGELIJK_PAGINAS, VTABEL = None, None
 
 
@@ -680,7 +681,7 @@ def pagina(lang):
 <a class="skip" href="#inhoud">{e(m[0])}</a>
 <header class="top"><div class="balk">
 <a class="logo" href="{p}{TAALPAD[lang] or './'}">{LOGO_LICHT}</a>
-<nav class="menu"><a href="#functies">{e(m[0])}</a><a href="#prijzen">{e(m[1])}</a><a href="{p}{vergelijk.MAP[lang]}">{e(vergelijk.TEKST[lang]["menu"])}</a><a href="#aanmelden">{e(m[2])}</a></nav>
+<nav class="menu"><a href="#functies">{e(m[0])}</a>{pijnpunten.menu_link(lang, p)}<a href="#prijzen">{e(m[1])}</a><a href="{p}{vergelijk.MAP[lang]}">{e(vergelijk.TEKST[lang]["menu"])}</a><a href="#aanmelden">{e(m[2])}</a></nav>
 <div class="talen">{talen}</div>
 <a class="btn klein-btn" href="#aanmelden" data-soort="founder">{e(t["cta"])}</a>
 </div></header>
@@ -939,7 +940,6 @@ def privacy_pagina(lang):
 
 
 VERGELIJK_PAGINAS, VTABEL = vergelijk.bouw(globals())
-import pijnpunten
 for pad, inhoud in pijnpunten.bouw(globals()).items():
     uit = ROOT / pad
     uit.parent.mkdir(parents=True, exist_ok=True)

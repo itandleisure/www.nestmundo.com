@@ -6,6 +6,22 @@ Bron van de filmpjes (animatie en script): project-bestanden, map website-filmpj
 """
 import json
 
+# Overzichtspagina in het menu ("Voor ouders"), per taal. Alleen talen met pagina's krijgen het menu-item.
+OVERZICHT = {"nl": dict(pad="voor-ouders/", menu="Voor ouders",
+                        titel="Voor ouders: tips over schermtijd, spelletjes en emigreren met kinderen · Nestmundo",
+                        label="Voor ouders",
+                        h1="Antwoord op de zorgen die je als ouder hebt",
+                        lead="Over schermtijd, reclame in spelletjes en straks ook over emigreren met kinderen. Eerlijk uitgelegd, met praktische tips die je vandaag al kunt gebruiken. Ook als je Nestmundo (nog) niet gebruikt.")}
+
+
+def menu_link(lang, p, actief=False):
+    """Menu-item naar de overzichtspagina; leeg voor talen zonder pagina's."""
+    o = OVERZICHT.get(lang)
+    if not o:
+        return ""
+    return f'<a href="{p}{o["pad"]}"{" aria-current=page" if actief else ""}>{o["menu"]}</a>'
+
+
 # Pad per pagina (vanaf de root) en de inhoud. Nieuwe zorgen: hier toevoegen.
 PAGINAS = {}
 
@@ -14,6 +30,7 @@ PAGINAS["spelletjes-zonder-reclame/"] = dict(
     titel="Spelletjes zonder reclame voor kinderen · Nestmundo",
     omschrijving="Waarom zitten er zoveel reclames en aankopen in kinderspelletjes, en hoe kies je spelletjes zonder? Met tips voor ouders en een kort uitlegfilmpje.",
     label="Spelletjes zonder reclame",
+    kaart="Waarom zitten er zoveel reclames en aankopen in kinderspelletjes? Hoe herken je ze, en wat kun je vandaag al doen.",
     h1="Spelletjes zonder reclame voor kinderen. Echt waar.",
     lead="Na dertig seconden spelen komt er een reclame van dertig seconden. En daarna: koop 500 diamanten. Herkenbaar? Zo zit het, en zo kan het anders.",
     film=dict(bestand="spelletjes-zonder-reclame-nl", duur="PT41S", datum="2026-12-10",
@@ -59,6 +76,7 @@ PAGINAS["schermtijd/"] = dict(
     titel="Schermtijd voor kinderen: hoeveel is genoeg? · Nestmundo",
     omschrijving="Hoeveel schermtijd is goed voor je kind? Het advies per leeftijd, wat er belangrijker is dan het aantal minuten, en praktische tips om grip te houden.",
     label="Schermtijd",
+    kaart="Het advies per leeftijd, wat belangrijker is dan het aantal minuten, en tips om grip te houden zonder ruzie.",
     h1="Schermtijd voor kinderen: hoeveel is genoeg?",
     lead="Hij begon bij een filmpje over treinen. Twintig minuten later keek hij iets wat je echt niet wilde. Het gaat niet alleen om hoe lang je kind kijkt, maar ook om wat.",
     film=None,
@@ -112,7 +130,12 @@ def bouw(g):
     e, T, SITE = g["e"], g["T"], g["SITE"]
     LOGO, LOGO_LICHT, PRIVACY = g["LOGO"], g["LOGO_LICHT"], g["PRIVACY"]
     uit = {}
-    for pad, d in PAGINAS.items():
+    pag = dict(PAGINAS)
+    for lang, o in OVERZICHT.items():
+        kaarten = [(u, x) for u, x in PAGINAS.items() if x["lang"] == lang]
+        pag[o["pad"]] = dict(lang=lang, titel=o["titel"], omschrijving=o["lead"], label=o["label"], h1=o["h1"], lead=o["lead"],
+                             film=None, blokken=[], wij=None, vragen=[], verder=[], kaarten=kaarten)
+    for pad, d in pag.items():
         lang = d["lang"]
         t = T[lang]
         p = "../" * pad.count("/")
@@ -132,7 +155,8 @@ def bouw(g):
                        "description": f["uitleg"], "thumbnailUrl": f'{SITE}assets/film/{f["bestand"]}.webp',
                        "uploadDate": f["datum"], "duration": f["duur"], "contentUrl": f'{SITE}assets/film/{f["bestand"]}.mp4',
                        "inLanguage": lang})
-        ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        if d["vragen"]:
+          ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": v, "acceptedAnswer": {"@type": "Answer", "text": a}} for v, a in d["vragen"]]})
 
         blokken = ""
@@ -151,11 +175,24 @@ def bouw(g):
         w = d["wij"]
         wij = (f'<div class="pblok groen reveal"><h2>{e(w["h"])}</h2><ul class="vinkjes">'
                + "".join(f"<li>{e(x)}</li>" for x in w["lijst"]) + "</ul>"
-               + (f'<p class="eerlijk">{e(w["eerlijk"])}</p>' if w.get("eerlijk") else "") + "</div>")
+               + (f'<p class="eerlijk">{e(w["eerlijk"])}</p>' if w.get("eerlijk") else "") + "</div>") if w else ""
+        if d.get("kaarten"):
+            blokken = '<div class="vskaarten zorgkaarten">' + "".join(
+                f'<a class="vskaart reveal" href="{p}{u}">'
+                + (f'<img src="{p}assets/film/{x["film"]["bestand"]}.webp" alt="" width="1280" height="720" loading="lazy">' if x["film"] else "")
+                + f'<span class="pill">{e(x["label"])}{" · met filmpje" if x["film"] else ""}</span><b>{e(x["h1"])}</b>'
+                f'<span class="zacht">{e(x["kaart"])}</span><span class="pijl-link">Lees verder →</span></a>'
+                for u, x in d["kaarten"]) + "</div>"
         vragen = "".join(f'<details class="vraag reveal"><summary>{e(v)}</summary><p class="zacht">{e(a)}</p></details>'
                          for v, a in d["vragen"])
         verder = "".join(f'<a class="vskaart reveal" href="{p}{u}"><b>{e(n)}</b><span class="pijl-link">Lees verder →</span></a>'
                          for u, n in d["verder"])
+        vragen_sectie = (f'<section class="sectie kort"><div class="wrap smal"><div class="kop mid reveal"><h2>Veelgestelde vragen</h2></div>{vragen}</div></section>'
+                         if d["vragen"] else "")
+        verder_sectie = (f'<section class="sectie kort"><div class="wrap smal"><div class="kop mid reveal"><h2>Meer voor ouders</h2></div>'
+                         f'<div class="vskaarten">{verder}<a class="vskaart reveal" href="{p}vergelijken/"><b>Nestmundo eerlijk vergeleken</b>'
+                         f'<span class="zacht">Met Duolingo, Squla, ANTON en meer</span><span class="pijl-link">Vergelijken →</span></a></div></div></section>'
+                         if d["verder"] else "")
         talen = "".join(f'<a href="{p}{u}" hreflang="{l}" lang="{l}"{" aria-current=page" if l == lang else ""}>{l.upper()}</a>'
                         for l, u in (("nl", pad), ("en", "en/"), ("es", "es/")))
         ld_html = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
@@ -184,7 +221,7 @@ def bouw(g):
 <body class="vergelijk zorgpagina">
 <header class="top"><div class="balk">
 <a class="logo" href="{home}">{LOGO_LICHT}</a>
-<nav class="menu"><a href="{home}#functies">{e(m[0])}</a><a href="{home}#prijzen">{e(m[1])}</a><a href="{p}vergelijken/">Vergelijken</a></nav>
+<nav class="menu"><a href="{home}#functies">{e(m[0])}</a>{menu_link(lang, p, True)}<a href="{home}#prijzen">{e(m[1])}</a><a href="{p}vergelijken/">Vergelijken</a></nav>
 <div class="talen">{talen}</div>
 <a class="btn klein-btn" href="{home}#aanmelden">{e(t["cta"])}</a>
 </div></header>
@@ -201,14 +238,8 @@ def bouw(g):
 {blokken}
 {wij}
 </div></section>
-<section class="sectie kort"><div class="wrap smal">
-<div class="kop mid reveal"><h2>Veelgestelde vragen</h2></div>
-{vragen}
-</div></section>
-<section class="sectie kort"><div class="wrap smal">
-<div class="kop mid reveal"><h2>Meer voor ouders</h2></div>
-<div class="vskaarten">{verder}<a class="vskaart reveal" href="{p}vergelijken/"><b>Nestmundo eerlijk vergeleken</b><span class="zacht">Met Duolingo, Squla, ANTON en meer</span><span class="pijl-link">Vergelijken →</span></a></div>
-</div></section>
+{vragen_sectie}
+{verder_sectie}
 <section class="sectie kort"><div class="wrap smal"><div class="pblok groen reveal mid-tekst">
 <h2>Benieuwd hoe Nestmundo voor jullie werkt?</h2><p class="zacht">Probeer het straks 14 dagen gratis, of word een van de eerste 250 founder-gezinnen.</p>
 <a class="btn groot" href="{home}#aanmelden">{e(t["cta"])}</a>

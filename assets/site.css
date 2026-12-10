@@ -47,8 +47,12 @@ nav.menu a:hover{background:rgba(20,33,58,.05)}
 .talen{display:flex;gap:2px;background:rgba(20,33,58,.05);border-radius:999px;padding:3px}
 .talen a{color:var(--zacht);text-decoration:none;font-size:.75rem;font-weight:800;padding:5px 10px;border-radius:999px}
 .talen a[aria-current]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.1)}
-@media(max-width:940px){nav.menu{display:none}.talen{margin-left:auto}}
-@media(max-width:600px){.balk .klein-btn{display:none}.logo svg.merk{height:26px}.balk{height:56px}}
+@media(max-width:940px){.talen{margin-left:auto}
+  .balk{flex-wrap:wrap;height:auto;min-height:62px;row-gap:0;padding:8px 10px 6px 20px;border-radius:28px}
+  nav.menu{order:5;width:100%;margin:0 0 0 -10px;overflow-x:auto;scrollbar-width:none;gap:2px;padding-bottom:2px}
+  nav.menu::-webkit-scrollbar{display:none}
+  nav.menu a{white-space:nowrap;font-size:.84rem;padding:6px 8px}}
+@media(max-width:600px){.balk .klein-btn{display:none}.logo svg.merk{height:26px}.balk{min-height:56px}}
 
 /* kleurvlekken */
 .blobs{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
@@ -348,3 +352,7 @@ table.vt{width:100%;border-collapse:separate;border-spacing:0;font-size:.95rem}
 .meer-link.links{text-align:left;margin:20px 0 0}
 .donker .meer-link a{color:#ffd9c4;border-color:rgba(255,217,196,.4)}
 .film-sectie{padding-bottom:0!important}
+.zorgkaarten{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.zorgkaarten img{width:100%;height:auto;border-radius:14px;aspect-ratio:16/9;object-fit:cover}
+.zorgkaarten .pill{align-self:flex-start}
+nav.menu a[aria-current]{background:rgba(20,33,58,.06)}

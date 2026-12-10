@@ -459,6 +459,9 @@ VS_TEKST = {
 TEKEN = {"j": ("ja", "✓"), "d": ("deels", "◐"), "n": ("nee", "–"), "-": ("nvt", "·"), "p": ("gepland", "◷")}
 
 
+import pijnpunten
+
+
 def bouw(g):
     e, T, TAALPAD, SITE = g["e"], g["T"], g["TAALPAD"], g["SITE"]
     LOGO, LOGO_LICHT, PRIVACY = g["LOGO"], g["LOGO_LICHT"], g["PRIVACY"]
@@ -531,7 +534,7 @@ def bouw(g):
 <body class="vergelijk">
 <header class="top"><div class="balk">
 <a class="logo" href="{home}">{LOGO_LICHT}</a>
-<nav class="menu"><a href="{home}#functies">{e(m[0])}</a><a href="{home}#prijzen">{e(m[1])}</a><a href="{p}{MAP[lang]}" aria-current="page">{e(TEKST[lang]["menu"])}</a></nav>
+<nav class="menu"><a href="{home}#functies">{e(m[0])}</a>{pijnpunten.menu_link(lang, p)}<a href="{home}#prijzen">{e(m[1])}</a><a href="{p}{MAP[lang]}" aria-current="page">{e(TEKST[lang]["menu"])}</a></nav>
 <div class="talen">{talen}</div>
 <a class="btn klein-btn" href="{home}#aanmelden">{e(t["cta"])}</a>
 </div></header>
