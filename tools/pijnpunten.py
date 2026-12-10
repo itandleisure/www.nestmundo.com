@@ -128,6 +128,99 @@ PAGINAS["schermtijd/"] = dict(
 )
 
 
+PAGINAS["veilig-en-prive/"] = dict(
+    lang="nl",
+    titel="Veilige apps voor kinderen: privacy en geen datalekken · Nestmundo",
+    omschrijving="Veel gratis kinderapps verdienen aan de gegevens van je kind. Zo herken je een veilige app, en zo beschermt Nestmundo de privacy van je gezin.",
+    label="Veilig en privé",
+    kaart="Wat apps met de gegevens van je kind doen, waar je op let, en wat Nestmundo bewaart (en wat niet).",
+    h1="Veilig en privé: de gegevens van je kind zijn niet te koop",
+    lead="Wat je kind kijkt, waar het is en met wie het praat: voor veel gratis apps is dat geld waard. Zo zit het, en zo doen wij het anders.",
+    film=dict(bestand="veilig-en-prive-nl", duur="PT35S", datum="2026-12-10",
+              naam="Veilig en privé: zo beschermt Nestmundo je gezin",
+              uitleg="Kort filmpje met Mila en Nesto over gegevens, datalekken en privacy."),
+    blokken=[
+        dict(h="Waarom zijn gegevens van kinderen zo waardevol?", p=[
+            "Een gratis app moet ergens zijn geld verdienen. Vaak is dat met reclame, en reclame werkt beter als de app weet wie er kijkt. Daarom verzamelen veel apps wat je kind doet: welke filmpjes, hoe lang, waar, en soms met wie.",
+            "Hoe meer gegevens een bedrijf bewaart, hoe meer er mis kan gaan. Bij een datalek kunnen namen, foto's of berichten op straat komen te liggen. Gegevens die niet bewaard worden, kunnen ook niet lekken.",
+        ]),
+        dict(h="Zo herken je een veilige app voor je kind", lijst=[
+            "De app vraagt niet om het e-mailadres, telefoonnummer of adres van je kind.",
+            "Er is geen reclame. Dan hoeft de app je kind ook niet te volgen.",
+            "Je kind kan niet chatten met onbekenden.",
+            "Er staat duidelijk wat de app bewaart, waarom en hoe lang.",
+            "Je kunt alles zelf verwijderen, en dan is het ook echt weg.",
+            "De gegevens staan in de Europese Unie, waar de strenge Europese privacyregels (AVG) gelden.",
+        ]),
+    ],
+    wij=dict(h="Zo doet Nestmundo het", lijst=[
+        "Je kind heeft geen e-mailadres of telefoonnummer. Een voornaam of bijnaam is genoeg.",
+        "We vragen geen adres en houden de locatie van je kind niet bij.",
+        "Alles staat op servers in de Europese Unie.",
+        "We verkopen geen gegevens en tonen geen reclame. We verdienen aan het abonnement, niet aan je kind.",
+        "Kinderen chatten nooit met mensen die jij niet hebt goedgekeurd. Videobellen wordt nooit opgenomen.",
+        "Verwijder je je account, dan is alles van je gezin direct weg. Uit de back-ups binnen 30 dagen.",
+    ], eerlijk="Precies wat we bewaren, waarom en hoe lang, staat op onze privacypagina."),
+    vragen=[
+        ("Ziet Nestmundo wat mijn kind doet?",
+         "Alleen wat nodig is om de app te laten werken: het niveau, de stickers en hoeveel speeltijd er nog is. Dat ziet alleen jullie gezin."),
+        ("Kan een vreemde contact zoeken met mijn kind?",
+         "Nee. Kinderen kunnen alleen contact hebben met mensen die jij hebt goedgekeurd, zoals opa en oma. Lessen met een taalcoach gaan alleen via de app, en jij kijkt mee."),
+        ("Wat gebeurt er als ik stop?",
+         "Verwijder je je account, dan halen we alles van je gezin direct weg: profielen, voortgang, foto's, opnames en berichten. Alleen facturen bewaren we langer, omdat de wet dat vraagt."),
+    ],
+    verder=[("privacy/", "Wat we precies bewaren, en hoe lang"), ("schermtijd/", "Schermtijd voor kinderen: hoeveel is genoeg?")],
+)
+
+PAGINAS["nederlands-blijven-spreken/"] = dict(
+    lang="nl",
+    titel="Nederlands blijven spreken in het buitenland: tips voor ouders · Nestmundo",
+    omschrijving="Je kind leert Spaans op school, maar het Nederlands wordt lastiger. Tips om de eigen taal levend te houden, en hoe een taalcoach daarbij helpt.",
+    label="Nederlands blijven spreken",
+    kaart="Op school Spaans, thuis steeds vaker ook. Zo houd je het Nederlands van je kind op peil, met tips en een echte taalcoach.",
+    h1="Nederlands blijven spreken, ook als je kind de hele dag Spaans hoort",
+    lead="De eerste maanden draait alles om de nieuwe taal. Maar na een jaar merkt oma het: Nederlandse woordjes worden lastiger. Dat is normaal, en je kunt er veel aan doen.",
+    film=dict(bestand="nederlands-blijven-spreken-nl", duur="PT36S", datum="2026-12-10",
+              naam="Nederlands blijven spreken, met een taalcoach erbij",
+              uitleg="Kort filmpje met Mila, oma Rosa en Nesto over de eigen taal en de taalcoach."),
+    blokken=[
+        dict(h="Waarom het Nederlands vaak wegzakt", p=[
+            "Kinderen leren een nieuwe taal snel als ze er de hele dag in zitten. Op school, op het plein en bij vriendjes gaat alles in het Spaans. Het Nederlands hoort je kind dan alleen nog thuis, en ook daar sluipt het Spaans erin.",
+            "Spreken gaat vaak nog wel, maar lezen en schrijven blijven achter. Dat merk je pas als je kind een Nederlands boek wil lezen, of als jullie ooit teruggaan naar een Nederlandse school.",
+        ]),
+        dict(h="Tips om de eigen taal levend te houden", lijst=[
+            "Spreek thuis Nederlands, ook als je kind in het Spaans antwoordt. Herhaal het antwoord gewoon in het Nederlands.",
+            "Lees elke dag voor in het Nederlands, of laat opa en oma voorlezen.",
+            "Bel vaak met familie in Nederland. Samen een spelletje doen werkt beter dan alleen praten.",
+            "Oefen ook lezen en schrijven, niet alleen spreken.",
+            "Kijk of er in de buurt Nederlands onderwijs is voor kinderen in het buitenland, zoals een NTC-school.",
+        ]),
+        dict(h="Hoe een les met de taalcoach werkt", lijst=[
+            "Je kind ziet de coach op de tablet, gewoon in de app.",
+            "Jij kijkt mee op je telefoon, waar je ook bent. Je microfoon en camera staan dan uit, dus je stoort niet.",
+            "Je kind kan de les pas in als jij meekijkt of bevestigt dat je in de buurt bent.",
+            "Na de les krijg je een kort verslag van de coach, met huiswerk dat je kind in de app kan oefenen.",
+        ]),
+    ],
+    wij=dict(h="Zo helpt Nestmundo", lijst=[
+        "Nederlands oefenen op het niveau van de Nederlandse groepen, met uitleg die wordt voorgelezen.",
+        "Lessen met een echte taalcoach, voor je kind of voor jezelf. Begin met een gratis kennismaking van 15 minuten.",
+        "Alle coaches zijn door ons gescreend, met een bewijs van goed gedrag.",
+        "De coach ziet alleen de voornaam en de leeftijdsgroep van je kind.",
+        "Opa en oma lezen voor in hun eigen stem, ook van 2.000 kilometer ver.",
+    ], eerlijk="De taalcoaches zijn een extra, apart te boeken. Het oefenen in de app zit gewoon in het abonnement."),
+    vragen=[
+        ("Vanaf welke leeftijd kan mijn kind les krijgen?",
+         "Dat bespreek je in de gratis kennismaking. De coach past de les aan op de leeftijd van je kind, en de coach ziet alleen de voornaam en de leeftijdsgroep."),
+        ("Moet ik bij de les zijn?",
+         "Je hoeft niet naast je kind te zitten. Wel moet je meekijken op je telefoon of bevestigen dat je in de buurt bent, anders kan je kind de les niet in."),
+        ("Wat kost een les?",
+         "Dat verschilt per coach; je ziet de prijs voordat je boekt. De eerste kennismaking van 15 minuten is gratis."),
+    ],
+    verder=[("veilig-en-prive/", "Veilig en privé: de gegevens van je kind zijn niet te koop")],
+)
+
+
 def bouw(g):
     e, T, SITE = g["e"], g["T"], g["SITE"]
     LOGO, LOGO_LICHT, PRIVACY = g["LOGO"], g["LOGO_LICHT"], g["PRIVACY"]
