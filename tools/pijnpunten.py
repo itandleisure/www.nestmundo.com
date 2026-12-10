@@ -269,6 +269,56 @@ PAGINAS["online-bijles-meekijken/"] = dict(
 )
 
 
+PAGINAS["samen-spelen-met-vriendjes/"] = dict(
+    lang="nl",
+    titel="Online spelletjes tegen vriendjes, veilig voor kinderen · Nestmundo",
+    omschrijving="Na de verhuizing toch samen spelen met vriendjes in Nederland. Online tegen elkaar, alleen met vriendjes die beide ouders goedkeuren, zonder chat en zonder echte namen.",
+    label="Samen spelen met vriendjes",
+    kaart="Verhuisd, maar het beste vriendje woont nog in Nederland. Zo spelen ze veilig online tegen elkaar, met klassement.",
+    h1="Samen spelen met vriendjes, ook als je ver weg woont",
+    lead="Na een verhuizing mist je kind vaak het meest de vriendjes van vroeger. In Nestmundo spelen ze gewoon online tegen elkaar. Veilig: alleen met vriendjes die jij kent, zonder chat en zonder echte namen.",
+    film=dict(bestand="samen-spelen-met-vriendjes-nl", duur="PT31S", datum="2026-12-10",
+              naam="Samen spelen met vriendjes, ook van ver weg",
+              uitleg="Kort filmpje met Mila, Teo en Nesto over online spelen tegen vriendjes."),
+    blokken=[
+        dict(h="Waarom online spelen met vriendjes vaak niet veilig voelt", p=[
+            "In veel online spellen speelt je kind met onbekenden. Er is een chat, iedereen kan een bericht sturen, en je weet niet wie er aan de andere kant zit.",
+            "Daarom zeggen veel ouders liever nee. Maar dan mist je kind juist het contact met de vriendjes die het na de verhuizing zo mist.",
+        ]),
+        dict(h="Welke spellen kunnen ze samen spelen?", lijst=[
+            "Vier in het Nest: om de beurt een eitje in het rek, wie heeft er vier op een rij? Voor kleuters is er een klein rek met drie op een rij.",
+            "Zeezoeker: ons eigen zeeslagspel. Zoek de bootjes in de zee van de ander. Raak? Dan mag je nog een keer.",
+            "Hokjespik: om de beurt een streepje trekken. Maak je een hokje dicht, dan is het van jou.",
+            "Drie op een Tak: drie op een rij, voor de jongste kinderen.",
+            "Er komen steeds meer spellen bij. Tegen de computer spelen kan altijd, ook zonder internet.",
+        ]),
+        dict(h="Zo komt een vriendje erbij", lijst=[
+            "Jij geeft de code van je kind aan de ouder van het vriendje, of andersom.",
+            "De andere ouder vult de code in, en jij keurt het verzoek goed op je telefoon.",
+            "Pas als beide ouders ja zeggen, kunnen de kinderen elkaar uitnodigen.",
+            "Broertjes en zusjes kunnen altijd al samen spelen.",
+        ]),
+    ],
+    wij=dict(h="Zo houden we het veilig", lijst=[
+        "Alleen vriendjes die beide ouders hebben goedgekeurd.",
+        "Andere kinderen zien nooit een echte naam of foto, alleen een speelnaam van vaste woorden, zoals \u201cDappere Vos 17\u201d.",
+        "Geen chat. Kinderen kunnen elkaar alleen uitnodigen en zetten doen.",
+        "Een klassement met vriendjes. Het klassement van het land staat standaard uit; zet je het aan, dan staan alleen speelnaam en punten erin.",
+        "Online spelen telt mee als speeltijd voor spelletjes.",
+        "Haal je een vriendje weg of zet je samen spelen uit, dan stoppen lopende spellen meteen.",
+    ], eerlijk="Het vriendje heeft zelf ook Nestmundo nodig, want ook die ouder moet het goedkeuren."),
+    vragen=[
+        ("Kan mijn kind met onbekenden spelen?",
+         "Nee. Alleen met broertjes en zusjes en met vriendjes die beide ouders hebben goedgekeurd. In het klassement van het land staan alleen speelnamen en punten, en dat staat standaard uit."),
+        ("Kunnen de kinderen berichtjes sturen?",
+         "Nee, er is geen chat. Ze kunnen elkaar alleen uitnodigen voor een spel en zetten doen."),
+        ("Hoe werken de punten?",
+         "Winnen levert 3 punten op, gelijkspel 2 en meedoen 1. Na 10 spellen per dag tegen hetzelfde vriendje tellen de punten niet meer, zodat niemand eindeloos doorspeelt voor punten."),
+    ],
+    verder=[("spelletjes-zonder-reclame/", "Spelletjes zonder reclame. Echt waar."), ("veilig-en-prive/", "Veilig en privé: de gegevens van je kind zijn niet te koop")],
+)
+
+
 def bouw(g):
     e, T, SITE = g["e"], g["T"], g["SITE"]
     LOGO, LOGO_LICHT, PRIVACY = g["LOGO"], g["LOGO_LICHT"], g["PRIVACY"]
