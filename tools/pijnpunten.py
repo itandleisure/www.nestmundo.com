@@ -271,14 +271,14 @@ PAGINAS["online-bijles-meekijken/"] = dict(
 
 PAGINAS["samen-spelen-met-vriendjes/"] = dict(
     lang="nl",
-    titel="Online spelletjes tegen vriendjes, veilig voor kinderen · Nestmundo",
-    omschrijving="Na de verhuizing toch samen spelen met vriendjes in Nederland. Online tegen elkaar, alleen met vriendjes die beide ouders goedkeuren, zonder chat en zonder echte namen.",
-    label="Samen spelen met vriendjes",
+    titel="Online spelen met vrienden, veilig voor kinderen · Nestmundo",
+    omschrijving="Online spelen met vrienden, ook na de verhuizing: tegen elkaar met vriendjes in Nederland, alleen met vriendjes die beide ouders goedkeuren, zonder chat en zonder echte namen.",
+    label="Online spelen met vrienden",
     kaart="Verhuisd, maar het beste vriendje woont nog in Nederland. Zo spelen ze veilig online tegen elkaar, met klassement.",
-    h1="Samen spelen met vriendjes, ook als je ver weg woont",
+    h1="Online spelen met vrienden, ook als je ver weg woont",
     lead="Na een verhuizing mist je kind vaak het meest de vriendjes van vroeger. In Nestmundo spelen ze gewoon online tegen elkaar. Veilig: alleen met vriendjes die jij kent, zonder chat en zonder echte namen.",
     film=dict(bestand="samen-spelen-met-vriendjes-nl", duur="PT31S", datum="2026-12-10",
-              naam="Samen spelen met vriendjes, ook van ver weg",
+              naam="Online spelen met vrienden, ook van ver weg",
               uitleg="Kort filmpje met Mila, Teo en Nesto over online spelen tegen vriendjes."),
     blokken=[
         dict(h="Waarom online spelen met vriendjes vaak niet veilig voelt", p=[
@@ -316,6 +316,57 @@ PAGINAS["samen-spelen-met-vriendjes/"] = dict(
          "Winnen levert 3 punten op, gelijkspel 2 en meedoen 1. Na 10 spellen per dag tegen hetzelfde vriendje tellen de punten niet meer, zodat niemand eindeloos doorspeelt voor punten."),
     ],
     verder=[("spelletjes-zonder-reclame/", "Spelletjes zonder reclame. Echt waar."), ("veilig-en-prive/", "Veilig en privé: de gegevens van je kind zijn niet te koop")],
+)
+
+
+PAGINAS["ouderlijk-toezicht-tablet/"] = dict(
+    lang="nl",
+    titel="Ouderlijk toezicht op de tablet: zo stel je hem in voor je kind · Nestmundo",
+    omschrijving="Staan er steeds nieuwe apps op de tablet van je kind? Zo stel je ouderlijk toezicht in op iPad en Android, en geef je je kind één app voor alles.",
+    label="Ouderlijk toezicht op de tablet",
+    kaart="Steeds nieuwe apps op de tablet, en geen idee wat je kind ziet? Stap voor stap de tablet instellen, voor iPad en Android.",
+    h1="Ouderlijk toezicht op de tablet: één app, en jij houdt het overzicht",
+    lead="Je geeft je kind de tablet, en een week later staan er apps op die je niet kent. Met reclame, met chats, met filmpjes die je nooit hebt gezien. Zo krijg je weer zicht op wat je kind doet.",
+    film=dict(bestand="ouderlijk-toezicht-tablet-nl", duur="PT36S", datum="2026-12-10",
+              naam="Eén app voor alles, en jij houdt het overzicht",
+              uitleg="Kort filmpje met Teo en Nesto over een tablet vol apps, en hoe je hem vastzet op Nestmundo."),
+    blokken=[
+        dict(h="Waarom ouders het overzicht kwijtraken", p=[
+            "Elke app heeft eigen regels, eigen instellingen en vaak eigen reclame. Kinderen leren snel hoe ze zelf iets downloaden, en een gratis spelletje is zo geïnstalleerd.",
+            "Daardoor weet je niet meer wat je kind ziet, met wie het praat en hoe lang het speelt. En elke app apart instellen kost veel tijd.",
+        ]),
+        dict(h="Stap 1: zorg dat je kind niet zelf apps kan downloaden", lijst=[
+            "iPad: ga naar Instellingen, Schermtijd, Beperkingen voor inhoud en privacy. Zet de beperkingen aan, kies Aankopen in iTunes en App Store en zet Apps installeren op Sta niet toe.",
+            "iPad: stel bij Schermtijd een eigen code in, zodat je kind de instellingen niet kan veranderen.",
+            "Android: gebruik Google Family Link. Dan krijg je een melding op je telefoon als je kind een app wil downloaden, en keur jij die goed of niet.",
+        ], na=["De namen in de menu's kunnen per toestel en versie iets verschillen. Zoek in de Instellingen op \u201cSchermtijd\u201d of \u201cFamily Link\u201d als je het niet direct ziet."]),
+        dict(h="Stap 2: zet de tablet vast op Nestmundo", lijst=[
+            "iPad: ga naar Instellingen, Toegankelijkheid, Begeleide toegang en zet het aan. Stel een code in. Open Nestmundo en druk drie keer op de bovenste knop (of de thuisknop). Je kind blijft nu in Nestmundo. Eruit kan alleen met jouw code.",
+            "Android: zoek in Instellingen op \u201cvastzetten\u201d (bij Samsung heet het Vensters vastmaken) en zet het aan, met de vraag om je pincode bij losmaken. Open Nestmundo, tik op de knop met alle open apps, tik op het icoon van Nestmundo en kies Vastzetten.",
+            "Zo kan je kind niet stiekem naar een andere app. Speeltijd, filmpjes en spelletjes regel je daarna allemaal binnen Nestmundo.",
+        ]),
+        dict(h="Stap 3: alles in één app", lijst=[
+            "Spelletjes: ruim 60, zonder reclame en offline speelbaar.",
+            "Filmpjes: alleen de YouTube-kanalen die jij kiest, zonder zoekbalk.",
+            "Leren en voorlezen: op het niveau van je kind, ook in je eigen taal.",
+            "Samen spelen: alleen met vriendjes die beide ouders goedkeuren.",
+            "Een speeltijdklok per kind en per onderdeel.",
+        ]),
+    ],
+    wij=dict(h="Mist je kind een spel?", lijst=[
+        "Laat het ons weten. Dan maken wij er een eigen versie van, met een eigen naam en ontwerp, zonder reclame.",
+        "Elke maand komen er nieuwe spelletjes bij.",
+        "Founder-gezinnen stemmen mee over welke spellen en functies er als eerste komen.",
+    ], eerlijk="Nestmundo werkt het best als de tablet echt is vastgezet. Zonder vastzetten geldt de speeltijd alleen binnen Nestmundo, en kan je kind via het YouTube-logo bij filmpjes de app uit."),
+    vragen=[
+        ("Moet ik Google Family Link gebruiken?",
+         "Dat hoeft niet, maar het helpt wel. Met Family Link bepaal jij welke apps er op de Android-tablet komen. Vastzetten op Nestmundo zorgt dat je kind in Nestmundo blijft."),
+        ("Kan mijn kind de tablet zelf weer losmaken?",
+         "Niet als je een code of pincode hebt ingesteld. Die heb je nodig om eruit te gaan."),
+        ("Werkt dit ook op een telefoon?",
+         "Ja, vastzetten werkt op de meeste iPhones en Android-telefoons op dezelfde manier. Voor spelletjes en leren is een tablet wel fijner."),
+    ],
+    verder=[("schermtijd/", "Schermtijd voor kinderen: hoeveel is genoeg?"), ("spelletjes-zonder-reclame/", "Spelletjes zonder reclame. Echt waar.")],
 )
 
 
