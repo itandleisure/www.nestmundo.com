@@ -79,7 +79,9 @@ PAGINAS["schermtijd/"] = dict(
     kaart="Het advies per leeftijd, wat belangrijker is dan het aantal minuten, en tips om grip te houden zonder ruzie.",
     h1="Schermtijd voor kinderen: hoeveel is genoeg?",
     lead="Hij begon bij een filmpje over treinen. Twintig minuten later keek hij iets wat je echt niet wilde. Het gaat niet alleen om hoe lang je kind kijkt, maar ook om wat.",
-    film=None,
+    film=dict(bestand="schermtijd-nl", duur="PT35S", datum="2026-12-10",
+              naam="Schermtijd: jij bepaalt wat je kind ziet, en hoe lang",
+              uitleg="Kort filmpje met Teo en Nesto over filmpjes die vanzelf doorgaan, en hoe je daar grip op houdt."),
     blokken=[
         dict(h="Het advies per leeftijd", p=[
             "In Nederland geldt de Richtlijn gezond schermgebruik. Het Nederlands Jeugdinstituut (NJi) zet die op een rij. Het advies is ongeveer zo, zonder de tijd op school:",
