@@ -33,7 +33,7 @@ PAGINAS["spelletjes-zonder-reclame/"] = dict(
     kaart="Waarom zitten er zoveel reclames en aankopen in kinderspelletjes? Hoe herken je ze, en wat kun je vandaag al doen.",
     h1="Spelletjes zonder reclame voor kinderen. Echt waar.",
     lead="Na dertig seconden spelen komt er een reclame van dertig seconden. En daarna: koop 500 diamanten. Herkenbaar? Zo zit het, en zo kan het anders.",
-    film=dict(bestand="spelletjes-zonder-reclame-nl", duur="PT41S", datum="2026-12-10",
+    film=dict(bestand="spelletjes-zonder-reclame-nl", duur="PT34S", datum="2026-12-10",
               naam="Spelletjes zonder reclame: zo werkt het in Nestmundo",
               uitleg="Kort filmpje met Mila en Nesto over reclame en aankopen in kinderspelletjes."),
     blokken=[
