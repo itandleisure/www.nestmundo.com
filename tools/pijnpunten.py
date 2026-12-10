@@ -1,0 +1,226 @@
+"""Pagina's per zorg van ouders (pijnpunt), met een kort uitlegfilmpje.
+
+Wordt aangeroepen vanuit bouw.py. Voor nu alleen in het Nederlands; Duits volgt.
+Filmpjes staan in assets/film/ en worden zelf gehost: geen YouTube, geen cookies, geen volgers.
+Bron van de filmpjes (animatie en script): project-bestanden, map website-filmpjes/bron.
+"""
+import json
+
+# Pad per pagina (vanaf de root) en de inhoud. Nieuwe zorgen: hier toevoegen.
+PAGINAS = {}
+
+PAGINAS["spelletjes-zonder-reclame/"] = dict(
+    lang="nl",
+    titel="Spelletjes zonder reclame voor kinderen · Nestmundo",
+    omschrijving="Waarom zitten er zoveel reclames en aankopen in kinderspelletjes, en hoe kies je spelletjes zonder? Met tips voor ouders en een kort uitlegfilmpje.",
+    label="Spelletjes zonder reclame",
+    h1="Spelletjes zonder reclame voor kinderen. Echt waar.",
+    lead="Na dertig seconden spelen komt er een reclame van dertig seconden. En daarna: koop 500 diamanten. Herkenbaar? Zo zit het, en zo kan het anders.",
+    film=dict(bestand="spelletjes-zonder-reclame-nl", duur="PT41S", datum="2026-12-10",
+              naam="Spelletjes zonder reclame: zo werkt het in Nestmundo",
+              uitleg="Kort filmpje met Mila en Nesto over reclame en aankopen in kinderspelletjes."),
+    blokken=[
+        dict(h="Waarom zitten er zoveel reclames in kinderspelletjes?", p=[
+            "Veel spelletjes zijn gratis te downloaden. De makers verdienen hun geld dan op een andere manier: met reclames tussen het spelen door, en met aankopen in het spel, zoals diamanten, munten of extra levens.",
+            "Hoe langer je kind speelt en hoe vaker het op een knop tikt, hoe meer zo'n spelletje oplevert. Daarom duren reclames vaak precies zo lang dat je kind wacht, en staat de koopknop precies waar je kind net tikte.",
+        ]),
+        dict(h="Zo herken je een spelletje vol reclame", lijst=[
+            "In de Google Play Store staat bij zo'n app \"Bevat advertenties\" of \"Aankopen in app\". In de App Store van Apple staat \"In-app aankopen\".",
+            "Het spelletje is gratis, maar je kind moet steeds wachten, of het raakt \"energie\" of levens kwijt die het kan bijkopen.",
+            "Er zijn munten, diamanten of kisten die je met echt geld kunt kopen.",
+            "Na een paar minuten spelen komt er een filmpje dat je kind niet kan wegklikken.",
+        ]),
+        dict(h="Wat je vandaag al kunt doen", lijst=[
+            "Zet aankopen op slot: in Google Play en de App Store kun je instellen dat elke aankoop jouw wachtwoord vraagt.",
+            "Veel reclames hebben internet nodig. In de vliegtuigmodus verdwijnen ze bij een deel van de spelletjes, maar niet bij allemaal.",
+            "Kies liever één betaalde app zonder aankopen dan tien gratis apps vol reclame.",
+            "Speel een nieuw spelletje eerst zelf vijf minuten. Dan zie je meteen wat je kind te zien krijgt.",
+        ]),
+    ],
+    wij=dict(h="Zo werkt het in Nestmundo", lijst=[
+        "Ruim 60 spelletjes: memory, tekenen, sorteren, rekenen en het 3D-racespel Turbosprint.",
+        "Geen reclames, geen knoppen om iets te kopen en geen spelletjes die stoppen tot je betaalt.",
+        "Alles werkt offline: in de auto, in het vliegtuig en zonder wifi.",
+        "Je betaalt één abonnement per gezin. Daar verdienen we ons geld mee, niet aan je kind.",
+    ], eerlijk="Eerlijk is eerlijk: filmpjes van YouTube spelen af in de speler van YouTube. Nestmundo toont zelf nooit reclame, maar YouTube kan dat in zijn speler wel doen."),
+    vragen=[
+        ("Bestaan er gratis spelletjes zonder reclame?",
+         "Ja, maar ze zijn zeldzaam. Kijk in de app-winkel of er \"Bevat advertenties\" of \"Aankopen in app\" bij staat. Staat er geen van beide, dan is de kans groot dat het spelletje rustig is. Speel het toch eerst even zelf."),
+        ("Werken de spelletjes van Nestmundo zonder internet?",
+         "Ja. Alle spelletjes werken offline, dus ook in de auto, in het vliegtuig en op plekken zonder wifi."),
+        ("Kan mijn kind in Nestmundo per ongeluk iets kopen?",
+         "Nee. Er zit niets te koop in de spelletjes. Het abonnement regel jij als ouder, buiten het kinderscherm."),
+    ],
+    verder=[("schermtijd/", "Schermtijd voor kinderen: hoeveel is genoeg?")],
+)
+
+PAGINAS["schermtijd/"] = dict(
+    lang="nl",
+    titel="Schermtijd voor kinderen: hoeveel is genoeg? · Nestmundo",
+    omschrijving="Hoeveel schermtijd is goed voor je kind? Het advies per leeftijd, wat er belangrijker is dan het aantal minuten, en praktische tips om grip te houden.",
+    label="Schermtijd",
+    h1="Schermtijd voor kinderen: hoeveel is genoeg?",
+    lead="Hij begon bij een filmpje over treinen. Twintig minuten later keek hij iets wat je echt niet wilde. Het gaat niet alleen om hoe lang je kind kijkt, maar ook om wat.",
+    film=None,
+    blokken=[
+        dict(h="Het advies per leeftijd", p=[
+            "In Nederland geldt de Richtlijn gezond schermgebruik. Het Nederlands Jeugdinstituut (NJi) zet die op een rij. Het advies is ongeveer zo, zonder de tijd op school:",
+        ], tabel=[
+            ("Tot 2 jaar", "Liever geen schermen"),
+            ("2 tot 4 jaar", "Hooguit een half uur per dag"),
+            ("4 tot 8 jaar", "Hooguit een uur per dag"),
+            ("8 tot 10 jaar", "Hooguit anderhalf uur per dag"),
+            ("10 tot 12 jaar", "Hooguit twee uur per dag"),
+        ], na=[
+            "Kijk voor het actuele advies altijd even op de website van het NJi. Richtlijnen worden af en toe aangepast.",
+        ], bron=("https://www.nji.nl/kennis/mediaopvoeding/wat-is-goede-schermtijd-mijn-kind", "NJi: Wat is een goede schermtijd voor mijn kind?")),
+        dict(h="Belangrijker dan het aantal minuten", p=[
+            "Twintig minuten een rustig spelletje of een filmpje dat jij hebt uitgekozen, is iets heel anders dan twintig minuten eindeloos doorklikken. Let daarom ook op:",
+        ], lijst=[
+            "Wat kijkt of speelt je kind? Past het bij de leeftijd?",
+            "Wie bepaalt wat er daarna komt: jij, of een algoritme?",
+            "Doen jullie het soms samen? Even meekijken zegt veel.",
+            "Is er genoeg tijd over voor buiten spelen, slapen en vrienden?",
+        ]),
+        dict(h="Tips om grip te houden", lijst=[
+            "Maak vooraf afspraken: hoe lang, en wanneer. Een klok of zandloper helpt jonge kinderen.",
+            "Kies zelf de kanalen en spelletjes, in plaats van een zoekbalk.",
+            "Geen schermen in het uur voor het slapengaan.",
+            "Laat schermtijd iets zijn dat je kind kan verdienen, bijvoorbeeld met leren of een klusje.",
+            "Kondig het einde aan: \"Nog vijf minuten, dan stoppen we.\"",
+        ]),
+    ],
+    wij=dict(h="Zo helpt Nestmundo", lijst=[
+        "Jij kiest per kind de YouTube-kanalen en de spelletjes. Geen zoekbalk en geen eindeloze aanbevelingen.",
+        "Een speeltijdklok per kind, per onderdeel. Bijvoorbeeld filmpjes maximaal 30 minuten per dag.",
+        "Leren levert speeltijd op: een vol stickerboek geeft extra minuten.",
+        "Zet de tablet vast als je wilt: op Android wordt Nestmundo het startscherm, eruit kan alleen met jouw pincode.",
+    ], eerlijk="Nestmundo regelt de tijd binnen de app. Wil je ook andere apps op het toestel beperken, dan kun je Nestmundo combineren met de instellingen van Android of Apple."),
+    vragen=[
+        ("Telt de tijd op school mee?",
+         "Nee. Het advies gaat over de vrije tijd thuis. Wat je kind op school op een scherm doet, telt daar niet bij."),
+        ("Is leren op een tablet ook schermtijd?",
+         "Ja, maar het is wel een ander soort schermtijd dan eindeloos filmpjes kijken. In Nestmundo stel je per onderdeel een eigen tijd in, dus leren kan meer ruimte krijgen dan filmpjes."),
+        ("Hoe voorkom ik ruzie als de tijd om is?",
+         "Spreek de tijd vooraf af en kondig het einde aan. Een klok die je kind zelf ziet aflopen helpt: dan is het niet jij die \"nee\" zegt, maar de klok."),
+    ],
+    verder=[("spelletjes-zonder-reclame/", "Spelletjes zonder reclame voor kinderen")],
+)
+
+
+def bouw(g):
+    e, T, SITE = g["e"], g["T"], g["SITE"]
+    LOGO, LOGO_LICHT, PRIVACY = g["LOGO"], g["LOGO_LICHT"], g["PRIVACY"]
+    uit = {}
+    for pad, d in PAGINAS.items():
+        lang = d["lang"]
+        t = T[lang]
+        p = "../" * pad.count("/")
+        home = p or "./"
+        m = t["menu"]
+
+        film_html, ld = "", []
+        if d["film"]:
+            f = d["film"]
+            film_html = (
+                f'<section class="sectie kort film-sectie"><div class="wrap smal"><figure class="film reveal">'
+                f'<video controls preload="none" playsinline poster="{p}assets/film/{f["bestand"]}.webp" width="1280" height="720">'
+                f'<source src="{p}assets/film/{f["bestand"]}.mp4" type="video/mp4">'
+                f'<track kind="captions" src="{p}assets/film/{f["bestand"]}.vtt" srclang="{lang}" label="Nederlands" default>'
+                f'</video><figcaption class="zacht">{e(f["uitleg"])} Zonder cookies en zonder YouTube.</figcaption></figure></div></section>')
+            ld.append({"@context": "https://schema.org", "@type": "VideoObject", "name": f["naam"],
+                       "description": f["uitleg"], "thumbnailUrl": f'{SITE}assets/film/{f["bestand"]}.webp',
+                       "uploadDate": f["datum"], "duration": f["duur"], "contentUrl": f'{SITE}assets/film/{f["bestand"]}.mp4',
+                       "inLanguage": lang})
+        ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": v, "acceptedAnswer": {"@type": "Answer", "text": a}} for v, a in d["vragen"]]})
+
+        blokken = ""
+        for b in d["blokken"]:
+            inhoud = "".join(f'<p class="zacht">{e(x)}</p>' for x in b.get("p", []))
+            if b.get("tabel"):
+                inhoud += ('<div class="ptabel leeftijd">' + "".join(
+                    f'<div class="prow"><h3>{e(a)}</h3><div>{e(c)}</div></div>' for a, c in b["tabel"]) + "</div>")
+            if b.get("lijst"):
+                inhoud += '<ul class="vinkjes">' + "".join(f"<li>{e(x)}</li>" for x in b["lijst"]) + "</ul>"
+            inhoud += "".join(f'<p class="zacht">{e(x)}</p>' for x in b.get("na", []))
+            if b.get("bron"):
+                inhoud += f'<p class="zacht klein">Bron: <a href="{b["bron"][0]}" rel="noopener">{e(b["bron"][1])}</a></p>'
+            blokken += f'<div class="pblok reveal"><h2>{e(b["h"])}</h2>{inhoud}</div>'
+
+        w = d["wij"]
+        wij = (f'<div class="pblok groen reveal"><h2>{e(w["h"])}</h2><ul class="vinkjes">'
+               + "".join(f"<li>{e(x)}</li>" for x in w["lijst"]) + "</ul>"
+               + (f'<p class="eerlijk">{e(w["eerlijk"])}</p>' if w.get("eerlijk") else "") + "</div>")
+        vragen = "".join(f'<details class="vraag reveal"><summary>{e(v)}</summary><p class="zacht">{e(a)}</p></details>'
+                         for v, a in d["vragen"])
+        verder = "".join(f'<a class="vskaart reveal" href="{p}{u}"><b>{e(n)}</b><span class="pijl-link">Lees verder →</span></a>'
+                         for u, n in d["verder"])
+        talen = "".join(f'<a href="{p}{u}" hreflang="{l}" lang="{l}"{" aria-current=page" if l == lang else ""}>{l.upper()}</a>'
+                        for l, u in (("nl", pad), ("en", "en/"), ("es", "es/")))
+        ld_html = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
+
+        uit[pad + "index.html"] = f"""<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(d["titel"])}</title>
+<meta name="description" content="{e(d["omschrijving"])}">
+<link rel="canonical" href="{SITE}{pad}">
+<link rel="alternate" hreflang="{lang}" href="{SITE}{pad}">
+<meta property="og:title" content="{e(d["titel"])}">
+<meta property="og:description" content="{e(d["omschrijving"])}">
+<meta property="og:image" content="{SITE}{"assets/film/" + d["film"]["bestand"] + ".webp" if d["film"] else "assets/foto/cover.webp"}">
+<meta property="og:url" content="{SITE}{pad}">
+<meta name="theme-color" content="#fffaf5">
+<link rel="icon" href="{p}assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{p}assets/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=inter:400,500,600,700,800&display=swap">
+<link rel="stylesheet" href="{p}assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+{ld_html}
+</head>
+<body class="vergelijk zorgpagina">
+<header class="top"><div class="balk">
+<a class="logo" href="{home}">{LOGO_LICHT}</a>
+<nav class="menu"><a href="{home}#functies">{e(m[0])}</a><a href="{home}#prijzen">{e(m[1])}</a><a href="{p}vergelijken/">Vergelijken</a></nav>
+<div class="talen">{talen}</div>
+<a class="btn klein-btn" href="{home}#aanmelden">{e(t["cta"])}</a>
+</div></header>
+<main id="inhoud">
+<section class="hero klein-hero">
+<div class="blobs" aria-hidden="true"><span class="b1"></span><span class="b2"></span></div>
+<div class="wrap"><div class="hero-tekst">
+<span class="pill">{e(d["label"])}</span>
+<h1>{e(d["h1"])}</h1>
+<p class="lead">{e(d["lead"])}</p>
+</div></div></section>
+{film_html}
+<section class="sectie kort"><div class="wrap smal">
+{blokken}
+{wij}
+</div></section>
+<section class="sectie kort"><div class="wrap smal">
+<div class="kop mid reveal"><h2>Veelgestelde vragen</h2></div>
+{vragen}
+</div></section>
+<section class="sectie kort"><div class="wrap smal">
+<div class="kop mid reveal"><h2>Meer voor ouders</h2></div>
+<div class="vskaarten">{verder}<a class="vskaart reveal" href="{p}vergelijken/"><b>Nestmundo eerlijk vergeleken</b><span class="zacht">Met Duolingo, Squla, ANTON en meer</span><span class="pijl-link">Vergelijken →</span></a></div>
+</div></section>
+<section class="sectie kort"><div class="wrap smal"><div class="pblok groen reveal mid-tekst">
+<h2>Benieuwd hoe Nestmundo voor jullie werkt?</h2><p class="zacht">Probeer het straks 14 dagen gratis, of word een van de eerste 250 founder-gezinnen.</p>
+<a class="btn groot" href="{home}#aanmelden">{e(t["cta"])}</a>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div class="voet-rij"><span class="logo">{LOGO}</span><span>www.nestmundo.com · <a href="{p}" hreflang="nl">Nederlands</a> · <a href="{p}en/" hreflang="en">English</a> · <a href="{p}es/" hreflang="es">Español</a> · <a href="{p}privacy/">{e(PRIVACY[lang]["menu"])}</a></span></div>
+<div>{e(t["voet"])}</div>
+<div>© 2026 Nestmundo</div>
+</div></footer>
+<script src="{p}assets/effecten.js"></script>
+</body>
+</html>
+"""
+    return uit

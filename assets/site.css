@@ -333,3 +333,18 @@ table.vt{width:100%;border-collapse:separate;border-spacing:0;font-size:.95rem}
 @media(max-width:860px){.okaarten{grid-template-columns:1fr}}
 .vt tr.groep th{position:static;background:#fbf6f1;color:var(--terra2);font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:12px 16px}
 .vt-gepland{background:#ece9fb;color:#5b4fc4}
+
+/* Pagina's per zorg (tools/pijnpunten.py) */
+.film{margin:0}
+.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r);background:#dcecfa;box-shadow:var(--schaduw)}
+.film figcaption{text-align:center;font-size:.9rem;margin-top:12px}
+.ptabel.leeftijd{margin:8px 0 16px;gap:8px}
+.ptabel.leeftijd .prow{grid-template-columns:160px 1fr;padding:14px 20px;box-shadow:none;background:#fffaf5}
+@media(max-width:800px){.ptabel.leeftijd .prow{grid-template-columns:1fr;gap:4px}}
+.vraag{background:#fff;border:1px solid var(--lijn);border-radius:var(--r2);padding:18px 24px;margin-bottom:12px;box-shadow:var(--schaduw)}
+.vraag summary{font-weight:700;cursor:pointer}
+.vraag p{margin:12px 0 0}
+.pblok .klein{font-size:.85rem}
+.meer-link.links{text-align:left;margin:20px 0 0}
+.donker .meer-link a{color:#ffd9c4;border-color:rgba(255,217,196,.4)}
+.film-sectie{padding-bottom:0!important}
