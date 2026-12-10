@@ -41,7 +41,8 @@ T["nl"] = dict(
                  "Geen zoekbalk en geen eindeloze aanbevelingen.",
                  "Een speeltijdklok per kind, per onderdeel. Bijvoorbeeld filmpjes maximaal 30 minuten per dag.",
                  "Zet de tablet vast als je wilt: op Android wordt Nestmundo het startscherm, eruit kan alleen met jouw pincode."],
-             foto="schermtijd", scherm="kind-home", staand=False, alt="Kind met tablet op de bank", salt="Kinderscherm met speeltijdklok"),
+             foto="schermtijd", scherm="kind-home", staand=False, alt="Kind met tablet op de bank", salt="Kinderscherm met speeltijdklok",
+             meer=("schermtijd/", "Hoeveel schermtijd is genoeg?")),
         dict(label="Spelletjes zonder reclame", h="Spelletjes zonder reclame. Echt waar.",
              p="Geen reclames, geen knoppen om iets te kopen en geen spelletjes die stoppen tot je betaalt. Je kind speelt gewoon.",
              li=["Ruim 60 spelletjes: memory, tekenen, sorteren, rekenen en het 3D-racespel Turbosprint.",
@@ -49,7 +50,8 @@ T["nl"] = dict(
                  "Alles werkt offline: in de auto, in het vliegtuig en zonder wifi.",
                  "Je betaalt één abonnement per gezin. Daar verdienen we ons geld mee, niet aan je kind."],
              eerlijk="Eerlijk is eerlijk: filmpjes spelen af in de speler van YouTube. Nestmundo toont zelf nooit reclame, maar YouTube kan dat in zijn speler wel doen.",
-             foto=None, scherm="games", staand=False, alt="", salt="Overzicht van spelletjes in Nestmundo"),
+             foto=None, scherm="games", staand=False, alt="", salt="Overzicht van spelletjes in Nestmundo",
+             meer=("spelletjes-zonder-reclame/", "Bekijk het filmpje over reclame in spelletjes")),
         dict(label="Leren levert speeltijd op", h="Je kind leert de nieuwe taal, zonder de eigen taal te verliezen",
              p="De eerste maanden op een Spaanse school zijn zwaar. Tegelijk wil je dat het Nederlands op peil blijft, voor opa en oma en voor als jullie ooit teruggaan.",
              li=["Spaans, Nederlands, rekenen, aardrijkskunde, topografie, geschiedenis en natuur en techniek, op het niveau van de Nederlandse groepen én de Spaanse cursos.",
@@ -610,6 +612,8 @@ def pagina(lang):
         b = BEELD[i]
         li = "".join(f"<li>{e(v)}</li>" for v in f["li"])
         eerlijk = f'<p class="eerlijk">{e(f["eerlijk"])}</p>' if f.get("eerlijk") else ""
+        if f.get("meer"):
+            eerlijk += f'<p class="meer-link links"><a href="{p}{f["meer"][0]}">{e(f["meer"][1])} →</a></p>'
         tekst = (f'<div class="tekst reveal"><span class="pill">{e(f["label"])}</span><h2>{e(f["h"])}</h2>'
                  f'<blockquote class="citaat"><q>{e(x["q"][i])}</q></blockquote><p class="zacht">{e(f["p"])}</p>'
                  f'<ul class="vinkjes">{li}</ul>{eerlijk}</div>')
@@ -935,6 +939,12 @@ def privacy_pagina(lang):
 
 
 VERGELIJK_PAGINAS, VTABEL = vergelijk.bouw(globals())
+import pijnpunten
+for pad, inhoud in pijnpunten.bouw(globals()).items():
+    uit = ROOT / pad
+    uit.parent.mkdir(parents=True, exist_ok=True)
+    uit.write_text(inhoud, encoding="utf-8")
+    print("geschreven:", pad)
 for pad, inhoud in VERGELIJK_PAGINAS.items():
     uit = ROOT / pad
     uit.parent.mkdir(parents=True, exist_ok=True)
