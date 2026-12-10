@@ -246,6 +246,12 @@ RIJEN = [
         "khan": C("n", "Leeractiviteiten, geen losse spelletjes", "Learning activities, no separate games", "Actividades de aprendizaje, no juegos aparte"),
         "fl": C("-"),
     }, False),
+    (dict(nl="Online tegen vriendjes spelen, ook als die in Nederland wonen", en="Play online against friends, even back home", es="Jugar online contra amigos, también en el país de origen"), {
+        "nm": C("j", "Met klassement, alleen vriendjes die beide ouders goedkeuren, geen chat", "With leaderboards, only friends both parents approve, no chat", "Con clasificación, solo amigos aprobados por ambos padres, sin chat"),
+        "duo": C("d", "Wekelijkse ranglijst, vooral met onbekenden", "Weekly leagues, mostly with strangers", "Ligas semanales, sobre todo con desconocidos"),
+        "squla": C("n"), "anton": C("n"), "khan": C("n"),
+        "fl": C("-"),
+    }, True),
     (dict(nl="Zonder reclame", en="No ads", es="Sin anuncios"), {
         "nm": C("j"),
         "duo": C("d", "Gratis versie heeft reclame, betaalde niet", "Free version has ads, paid does not", "La versión gratis tiene anuncios, la de pago no"),

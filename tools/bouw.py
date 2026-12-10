@@ -46,6 +46,7 @@ T["nl"] = dict(
         dict(label="Spelletjes zonder reclame", h="Spelletjes zonder reclame. Echt waar.",
              p="Geen reclames, geen knoppen om iets te kopen en geen spelletjes die stoppen tot je betaalt. Je kind speelt gewoon.",
              li=["Ruim 60 spelletjes: memory, tekenen, sorteren, rekenen en het 3D-racespel Turbosprint.",
+                 "Samen spelen: online tegen vriendjes, ook als die in Nederland wonen. Alleen met vriendjes die beide ouders goedkeuren, zonder chat.",
                  "Elke maand komen er nieuwe bij.",
                  "Alles werkt offline: in de auto, in het vliegtuig en zonder wifi.",
                  "Je betaalt één abonnement per gezin. Daar verdienen we ons geld mee, niet aan je kind."],
