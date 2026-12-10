@@ -217,7 +217,55 @@ PAGINAS["nederlands-blijven-spreken/"] = dict(
         ("Wat kost een les?",
          "Dat verschilt per coach; je ziet de prijs voordat je boekt. De eerste kennismaking van 15 minuten is gratis."),
     ],
-    verder=[("veilig-en-prive/", "Veilig en privé: de gegevens van je kind zijn niet te koop")],
+    verder=[("online-bijles-meekijken/", "Online bijles: zie zelf wat er in de les gebeurt"), ("veilig-en-prive/", "Veilig en privé: de gegevens van je kind zijn niet te koop")],
+)
+
+
+PAGINAS["online-bijles-meekijken/"] = dict(
+    lang="nl",
+    titel="Online bijles voor je kind: zie wat er in de les gebeurt · Nestmundo",
+    omschrijving="Je kind krijgt online bijles, maar wat gebeurt er eigenlijk? In Nestmundo kijk je mee op je telefoon als je wilt, en lees je na elke les het verslag.",
+    label="Meekijken bij de les",
+    kaart="Je kind krijgt les, maar je hoort alleen een kort verslagje. Zo kijk je mee als je wilt, ook vanaf je werk.",
+    h1="Online bijles voor je kind: zie zelf wat er in de les gebeurt",
+    lead="Je betaalt voor de les, je kind zit achter de tablet, en na afloop hoor je: het ging goed. Maar wat deden ze eigenlijk? In Nestmundo kun je gewoon meekijken. Het hoeft niet, het kan.",
+    film=dict(bestand="online-bijles-meekijken-nl", duur="PT35S", datum="2026-12-10",
+              naam="Meekijken bij de les van je kind",
+              uitleg="Kort filmpje met Mila, coach Lucía en Nesto over meekijken bij een online les."),
+    blokken=[
+        dict(h="Waarom ouders vaak niet weten wat er in de les gebeurt", p=[
+            "Bij de meeste online bijles zit je kind alleen met de leraar in een videogesprek. Jij bent aan het werk, kookt of zit met een ander kind. Achteraf krijg je een paar zinnen, of helemaal niets.",
+            "Dan weet je niet wat je kind al kan, waar het moeite mee heeft en wat je thuis kunt oefenen. En je weet ook niet wie er precies met je kind praat.",
+        ]),
+        dict(h="Wat je ziet als je meekijkt", lijst=[
+            "Wat de coach uitlegt, bijvoorbeeld de kleuren, tellen tot tien of de woordjes voor dieren.",
+            "Hoe je kind meedoet: durft het te praten, gaat het snel of heeft het even tijd nodig?",
+            "Welke spelletjes, plaatjes en liedjes de coach gebruikt, zodat je die thuis kunt herhalen.",
+        ]),
+        dict(h="Zo werkt meekijken in Nestmundo", lijst=[
+            "Je kijkt mee op je telefoon, waar je ook bent. Ook vanaf je werk.",
+            "Je microfoon en camera staan uit. De coach en je kind merken er niets van, dus je stoort niet.",
+            "Geen tijd om te kijken? Dan tik je op \u201cIk ben in de buurt\u201d. Een van de twee is nodig voordat je kind de les in kan.",
+            "Na de les lees je het verslag van de coach: wat je kind nu kan, en wat je thuis kunt oefenen.",
+            "Het huiswerk staat klaar in de app, zodat je kind zelf verder oefent.",
+        ]),
+    ],
+    wij=dict(h="Zo doet Nestmundo het", lijst=[
+        "Meekijken kan bij elke les, en het hoeft niet.",
+        "Lessen gaan alleen via de app, nooit via een ander programma of telefoonnummer.",
+        "Alle coaches zijn door ons gescreend, met een bewijs van goed gedrag.",
+        "De coach ziet alleen de voornaam en de leeftijdsgroep van je kind.",
+        "Zie je iets wat niet klopt? Met \u201cMelden\u201d laat je het ons direct weten.",
+    ], eerlijk="Lessen worden niet opgenomen. Meekijken kan dus alleen live, tijdens de les."),
+    vragen=[
+        ("Moet ik elke les meekijken?",
+         "Nee. Meekijken is een mogelijkheid. Kijk je niet mee, dan tik je dat je in de buurt bent. Na de les lees je altijd het verslag."),
+        ("Ziet de coach dat ik meekijk?",
+         "Niemand hoort of ziet je: je microfoon en camera staan uit. Zo stoor je de les niet."),
+        ("Kan ik de les later terugkijken?",
+         "Nee. Lessen worden niet opgenomen, voor de privacy van je kind en de coach. Je leest wel het verslag en ziet het huiswerk in de app."),
+    ],
+    verder=[("nederlands-blijven-spreken/", "Nederlands blijven spreken, ook als je kind de hele dag Spaans hoort"), ("veilig-en-prive/", "Veilig en privé: de gegevens van je kind zijn niet te koop")],
 )
 
 
