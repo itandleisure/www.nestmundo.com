@@ -582,6 +582,7 @@ def ouders_blok(lang):
 
 import vergelijk
 import pijnpunten
+import testgezin
 VERGELIJK_PAGINAS, VTABEL = None, None
 
 
@@ -990,6 +991,11 @@ def privacy_pagina(lang):
 
 
 VERGELIJK_PAGINAS, VTABEL = vergelijk.bouw(globals())
+for pad, inhoud in testgezin.bouw(globals()).items():
+    uit = ROOT / pad
+    uit.parent.mkdir(parents=True, exist_ok=True)
+    uit.write_text(inhoud, encoding="utf-8")
+    print("geschreven:", pad)
 for pad, inhoud in pijnpunten.bouw(globals()).items():
     uit = ROOT / pad
     uit.parent.mkdir(parents=True, exist_ok=True)
