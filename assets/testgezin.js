@@ -20,6 +20,15 @@
     });
   }
 
+  // Seintje naar het team (pushbericht in beheer). Mag mislukken: de aanmelding staat al in de database.
+  function meld(headers) {
+    try {
+      fetch(cfg.supabaseUrl.replace(/\/$/, "") + "/functions/v1/testgezin-melding", {
+        method: "POST", headers: { "Content-Type": "application/json", apikey: headers.apikey }, body: "{}", keepalive: true
+      }).catch(function () {});
+    } catch (e) { /* negeren */ }
+  }
+
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     if (!form.reportValidity()) return;
@@ -54,7 +63,7 @@
         toestemming: rij.toestemming
       }, headers);
     }).then(function (res) {
-      if (res.ok) { toon("ok", t.ok); form.reset(); }
+      if (res.ok) { toon("ok", t.ok); form.reset(); meld(headers); }
       else if (res.status === 409) { toon("ok", t.dubbel); form.reset(); }
       else { return res.text().then(function (x) { console.warn(x); toon("fout", t.fout); }); }
     }).catch(function () {
