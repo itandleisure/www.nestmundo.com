@@ -112,7 +112,7 @@ PAGINAS["schermtijd/"] = dict(
     ],
     wij=dict(h="Zo helpt Nestmundo", lijst=[
         "Jij kiest per kind de YouTube-kanalen en de spelletjes. Geen zoekbalk en geen eindeloze aanbevelingen.",
-        "Een speeltijdklok per kind, per onderdeel. Bijvoorbeeld filmpjes maximaal 30 minuten per dag.",
+        "Een speeltijdklok per kind, per onderdeel. Jij stelt zelf in hoeveel speeltijd er per dag is, bijvoorbeeld voor filmpjes of spelletjes.",
         "Leren levert speeltijd op: een vol stickerboek geeft extra minuten.",
         "Zet de tablet vast als je wilt: alleen Nestmundo, of Nestmundo met een paar andere apps die jij kiest. Dat regel je in de instellingen van de tablet zelf, en wij leggen uit hoe. Hoeft niet: zonder vastzetten werkt alles ook.",
     ], eerlijk="Nestmundo regelt de tijd binnen de app. Wil je ook andere apps op het toestel beperken, dan kun je Nestmundo combineren met de instellingen van Android of Apple."),

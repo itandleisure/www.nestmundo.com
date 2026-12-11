@@ -266,7 +266,7 @@ RIJEN = [
         "fl": C("d", "Via het toezicht van YouTube zelf", "Through YouTube's own supervision", "Con la supervisión de YouTube"),
     }, False),
     (dict(nl="Speeltijdklok per kind en per onderdeel", en="Play-time clock per child and per activity", es="Reloj de juego por niño y por actividad"), {
-        "nm": C("j", "Bijvoorbeeld filmpjes 30 minuten per dag", "For example videos 30 minutes a day", "Por ejemplo vídeos 30 minutos al día"),
+        "nm": C("j", "Jij stelt zelf in hoeveel, per kind en per onderdeel", "You set how much, per child and per section", "Tú decides cuánto, por hijo y por sección"),
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"),
         "fl": C("j", "Per app op het toestel", "Per app on the device", "Por app en el dispositivo"),
     }, False),
