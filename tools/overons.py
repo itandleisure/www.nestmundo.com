@@ -8,18 +8,18 @@ PAD = "over-ons/"
 
 T = dict(
     titel="Over ons: het gezin achter Nestmundo · Nestmundo",
-    omschrijving="Frans en Samantha verhuisden met Sven en Zoe naar Spanje. Ze zochten een app voor leren, spelen en schermtijd die bij hun gezin paste, en bouwden die uiteindelijk zelf.",
+    omschrijving="Frans en Samantha verhuisden met Sven en Zoë naar Spanje. Ze zochten een app voor leren, spelen en schermtijd die bij hun gezin paste, en bouwden die uiteindelijk zelf.",
     label="Over ons",
     h1="Een gezin dat zelf verhuisde. En zelf ging bouwen.",
-    lead="Wij zijn Frans en Samantha, ouders van Sven en Zoe. Nestmundo begon niet als bedrijf, maar als iets wat we voor onszelf nodig hadden.",
+    lead="Wij zijn Frans en Samantha, ouders van Sven en Zoë. Nestmundo begon niet als bedrijf, maar als iets wat we voor onszelf nodig hadden.",
     blokken=[
         dict(h="Met de camper op zoek naar een nieuw thuis", p=[
-            "Toen we besloten te verhuizen, waren Sven 6 en Zoe 2 jaar oud. Spanje of Portugal: het lag allebei nog open. Dus stapten we in de camper en gingen we op pad.",
+            "Toen we besloten te verhuizen, waren Sven 6 en Zoë 2 jaar oud. Spanje of Portugal: het lag allebei nog open. Dus stapten we in de camper en gingen we op pad.",
             "Vanaf Valencia zijn we langzaam gaan voelen wat bij ons paste. Uiteindelijk kwamen we uit in een klein dorp in de omgeving van Málaga. Daar zijn we heel blij.",
         ]),
         dict(h="Waar we tegenaan liepen", lijst=[
             "Schermtijd. We vinden een tablet best nuttig om van te leren, maar niet urenlang achter elkaar. En vaak wisten we niet eens wat de kinderen precies zagen.",
-            "School in een nieuwe taal. Sven was in Nederland net lekker bezig met lezen en rekenen, en moest dat ineens in het Spaans doen. Dat was zwaar voor hem. Zoe liep er juist moeiteloos in mee.",
+            "School in een nieuwe taal. Sven was in Nederland net lekker bezig met lezen en rekenen, en moest dat ineens in het Spaans doen. Dat was zwaar voor hem. Zoë liep er juist moeiteloos in mee.",
             "Spaans leren, ook voor onszelf. We probeerden een bekende taalapp, maar na een tijdje kwamen we niet verder. En het draaide steeds meer om punten en ranglijsten in plaats van om leren.",
             "Inspiratie. Wat is hier te doen met kinderen? Waar is een speeltuin, een zwembad, een leuk uitje? Alles was nieuw, en alles in een andere taal.",
         ]),
@@ -32,7 +32,7 @@ T = dict(
             "We bouwen het samen met die gezinnen. Wil je meedenken? Word dan een van onze testgezinnen.",
         ]),
     ],
-    ondertekening="Frans, Samantha, Sven en Zoe",
+    ondertekening="Frans, Samantha, Sven en Zoë",
 )
 
 
