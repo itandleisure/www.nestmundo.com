@@ -356,3 +356,12 @@ table.vt{width:100%;border-collapse:separate;border-spacing:0;font-size:.95rem}
 .zorgkaarten img{width:100%;height:auto;border-radius:14px;aspect-ratio:16/9;object-fit:cover}
 .zorgkaarten .pill{align-self:flex-start}
 nav.menu a[aria-current]{background:rgba(20,33,58,.06)}
+/* testgezin-pagina */
+.veld textarea{width:100%;padding:12px 14px;border:1px solid rgba(20,33,58,.14);border-radius:14px;font:inherit;font-size:.97rem;background:#fbfaf8;color:var(--ink);resize:vertical;transition:border-color .2s,box-shadow .2s,background .2s}
+.veld textarea:focus{outline:none;border-color:var(--lucht);background:#fff;box-shadow:0 0 0 4px rgba(79,159,220,.18)}
+.veld .hint{margin:6px 0 0;color:var(--zacht)}
+.keuze.vinkvakjes{grid-template-columns:repeat(3,1fr)}
+.keuze.vinkvakjes label{align-items:center}
+.keuze.vinkvakjes input{margin-top:0;width:18px;height:18px}
+form.wl.los{max-width:720px;margin:0 auto;border:1px solid var(--lijn);box-shadow:var(--schaduw)}
+@media(max-width:640px){.keuze.vinkvakjes{grid-template-columns:1fr 1fr}}
