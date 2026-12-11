@@ -114,7 +114,7 @@ PAGINAS["schermtijd/"] = dict(
         "Jij kiest per kind de YouTube-kanalen en de spelletjes. Geen zoekbalk en geen eindeloze aanbevelingen.",
         "Een speeltijdklok per kind, per onderdeel. Bijvoorbeeld filmpjes maximaal 30 minuten per dag.",
         "Leren levert speeltijd op: een vol stickerboek geeft extra minuten.",
-        "Zet de tablet vast als je wilt: op Android wordt Nestmundo het startscherm, eruit kan alleen met jouw pincode.",
+        "Zet de tablet vast als je wilt: je kind blijft dan in Nestmundo, eruit kan alleen met jouw pincode. De app geeft je een stappenplan voor Android en iPad.",
     ], eerlijk="Nestmundo regelt de tijd binnen de app. Wil je ook andere apps op het toestel beperken, dan kun je Nestmundo combineren met de instellingen van Android of Apple."),
     vragen=[
         ("Telt de tijd op school mee?",
