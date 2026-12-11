@@ -114,7 +114,7 @@ PAGINAS["schermtijd/"] = dict(
         "Jij kiest per kind de YouTube-kanalen en de spelletjes. Geen zoekbalk en geen eindeloze aanbevelingen.",
         "Een speeltijdklok per kind, per onderdeel. Bijvoorbeeld filmpjes maximaal 30 minuten per dag.",
         "Leren levert speeltijd op: een vol stickerboek geeft extra minuten.",
-        "Zet de tablet vast als je wilt: je kind blijft dan in Nestmundo, eruit kan alleen met jouw pincode. De app geeft je een stappenplan voor Android en iPad.",
+        "Zet de tablet vast als je wilt: alleen Nestmundo, of Nestmundo met een paar andere apps die jij kiest. Dat regel je in de instellingen van de tablet zelf, en wij leggen uit hoe. Hoeft niet: zonder vastzetten werkt alles ook.",
     ], eerlijk="Nestmundo regelt de tijd binnen de app. Wil je ook andere apps op het toestel beperken, dan kun je Nestmundo combineren met de instellingen van Android of Apple."),
     vragen=[
         ("Telt de tijd op school mee?",
@@ -340,9 +340,11 @@ PAGINAS["ouderlijk-toezicht-tablet/"] = dict(
             "iPad: stel bij Schermtijd een eigen code in, zodat je kind de instellingen niet kan veranderen.",
             "Android: gebruik Google Family Link. Dan krijg je een melding op je telefoon als je kind een app wil downloaden, en keur jij die goed of niet.",
         ], na=["De namen in de menu's kunnen per toestel en versie iets verschillen. Zoek in de Instellingen op \u201cSchermtijd\u201d of \u201cFamily Link\u201d als je het niet direct ziet."]),
-        dict(h="Stap 2: zet de tablet vast op Nestmundo", lijst=[
+        dict(h="Stap 2 (als je wilt): zet de tablet vast", lijst=[
+            "Vastzetten is een keuze, geen moet. Je kiest zelf: helemaal vast op Nestmundo, of Nestmundo met een paar andere apps die jij goedkeurt.",
             "iPad: ga naar Instellingen, Toegankelijkheid, Begeleide toegang en zet het aan. Stel een code in. Open Nestmundo en druk drie keer op de bovenste knop (of de thuisknop). Je kind blijft nu in Nestmundo. Eruit kan alleen met jouw code.",
             "Android: zoek in Instellingen op \u201cvastzetten\u201d (bij Samsung heet het Vensters vastmaken) en zet het aan, met de vraag om je pincode bij losmaken. Open Nestmundo, tik op de knop met alle open apps, tik op het icoon van Nestmundo en kies Vastzetten.",
+            "Liever een paar apps erbij, zoals een tekenapp of de app van school? iPad: zet bij Schermtijd de Uitvaltijd aan en zet Nestmundo en die apps bij Altijd toegestaan. Android: blokkeer in Family Link bij App-limieten alle andere apps.",
             "Zo kan je kind niet stiekem naar een andere app. Speeltijd, filmpjes en spelletjes regel je daarna allemaal binnen Nestmundo.",
         ]),
         dict(h="Stap 3: alles in één app", lijst=[
@@ -357,10 +359,10 @@ PAGINAS["ouderlijk-toezicht-tablet/"] = dict(
         "Laat het ons weten. Dan maken wij er een eigen versie van, met een eigen naam en ontwerp, zonder reclame.",
         "Elke maand komen er nieuwe spelletjes bij.",
         "Founder-gezinnen stemmen mee over welke spellen en functies er als eerste komen.",
-    ], eerlijk="Nestmundo werkt het best als de tablet echt is vastgezet. Zonder vastzetten geldt de speeltijd alleen binnen Nestmundo, en kan je kind via het YouTube-logo bij filmpjes de app uit."),
+    ], eerlijk="Vastzetten hoeft niet, het is een extra stap voor wie meer grip wil. Zonder vastzetten geldt de speeltijd alleen binnen Nestmundo, en kan je kind via het YouTube-logo bij filmpjes de app uit."),
     vragen=[
         ("Moet ik Google Family Link gebruiken?",
-         "Dat hoeft niet, maar het helpt wel. Met Family Link bepaal jij welke apps er op de Android-tablet komen. Vastzetten op Nestmundo zorgt dat je kind in Nestmundo blijft."),
+         "Dat hoeft niet, maar het helpt wel. Met Family Link bepaal jij welke apps er op de Android-tablet komen. Vastzetten op Nestmundo zorgt dat je kind in Nestmundo blijft. Allebei is een keuze, geen moet."),
         ("Kan mijn kind de tablet zelf weer losmaken?",
          "Niet als je een code of pincode hebt ingesteld. Die heb je nodig om eruit te gaan."),
         ("Werkt dit ook op een telefoon?",
