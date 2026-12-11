@@ -491,7 +491,7 @@ PAGINAS["kind-naar-spaanse-school/"] = dict(
             "Je kind hoort een Spaans woord en kiest het goede plaatje. Alles wordt voorgelezen, dus ook kleuters die nog niet lezen kunnen meedoen.",
             "Ook klokkijken en het winkeltje kunnen in het Spaans, met de uitleg in het Nederlands erbij.",
             "Het niveau past zich aan: gaat het goed, dan wordt het moeilijker. Gaat het nog niet, dan oefent je kind wat langer op hetzelfde niveau.",
-            "Bij goed oefenen verdient je kind een sticker en extra speeltijd.",
+            "Bij goed oefenen verdient je kind een sticker, en stickers leveren extra speeltijd op.",
         ]),
         dict(h="Wil je meer? Een taalcoach", p=[
             "Wil je dat je kind sneller vooruitgaat, of heeft het extra hulp nodig bij de nieuwe school? Dan boek je in de app online les bij een taalcoach Spaans. Je begint met een gratis kennismaking van 15 minuten.",
@@ -845,7 +845,7 @@ PAGINAS["leren-en-spelen/"] = dict(
     label="Leren en spelen",
     kaart="Wil je kind alleen spelen? In Nestmundo levert leren speeltijd en stickers op.",
     h1="“Mijn kind wil alleen maar spelen”",
-    lead="Spelletjes, ja graag. Sommen of woordjes, geen zin. Herkenbaar? In Nestmundo levert leren iets op: goed geoefend betekent een sticker en extra speeltijd. Zo hoef jij niet steeds te zeuren.",
+    lead="Spelletjes, ja graag. Sommen of woordjes, geen zin. Herkenbaar? In Nestmundo levert leren iets op: goed geoefend betekent een sticker, en stickers leveren extra speeltijd op. Zo hoef jij niet steeds te zeuren.",
     film=dict(bestand="leren-en-spelen-nl", duur="PT25S", datum="2026-12-11",
               naam="Eerst leren, dan spelen",
               uitleg="Kort filmpje met Mila, Teo en Nesto over leren dat speeltijd oplevert."),
@@ -856,8 +856,8 @@ PAGINAS["leren-en-spelen/"] = dict(
         ]),
         dict(h="Zo levert leren iets op", lijst=[
             "Je kind oefent sommen of woordjes, in rondjes van acht vragen.",
-            "Zes van de acht goed? Dan krijgt je kind een sticker en extra speeltijd.",
-            "Dat rekent de server uit, dus je kind kan het niet omzeilen.",
+            "Goed geoefend? Dan krijgt je kind een sticker voor in het stickerboek.",
+            "Stickers leveren extra speeltijd op. Dat rekent de server uit, dus je kind kan het niet omzeilen.",
             "Ook klokkijken en een kassaspel met geld tellen mee.",
         ]),
         dict(h="Het leerpad laat zien wat er komt", p=[
