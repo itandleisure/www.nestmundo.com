@@ -745,7 +745,7 @@ PAGINAS["spaans-voor-ouders/"] = dict(
 PAGINAS["klusjes-en-zakgeld/"] = dict(
     lang="nl",
     titel="Zakgeld en klusjes voor kinderen: per leeftijd leren omgaan met geld · Nestmundo",
-    omschrijving="Zakgeld en klusjes zonder gedoe: jij zet klusjes klaar met plaatjes, je kind vinkt af, jij keurt goed. Met een spaarpot die meegroeit met de leeftijd, van muntjes tot budgetteren.",
+    omschrijving="Zakgeld en klusjes zonder gedoe: jij zet klusjes klaar met plaatjes, je kind vinkt af, jij keurt goed. Met een spaarpot die meegroeit met de leeftijd, van muntjes tot budgetteren en rente op rente.",
     label="Klusjes en zakgeld",
     kaart="Wie heeft de tafel gedekt, en hoeveel zit er nog in de pot? Klusjes met plaatjes en een spaarpot die meegroeit.",
     h1="Zakgeld en klusjes: zo leert je kind wat geld waard is",
@@ -776,6 +776,12 @@ PAGINAS["klusjes-en-zakgeld/"] = dict(
         ], na=[
             "Je kunt ook een vast zakgeld per week instellen, per kind.",
             "Hoeveel zakgeld past bij welke leeftijd? Het Nibud geeft daar richtbedragen voor. Uiteindelijk bepaal jij het.",
+        ]),
+        dict(h="Geldwijs: rente op rente, het 8e wereldwonder", lijst=[
+            "De ouderbank: jij geeft rente op het spaargeld, tussen 0 en 10% per maand, met een maximum dat jij kiest. Op de 1e van de maand komt het erbij, en de maand erna krijgt je kind ook rente over die rente.",
+            "Het 8e wereldwonder (8 tot 12 jaar): met schuifjes ziet je kind wat er gebeurt als je elke week inlegt. Wat je zelf inlegt, en wat er vanzelf bij groeit. Vanaf 10 jaar ook de regel van 72.",
+            "Sparen of beleggen? (10 tot 12 jaar): een oefenspel met oefengeld. Een spaarrekening die vast groeit, tegen beleggen dat op en neer gaat. Met uitleg over risico, lange adem en spreiden.",
+            "Er wordt nooit echt belegd. Echt geld is alleen de rente die jij zelf geeft.",
         ]),
     ],
     wij=dict(h="Zo doet Nestmundo het", lijst=[
