@@ -226,7 +226,7 @@ RIJEN = [
     }, False),
     ("groep", dict(nl="Familie op afstand", en="Family far away", es="La familia a distancia")),
     (dict(nl="Videobellen met opa en oma", en="Video calls with grandparents", es="Videollamadas con los abuelos"), {
-        "nm": C("j", "Met een spelletje erbij; 10 uur video per maand", "With a game alongside; 10 hours of video a month", "Con un juego a la vez; 10 horas de vídeo al mes"),
+        "nm": C("j", "Met een spelletje erbij; 5 uur video per maand", "With a game alongside; 5 hours of video a month", "Con un juego a la vez; 5 horas de vídeo al mes"),
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, True),
     (dict(nl="Opa en oma doen mee zonder account of wachtwoord", en="Grandparents join without an account or password", es="Los abuelos participan sin cuenta ni contraseña"), {
