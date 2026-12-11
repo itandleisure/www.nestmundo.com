@@ -758,7 +758,10 @@ PAGINAS["klusjes-en-zakgeld/"] = dict(
             "Je kind tikt op het plaatje om te horen wat het moet doen, en op het groene vinkje als het klaar is.",
             "Jij keurt goed op je telefoon. Of je vraagt “nog een keer”, met een berichtje erbij.",
         ]),
-        dict(h="Een spaarpot die meegroeit met de leeftijd", tabel=[
+        dict(h="Een spaarpot die meegroeit met de leeftijd", p=[
+            "Standaard past de spaarpot bij de leeftijd van je kind. Wil je het anders? Dan kies je per kind zelf: muntjes, euro's met centen, of alleen speeltijd.",
+        ]),
+        dict(h="Zo ziet de spaarpot eruit per leeftijd", tabel=[
             ("3 tot 5 jaar", "Muntjes sparen, zonder bedragen. Alles wordt voorgelezen."),
             ("6 tot 7 jaar", "Hele euro's tellen, en een spaardoel tot 20 euro, getoond als rondjes."),
             ("8 tot 9 jaar", "Euro's met centen, en zelf een spaardoel kiezen: “nog 2 weken sparen”."),
@@ -779,9 +782,240 @@ PAGINAS["klusjes-en-zakgeld/"] = dict(
         ("Is het echt geld?",
          "Nee. Het echte geld houd jij zelf. In Nestmundo zie je samen wat je kind heeft verdiend en gespaard."),
         ("Kan ik ook speeltijd geven in plaats van geld?",
-         "Ja. Per klusje kies je zakgeld, extra speeltijd, of allebei."),
+         "Ja. Per klusje kies je zakgeld, extra speeltijd, of allebei. Je kunt ook per kind instellen dat klusjes alleen speeltijd opleveren."),
     ],
     verder=[("schermtijd/", "Schermtijd voor kinderen: hoeveel is genoeg?"), ("spelletjes-zonder-reclame/", "Spelletjes zonder reclame")],
+)
+
+PAGINAS["nederlandse-schoolstof-bijhouden/"] = dict(
+    lang="nl",
+    titel="Nederlandse schoolstof bijhouden in het buitenland · Nestmundo",
+    omschrijving="Woon je in Spanje en wil je dat je kind de Nederlandse schoolstof bijhoudt? Rekenen, aardrijkskunde, topografie, geschiedenis en natuur, met een leerlijn per groep.",
+    label="Nederlandse schoolstof",
+    kaart="Gaan jullie ooit terug? Zo houdt je kind de Nederlandse schoolstof bij, met een leerlijn per groep.",
+    h1="Nederlandse schoolstof bijhouden, ook als je in Spanje woont",
+    lead="Je kind gaat naar een Spaanse school en leert daar veel. Maar de Nederlandse schoolstof raakt uit beeld. Gaan jullie ooit terug, dan wil je niet dat je kind achterloopt. In Nestmundo oefent je kind de Nederlandse schoolstof, op het eigen niveau.",
+    film=dict(bestand="nederlandse-schoolstof-bijhouden-nl", duur="PT27S", datum="2026-12-11",
+              naam="Nederlandse schoolstof bijhouden, waar jullie ook wonen",
+              uitleg="Kort filmpje met Mila, Teo en Nesto over de Nederlandse schoolstof en het leerpad."),
+    blokken=[
+        dict(h="Waarom het lastig is", p=[
+            "Op een Spaanse school leert je kind Spaanse aardrijkskunde, Spaanse geschiedenis en rekenen op de Spaanse manier. Dat is goed, maar het is niet wat een Nederlandse klasgenoot leert.",
+            "Weet je nog niet of jullie blijven, of gaan jullie over een paar jaar terug? Dan wil je dat je kind in Nederland gewoon kan instromen.",
+        ]),
+        dict(h="Zo werkt het in Nestmundo", lijst=[
+            "Rekenen: sommen op het niveau van je kind. Ook klokkijken en een kassaspel met geld.",
+            "Aardrijkskunde, topografie, geschiedenis en natuur en techniek.",
+            "Topografie met echte kaarten: de Nederlandse provincies, de regio's van Spanje en Europa. Dat werkt ook zonder internet.",
+            "Jij zet per vak aan of uit, en ziet onder “Leerstof” wat je kind leert.",
+        ]),
+        dict(h="Een leerlijn per groep, zoals op de basisschool", tabel=[
+            ("3 tot 5 jaar", "Groep 1 en 2. Alles met plaatjes en voorgelezen."),
+            ("6 tot 7 jaar", "Groep 3 en 4."),
+            ("8 tot 9 jaar", "Groep 5 en 6."),
+            ("10 tot 12 jaar", "Groep 7 en 8."),
+        ], na=[
+            "Elke groep heeft vijf niveaus. Gaat het goed, dan gaat je kind vanzelf een stap verder. Gaat er veel fout, dan wordt het makkelijker.",
+            "Loopt je kind voor of juist achter? Dan kan het een andere groep kiezen.",
+        ]),
+        dict(h="Stap voor stap, van het nest naar de bergtop", p=[
+            "Op het leerpad ziet je kind waar het is: zes lessen, een snelle ronde, een herhaalronde en een kroonronde. Er is geen klassement, je kind vergelijkt zich alleen met zichzelf.",
+        ]),
+    ],
+    wij=dict(h="Zo doet Nestmundo het", lijst=[
+        "De Nederlandse schoolstof, per groep, naast de Spaanse school.",
+        "Het niveau past zich vanzelf aan op wat je kind goed of fout doet.",
+        "Geen reclame, en oefenen werkt ook zonder internet.",
+    ], eerlijk="Nestmundo is oefenen naast school, geen vervanging van een school of een officiële toets."),
+    vragen=[
+        ("Is dit hetzelfde als op een Nederlandse basisschool?",
+         "Het volgt dezelfde groepen en onderwerpen, zodat je kind bij blijft. Maar het is oefenen naast school, geen hele school."),
+        ("Mijn kind loopt achter. Kan het een lagere groep doen?",
+         "Ja. Je kind kan een andere groep kiezen, en binnen elke groep past het niveau zich vanzelf aan."),
+        ("Werkt het zonder internet?",
+         "Ja, het leerpad en topografie werken ook offline."),
+    ],
+    verder=[("nederlands-blijven-spreken/", "Nederlands blijven spreken in het buitenland"), ("kind-naar-spaanse-school/", "Je kind naar een Spaanse school")],
+)
+
+PAGINAS["leren-en-spelen/"] = dict(
+    lang="nl",
+    titel="Mijn kind wil alleen spelen: zo wordt leren leuk · Nestmundo",
+    omschrijving="Wil je kind alleen maar spelen en geen leren? In Nestmundo levert leren speeltijd en stickers op. Eerst leren, dan spelen, op het eigen niveau.",
+    label="Leren en spelen",
+    kaart="Wil je kind alleen spelen? In Nestmundo levert leren speeltijd en stickers op.",
+    h1="“Mijn kind wil alleen maar spelen”",
+    lead="Spelletjes, ja graag. Sommen of woordjes, geen zin. Herkenbaar? In Nestmundo levert leren iets op: goed geoefend betekent een sticker en extra speeltijd. Zo hoef jij niet steeds te zeuren.",
+    film=dict(bestand="leren-en-spelen-nl", duur="PT25S", datum="2026-12-11",
+              naam="Eerst leren, dan spelen",
+              uitleg="Kort filmpje met Mila, Teo en Nesto over leren dat speeltijd oplevert."),
+    blokken=[
+        dict(h="Waarom kinderen liever spelen", p=[
+            "Een spelletje geeft meteen iets terug: punten, een nieuw level, plezier. Leren voelt voor een kind als werk, en de beloning komt pas veel later.",
+            "Dus wordt het een discussie: eerst je huiswerk, dan de tablet. Elke dag opnieuw.",
+        ]),
+        dict(h="Zo levert leren iets op", lijst=[
+            "Je kind oefent sommen of woordjes, in rondjes van acht vragen.",
+            "Zes van de acht goed? Dan krijgt je kind een sticker en extra speeltijd.",
+            "Dat rekent de server uit, dus je kind kan het niet omzeilen.",
+            "Ook klokkijken en een kassaspel met geld tellen mee.",
+        ]),
+        dict(h="Het leerpad laat zien wat er komt", p=[
+            "Op het leerpad ziet je kind waar het is, en wat de volgende stap is: “nog 2 lessen tot de snelle ronde”. Alles goed? Dan mag je kind een les overslaan. Veel fout? Dan wordt het makkelijker.",
+            "Er is geen klassement. Je kind speelt alleen tegen zichzelf.",
+        ]),
+        dict(h="Jij houdt de regie over speeltijd", lijst=[
+            "Jij stelt per kind in hoeveel speeltijd er per dag is.",
+            "Dat kan per onderdeel, zoals spelletjes en filmpjes.",
+            "En je kunt zelf extra minuten geven, als beloning.",
+        ]),
+    ],
+    wij=dict(h="Zo doet Nestmundo het", lijst=[
+        "Leren levert speeltijd op, dus je kind wil zelf oefenen.",
+        "Het niveau past zich aan, zodat het niet te moeilijk en niet te makkelijk is.",
+        "Geen reclame en geen aankopen in de app.",
+    ]),
+    vragen=[
+        ("Hoeveel extra speeltijd krijgt mijn kind?",
+         "Dat bepaal jij. Je stelt per kind de speeltijd in, en kunt zelf extra minuten geven."),
+        ("Wat als mijn kind het te moeilijk vindt?",
+         "Gaat er veel fout, dan wordt het vanzelf makkelijker. Zo blijft het haalbaar."),
+        ("Kan mijn kind valsspelen om speeltijd te krijgen?",
+         "Nee. Of er genoeg goed is, rekent de server uit, niet de tablet."),
+    ],
+    verder=[("schermtijd/", "Schermtijd voor kinderen: hoeveel is genoeg?"), ("spelletjes-zonder-reclame/", "Spelletjes zonder reclame")],
+)
+
+PAGINAS["minder-scherm-meer-papier/"] = dict(
+    lang="nl",
+    titel="Minder schermtijd: leren met potlood en papier · Nestmundo",
+    omschrijving="Zit je kind te veel achter een scherm? In Nestmundo tekent je kind na op papier, en elke dag is er een luisterverhaal. Dat telt niet mee als speeltijd.",
+    label="Minder scherm",
+    kaart="Niet alles hoeft op een scherm. Tekenen op papier en elke dag een luisterverhaal.",
+    h1="Minder scherm, meer potlood en papier",
+    lead="Kinderen zitten al zo veel achter een scherm. Ook een leerapp is een scherm. Daarom hoeft in Nestmundo niet alles op de tablet: je kind tekent op papier, en luistert naar een verhaal zonder te kijken.",
+    film=dict(bestand="minder-scherm-meer-papier-nl", duur="PT24S", datum="2026-12-11",
+              naam="Ook leren met potlood en papier",
+              uitleg="Kort filmpje met Mila, Teo en Nesto over tekenen op papier en het luisterverhaal."),
+    blokken=[
+        dict(h="Tekenen op papier, stap voor stap", lijst=[
+            "De app doet een tekening stap voor stap voor, zoals een vis, een beer of een huis. Vanaf 8 jaar ook moeilijker, zoals een dinosaurus of een landschap.",
+            "Alles wordt voorgelezen, dus ook kleuters kunnen meedoen.",
+            "Je kind tekent na op papier, met een echt potlood.",
+            "Klaar? Dan maakt je kind een foto, en komt de tekening tot leven: de vis zwemt, de beer wandelt door het bos.",
+        ]),
+        dict(h="Jij ziet de tekening op je telefoon", p=[
+            "De foto komt bij jou binnen onder Tekeningen. Je kunt extra speeltijd of sterren geven, met een berichtje erbij. Daarna staat de tekening in het tekenboek van jullie gezin.",
+            "De foto wordt op het toestel verkleind, zonder locatie. Alleen jullie gezin ziet hem.",
+        ]),
+        dict(h="Elke dag een luisterverhaal", p=[
+            "Elke dag is er een nieuw verhaal van drie tot vijf minuten, met de vaste figuren uit Nestmundo, voorgelezen door Daantje. Je kind luistert, en hoeft niet naar het scherm te kijken.",
+            "Het verhaal werkt ook zonder internet.",
+        ]),
+    ],
+    wij=dict(h="Zo doet Nestmundo het", lijst=[
+        "Tekenen en het luisterverhaal tellen niet mee als speeltijd.",
+        "Kleuters kunnen alles volgen, want het wordt voorgelezen.",
+        "Geen reclame, en de tekeningen blijven binnen je gezin.",
+    ]),
+    vragen=[
+        ("Telt tekenen mee voor de speeltijd?",
+         "Nee. Tekenen en het verhaal van vandaag gaan niet van de speeltijd af."),
+        ("Wie ziet de foto van de tekening?",
+         "Alleen jullie gezin. De foto wordt zonder locatie opgeslagen."),
+        ("Vanaf welke leeftijd kan mijn kind tekenen?",
+         "Vanaf 3 jaar. Voor oudere kinderen zijn er moeilijkere tekeningen."),
+    ],
+    verder=[("schermtijd/", "Schermtijd voor kinderen: hoeveel is genoeg?"), ("privacy/", "Wat we precies bewaren, en hoe lang")],
+)
+
+PAGINAS["een-prijs-per-gezin/"] = dict(
+    lang="nl",
+    titel="Eén abonnement voor het hele gezin · Nestmundo",
+    omschrijving="Geen abonnement per kind. Nestmundo is één prijs voor het hele gezin: leren, spelletjes, voorlezen en de verhuisgids, voor 40 euro per jaar. Opa en oma gratis.",
+    label="Eén prijs per gezin",
+    kaart="Geen abonnement per kind: één prijs voor het hele gezin, en opa en oma doen gratis mee.",
+    h1="Eén prijs, voor het hele gezin",
+    lead="Een leerapp voor de oudste, een taalapp voor de jongste, nog iets voor jezelf. Bij drie kinderen loopt dat snel op. Nestmundo is één abonnement voor het hele gezin.",
+    film=dict(bestand="een-prijs-per-gezin-nl", duur="PT23S", datum="2026-12-11",
+              naam="Eén prijs, voor het hele gezin",
+              uitleg="Kort filmpje met Mila, Teo, Nesto en opa over één abonnement voor het hele gezin."),
+    blokken=[
+        dict(h="Wat je nu vaak betaalt", p=[
+            "Veel apps rekenen per kind. Bij twee of drie kinderen betaal je dus twee of drie keer. En voor leren, spelletjes en voorlezen heb je vaak elk een andere app nodig.",
+        ]),
+        dict(h="Wat je bij Nestmundo betaalt", tabel=[
+            ("Gezin", "40 euro per jaar, of 5 euro per maand. Voor 2 ouders en 3 kinderen."),
+            ("Extra kind", "10 euro per jaar, of 2 euro per maand."),
+            ("Opa en oma", "Gratis."),
+            ("Proberen", "De eerste 14 dagen gratis."),
+        ], na=[
+            "Wie vroeg instapt, kan een founder-plek nemen: 89 euro voor 3 jaar, daarna 25 euro per jaar.",
+        ]),
+        dict(h="Alles zit erin", lijst=[
+            "Leren: rekenen, schoolvakken en het leerpad.",
+            "Spelletjes, zonder reclame en ook offline.",
+            "Voorlezen en elke dag een luisterverhaal.",
+            "De verhuisgids voor jullie emigratie.",
+        ]),
+    ],
+    wij=dict(h="Zo doet Nestmundo het", lijst=[
+        "Eén prijs voor het hele gezin, geen abonnement per kind.",
+        "Geen reclame en geen aankopen in de app.",
+        "Opa en oma doen gratis mee.",
+    ], eerlijk="Prijzen onder voorbehoud: Nestmundo is nog in ontwikkeling. Taallessen met een coach betaal je apart."),
+    vragen=[
+        ("Wat als we meer dan drie kinderen hebben?",
+         "Elk extra kind kost 10 euro per jaar, of 2 euro per maand."),
+        ("Betalen opa en oma mee?",
+         "Nee, opa en oma tellen gratis mee."),
+        ("Kan ik het eerst proberen?",
+         "Ja, de eerste 14 dagen zijn gratis."),
+    ],
+    verder=[("spelletjes-zonder-reclame/", "Spelletjes zonder reclame"), ("opa-en-oma-op-afstand/", "Opa en oma op afstand")],
+)
+
+PAGINAS["kinderen-van-verschillende-leeftijden/"] = dict(
+    lang="nl",
+    titel="Eén app voor kinderen van verschillende leeftijden · Nestmundo",
+    omschrijving="Een kleuter en een kind van tien in één gezin? In Nestmundo heeft elk kind een eigen plek op het eigen niveau, van plaatjes en voorlezen tot budgetteren.",
+    label="Verschillende leeftijden",
+    kaart="Een kleuter en een kind van tien? In Nestmundo heeft elk kind een eigen plek, op het eigen niveau.",
+    h1="Eén app, voor elk kind in het gezin",
+    lead="Een kleuter van vier en een broer van tien. De een kan nog niet lezen, de ander verveelt zich snel. De meeste apps passen maar bij één leeftijd. In Nestmundo heeft elk kind een eigen plek, op het eigen niveau.",
+    film=dict(bestand="kinderen-van-verschillende-leeftijden-nl", duur="PT26S", datum="2026-12-11",
+              naam="Eén app, voor elk kind",
+              uitleg="Kort filmpje met Mila, Teo en Nesto over kinderen van verschillende leeftijden."),
+    blokken=[
+        dict(h="Elke leeftijd vraagt iets anders", tabel=[
+            ("3 tot 5 jaar", "Kleuters kunnen nog niet lezen. Alles met plaatjes en voorgelezen."),
+            ("6 tot 7 jaar", "Beginnende lezers. Tellen tot 20 en de eerste woordjes."),
+            ("8 tot 9 jaar", "Lezen gaat vlot. Tafels, en geld met centen."),
+            ("10 tot 12 jaar", "Budgetteren, wereldkennis en meer uitdaging."),
+        ]),
+        dict(h="Het niveau past zich vanzelf aan", p=[
+            "Binnen elke leeftijd zijn er vijf niveaus. Gaat het goed, dan wordt het moeilijker. Gaat er veel fout, dan wordt het makkelijker. Zo zit elk kind op een niveau dat past.",
+        ]),
+        dict(h="Elk kind een eigen plek", lijst=[
+            "Elk kind heeft een eigen profiel, met eigen stickers en een eigen leerpad.",
+            "Jij stelt per kind de speeltijd in.",
+            "Broertjes en zusjes kunnen ook samen spelen, ieder op het eigen toestel.",
+        ]),
+    ],
+    wij=dict(h="Zo doet Nestmundo het", lijst=[
+        "Eén app voor kinderen van 3 tot 12 jaar.",
+        "Elk kind op het eigen niveau, dat zich vanzelf aanpast.",
+        "Eén prijs voor het hele gezin.",
+    ]),
+    vragen=[
+        ("Mijn kind kan nog niet lezen. Kan het toch meedoen?",
+         "Ja. Voor kleuters is alles met plaatjes, en alles wordt voorgelezen."),
+        ("Wat als mijn kind voor of achter loopt?",
+         "Het niveau past zich vanzelf aan. Bij de schoolvakken kan je kind ook een andere groep kiezen."),
+        ("Kost elk kind apart?",
+         "Nee. Het gezinsabonnement is voor 3 kinderen, elk extra kind kost 10 euro per jaar."),
+    ],
+    verder=[("een-prijs-per-gezin/", "Eén prijs, voor het hele gezin"), ("samen-spelen-met-vriendjes/", "Samen spelen met broertjes, zusjes en vriendjes")],
 )
 
 
@@ -806,10 +1040,10 @@ def bouw(g):
             f = d["film"]
             film_html = (
                 f'<section class="sectie kort film-sectie"><div class="wrap smal"><figure class="film reveal">'
-                f'<video controls preload="none" playsinline poster="{p}assets/film/{f["bestand"]}.webp" width="1280" height="720">'
+                f'<video controls preload="none" playsinline aria-label="{e(f["uitleg"])}" poster="{p}assets/film/{f["bestand"]}.webp" width="1280" height="720">'
                 f'<source src="{p}assets/film/{f["bestand"]}.mp4" type="video/mp4">'
                 f'<track kind="captions" src="{p}assets/film/{f["bestand"]}.vtt" srclang="{lang}" label="Nederlands" default>'
-                f'</video><figcaption class="zacht">{e(f["uitleg"])} Zonder cookies en zonder YouTube.</figcaption></figure></div></section>')
+                f'</video></figure></div></section>')
             ld.append({"@context": "https://schema.org", "@type": "VideoObject", "name": f["naam"],
                        "description": f["uitleg"], "thumbnailUrl": f'{SITE}assets/film/{f["bestand"]}.webp',
                        "uploadDate": f["datum"], "duration": f["duur"], "contentUrl": f'{SITE}assets/film/{f["bestand"]}.mp4',
