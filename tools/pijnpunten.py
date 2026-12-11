@@ -610,6 +610,58 @@ PAGINAS["nieuw-in-spanje/"] = dict(
 )
 
 
+PAGINAS["online-spelen-zonder-chat/"] = dict(
+    lang="nl",
+    titel="Online spelen zonder chat: geen vreemden die je kind benaderen · Nestmundo",
+    omschrijving="In veel online games kan iedereen je kind een bericht sturen, ook privé. In Nestmundo is er bewust geen chat: je kind speelt alleen tegen vriendjes die beide ouders goedkeuren.",
+    label="Online spelen zonder chat",
+    kaart="In veel bouw- en speelwerelden kan iedereen je kind een privébericht sturen. Bij ons is er bewust geen chat.",
+    h1="Online spelen zonder chat: wel samen, geen vreemden",
+    lead="Je kind bouwt en speelt online. Leuk, tot er in de chat iemand vraagt: hoe oud ben jij? Zullen we privé verder praten? In Nestmundo kan dat niet. Niet omdat we het goed in de gaten houden, maar omdat er bewust geen chat is.",
+    film=dict(bestand="online-spelen-zonder-chat-nl", duur="PT28S", datum="2026-12-11",
+              naam="Wel samen spelen, geen vreemden in de chat",
+              uitleg="Kort filmpje met Teo, Mila en Nesto over online spelen zonder chat."),
+    blokken=[
+        dict(h="Waarom chat in games een risico is", p=[
+            "In veel populaire bouw- en speelwerelden spelen kinderen samen met onbekenden. Er is een chat, en vaak kan iedereen je kind ook een privébericht sturen of uitnodigen in een eigen kanaal.",
+            "De meeste spelers bedoelen het goed. Maar er zitten ook volwassenen tussen met andere bedoelingen. Ze beginnen met complimentjes en cadeautjes in het spel, en vragen later om naar een andere app te gaan, om foto's of om geheim te houden dat ze praten. Dit heet online grooming.",
+            "Filters en moderators vangen veel op, maar niet alles. En jij ziet als ouder meestal niet wat er in de chat gebeurt.",
+        ]),
+        dict(h="Waar je op kunt letten", lijst=[
+            "Weet in welke spellen je kind zit, en of er een chat in zit.",
+            "Zet chat en privéberichten uit als dat kan, en houd ze uit.",
+            "Spreek af dat je kind nooit naar een andere app of een privégesprek gaat met iemand die het alleen van een spel kent.",
+            "Leg uit dat niemand om foto's, geheimen of persoonlijke gegevens mag vragen. Gebeurt dat toch, dan is het nooit de schuld van je kind.",
+            "Houd het gesprek open: vraag geregeld met wie je kind speelt, zonder meteen te straffen.",
+        ], na=[
+            "Zit je met een zorg of is er iets gebeurd? Bij Helpwanted kun je anoniem en gratis advies vragen over online misbruik.",
+        ], bron=("https://www.helpwanted.nl/", "Helpwanted: hulp bij online seksueel misbruik")),
+        dict(h="Zo spelen kinderen samen in Nestmundo", lijst=[
+            "Je kind speelt online tegen broertjes en zusjes, of tegen vriendjes die beide ouders hebben goedgekeurd.",
+            "Een vriendje komt erbij met een vriendcode. De ene ouder vult hem in, de andere ouder keurt goed op de telefoon.",
+            "Andere kinderen zien nooit een echte naam of foto, alleen een speelnaam van vaste woorden, zoals “Dappere Vos 17”.",
+            "Er is een klassement met vriendjes. Een klassement per land kan alleen als jij het aanzet, en dan met alleen speelnaam en punten.",
+        ]),
+    ],
+    wij=dict(h="Wat we bewust niet doen", lijst=[
+        "Geen chat, en dus ook geen privéberichten of eigen kanalen.",
+        "Geen spelen met onbekenden.",
+        "Geen echte namen of foto's van je kind voor andere kinderen.",
+        "Haal jij een vriendje weg of zet je samen spelen uit, dan stoppen lopende spellen meteen.",
+        "Geen reclame en geen aankopen in het spel.",
+    ]),
+    vragen=[
+        ("Kunnen kinderen in Nestmundo helemaal niets tegen elkaar zeggen?",
+         "Nee. Ze spelen tegen elkaar, maar typen of praten kan niet. Zo kan niemand je kind iets vragen of ergens heen lokken."),
+        ("Kan een onbekende mijn kind toevoegen als vriendje?",
+         "Nee. Een vriendje komt er alleen bij als jij het goedkeurt, en de andere ouder ook."),
+        ("Is dit niet saai zonder chat?",
+         "Kinderen spelen vooral om het spel en om te winnen. Met het klassement zien ze wie er bovenaan staat. Praten doen ze gewoon samen, aan de telefoon of op school."),
+    ],
+    verder=[("samen-spelen-met-vriendjes/", "Online spelen met vrienden, ook als je ver weg woont"), ("veilig-en-prive/", "Veilig en privé: de gegevens van je kind zijn niet te koop")],
+)
+
+
 def bouw(g):
     e, T, SITE = g["e"], g["T"], g["SITE"]
     LOGO, LOGO_LICHT, PRIVACY = g["LOGO"], g["LOGO_LICHT"], g["PRIVACY"]
