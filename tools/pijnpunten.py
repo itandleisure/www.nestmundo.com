@@ -452,7 +452,7 @@ PAGINAS["opa-en-oma-op-afstand/"] = dict(
         ]),
         dict(h="Bellen, samen spelen en iets sturen", lijst=[
             "Je kind belt opa en oma met beeld, en samen kiezen ze een spelletje met een plaatje. Ieder speelt op het eigen scherm.",
-            "In het abonnement zit 10 uur video per maand. Daarna gaat het gesprek gewoon door, met alleen geluid.",
+            "In het abonnement zit 5 uur video per maand. Daarna gaat het gesprek gewoon door, met alleen geluid.",
             "Opa en oma zien per kleinkind wat het deze week heeft geleerd: rondjes, sterren en stickers. Nooit de fouten.",
             "Ze sturen een duimpje, hartje, ster of knuffel, of één sticker per dag. Extra speeltijd kan ook, binnen wat jij toestaat.",
             "Jij zet per opa of oma en per kind aan wat mag. Alles staat eerst uit, en gesprekken worden nooit opgenomen.",
