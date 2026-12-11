@@ -735,6 +735,56 @@ PAGINAS["spaans-voor-ouders/"] = dict(
 )
 
 
+PAGINAS["klusjes-en-zakgeld/"] = dict(
+    lang="nl",
+    titel="Zakgeld en klusjes voor kinderen: per leeftijd leren omgaan met geld · Nestmundo",
+    omschrijving="Zakgeld en klusjes zonder gedoe: jij zet klusjes klaar met plaatjes, je kind vinkt af, jij keurt goed. Met een spaarpot die meegroeit met de leeftijd, van muntjes tot budgetteren.",
+    label="Klusjes en zakgeld",
+    kaart="Wie heeft de tafel gedekt, en hoeveel zit er nog in de pot? Klusjes met plaatjes en een spaarpot die meegroeit.",
+    h1="Zakgeld en klusjes: zo leert je kind wat geld waard is",
+    lead="Heeft iemand de tafel gedekt? Was het zakgeld al gegeven? En hoeveel zit er nog in de pot? Met briefjes op de koelkast raak je snel het overzicht kwijt. In Nestmundo zet jij de klusjes klaar, vinkt je kind ze af, en groeit de spaarpot mee met de leeftijd.",
+    film=dict(bestand="klusjes-en-zakgeld-nl", duur="PT29S", datum="2026-12-11",
+              naam="Klusjes en zakgeld: zo leert je kind wat geld waard is",
+              uitleg="Kort filmpje met Mila, Teo en Nesto over klusjes, de spaarpot en budgetteren."),
+    blokken=[
+        dict(h="Waarom zakgeld en klusjes vaak misgaan", p=[
+            "Klusjes afspreken is makkelijk, ze volhouden niet. Wie deed wat, en is het al beloond? Al snel wordt het een discussie.",
+            "En geld is voor kinderen abstract. Een bedrag op een bankapp zegt een kleuter niks. Ze leren pas wat sparen is als ze zien dat de pot voller wordt, en wat kiezen is als ze het zelf mogen verdelen.",
+        ]),
+        dict(h="Zo werken klusjes in Nestmundo", lijst=[
+            "Jij maakt een klusje op je telefoon, met een eigen getekend plaatje, zoals tafel dekken, opruimen of de planten water geven.",
+            "Je kiest voor welk kind, op welke dagen, of één keer.",
+            "De beloning kies je zelf: zakgeld (tot 20 euro), extra speeltijd, of allebei.",
+            "Je kind tikt op het plaatje om te horen wat het moet doen, en op het groene vinkje als het klaar is.",
+            "Jij keurt goed op je telefoon. Of je vraagt “nog een keer”, met een berichtje erbij.",
+        ]),
+        dict(h="Een spaarpot die meegroeit met de leeftijd", tabel=[
+            ("3 tot 5 jaar", "Muntjes sparen, zonder bedragen. Alles wordt voorgelezen."),
+            ("6 tot 7 jaar", "Hele euro's tellen, en een spaardoel tot 20 euro, getoond als rondjes."),
+            ("8 tot 9 jaar", "Euro's met centen, en zelf een spaardoel kiezen: “nog 2 weken sparen”."),
+            ("10 tot 12 jaar", "Budgetteren met drie potjes: uitgeven, sparen en geven. Met een eigen verdeling, en zelf geld verplaatsen."),
+        ], na=[
+            "Je kunt ook een vast zakgeld per week instellen, per kind.",
+            "Hoeveel zakgeld past bij welke leeftijd? Het Nibud geeft daar richtbedragen voor. Uiteindelijk bepaal jij het.",
+        ]),
+    ],
+    wij=dict(h="Zo doet Nestmundo het", lijst=[
+        "Het echte geld blijft bij jou. In de app houd je bij wat je kind heeft verdiend en gespaard.",
+        "Geen reclame, en geen winkel of aankopen in de app.",
+        "Niets gaat naar buiten: alleen jullie gezin ziet de klusjes en de spaarpot.",
+    ], eerlijk="Klusjes en de spaarpot werken alleen met internet, omdat jij en je kind elk op een ander toestel kijken."),
+    vragen=[
+        ("Vanaf welke leeftijd kan mijn kind meedoen?",
+         "Vanaf 3 jaar. Kleuters sparen muntjes en horen alles voorgelezen. Hoe ouder je kind, hoe meer het met echte bedragen doet."),
+        ("Is het echt geld?",
+         "Nee. Het echte geld houd jij zelf. In Nestmundo zie je samen wat je kind heeft verdiend en gespaard."),
+        ("Kan ik ook speeltijd geven in plaats van geld?",
+         "Ja. Per klusje kies je zakgeld, extra speeltijd, of allebei."),
+    ],
+    verder=[("schermtijd/", "Schermtijd voor kinderen: hoeveel is genoeg?"), ("spelletjes-zonder-reclame/", "Spelletjes zonder reclame")],
+)
+
+
 def bouw(g):
     e, T, SITE = g["e"], g["T"], g["SITE"]
     LOGO, LOGO_LICHT, PRIVACY = g["LOGO"], g["LOGO_LICHT"], g["PRIVACY"]
