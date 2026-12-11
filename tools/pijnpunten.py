@@ -517,12 +517,12 @@ PAGINAS["kind-naar-spaanse-school/"] = dict(
 
 PAGINAS["kind-voorbereiden-op-verhuizing/"] = dict(
     lang="nl",
-    titel="Je kind voorbereiden op de verhuizing naar het buitenland · Nestmundo",
+    titel="Je kind voorbereiden op de emigratie: zo neem je het mee · Nestmundo",
     omschrijving="Verhuizen naar het buitenland is voor je kind een grote stap. In Nestmundo gaat je kind op verhuisavontuur: 18 korte hoofdstukken op weg naar de vertrekdatum, met een praatkaartje voor jou.",
     label="Je kind voorbereiden op de verhuizing",
     kaart="Voor jou een avontuur, voor je kind een hele grote stap. Zo bereid je je kind voor, met korte hoofdstukken tot de vertrekdatum.",
     h1="Je kind voorbereiden op de verhuizing: samen klaar voor de grote reis",
-    lead="Voor jou is de verhuizing een avontuur. Voor je kind is het een hele grote stap. Wie ga ik missen? Hoe ziet mijn nieuwe kamer eruit? In Nestmundo gaat je kind op verhuisavontuur, en zie jij wat je kind bezighoudt.",
+    lead="Jullie hebben besloten te emigreren, en op een dag vertel je het aan je kind. Maar wat betekent dat eigenlijk, voor een kind? Terwijl jij het huis, de papieren en de school regelt, gaat je kind in Nestmundo op verhuisavontuur. Zo neem je je kind stap voor stap mee, en weet jij waar je samen over kunt praten.",
     film=dict(bestand="kind-voorbereiden-op-verhuizing-nl", duur="PT29S", datum="2026-12-10",
               naam="Samen klaar voor de grote reis",
               uitleg="Kort filmpje met Mila en Nesto over het verhuisavontuur in Nestmundo."),
@@ -530,6 +530,19 @@ PAGINAS["kind-voorbereiden-op-verhuizing/"] = dict(
         dict(h="Waarom kinderen het moeilijk vinden", p=[
             "Kinderen kiezen niet zelf voor een verhuizing. Ze laten vriendjes, school, opa en oma en hun eigen kamer achter, en weten niet goed wat er komt.",
             "Vaak praten ze er niet uit zichzelf over. Dan merk je het pas aan slecht slapen, boosheid of stil zijn. Het helpt als je kind er rustig en stap voor stap aan kan wennen, en als jij weet wat er in dat hoofdje omgaat.",
+        ]),
+        dict(h="Jij bent al maanden bezig, je kind hoort het net", p=[
+            "Voor jou begon de emigratie lang geleden: met twijfelen, rekenen, kijken naar huizen en scholen. Je kind hoort het vaak pas als alles al vaststaat. Dan komt er ineens veel tegelijk: een ander land, een andere taal, afscheid van vriendjes.",
+            "Een kind snapt niet vanzelf wat dat betekent. Waarom gaan we? Mag mijn knuffel mee? Zie ik opa en oma nog? Die vragen komen vaak pas later, en niet altijd hardop.",
+        ], lijst=[
+            "Vertel het op tijd, en vertel eerlijk waarom jullie gaan, in woorden die passen bij de leeftijd.",
+            "Laat je kind ook iets kiezen, zoals wat er in de verhuisdoos gaat of hoe de nieuwe kamer wordt.",
+            "Het mag verdrietig of boos zijn. Afscheid nemen hoort erbij.",
+            "Praat er vaker over, in kleine stukjes, in plaats van in één groot gesprek.",
+        ]),
+        dict(h="Samen in de pas met jouw voorbereidingen", p=[
+            "In Nestmundo hangt het verhuisavontuur van je kind aan dezelfde vertrekdatum als jouw verhuisgids. Terwijl jij de stappen voor het huis, de papieren en de school afvinkt, gaan voor je kind de hoofdstukken open die op dat moment passen: eerst waarom jullie gaan en hoe het nieuwe land eruitziet, later de koffer, het afscheid en de reis.",
+            "De dag voordat er een hoofdstuk opengaat, krijg jij een seintje met uitleg. Zo weet je waar je kind morgen mee bezig is, en kun je er samen over praten.",
         ]),
         dict(h="Zo werkt het verhuisavontuur", lijst=[
             "Het avontuur heeft 18 korte hoofdstukken: waarom we gaan, het nieuwe land, wie ga ik missen, gevoelens, een herinneringen-doos, de koffer, afscheid, contact houden, de reis en de eerste weken.",
@@ -553,6 +566,8 @@ PAGINAS["kind-voorbereiden-op-verhuizing/"] = dict(
     vragen=[
         ("Vanaf welke leeftijd is het verhuisavontuur?",
          "Vanaf 3 jaar. Er zijn twee niveaus: 3 tot 7 jaar met plaatjes en voorlezen, en 8 tot 12 jaar met dagboekvragen."),
+        ("Wanneer vertel ik mijn kind dat we gaan emigreren?",
+         "Liever niet op het laatste moment. Als de beslissing vaststaat, geef je je kind tijd om eraan te wennen. Het verhuisavontuur begint met het hoofdstuk over waarom jullie gaan, zodat jullie daar samen over kunnen praten."),
         ("Hoe lang van tevoren begin ik?",
          "Het liefst een half jaar voor vertrek. Dan gaat er ongeveer elke tien dagen een hoofdstuk open. Is het korter, dan past het avontuur zich aan."),
         ("Kunnen broertjes en zusjes het allebei doen?",
