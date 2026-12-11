@@ -450,6 +450,13 @@ PAGINAS["opa-en-oma-op-afstand/"] = dict(
         dict(h="Welke boekjes?", p=[
             "Nestmundo heeft eigen voorleesboekjes, zelf geschreven en getekend, voor elke leeftijdsgroep. Bestaande boeken van uitgevers staan er niet in: die mogen we niet zonder licentie aan andere gezinnen aanbieden.",
         ]),
+        dict(h="Bellen, samen spelen en iets sturen", lijst=[
+            "Je kind belt opa en oma met beeld, en samen kiezen ze een spelletje met een plaatje. Ieder speelt op het eigen scherm.",
+            "In het abonnement zit 10 uur video per maand. Daarna gaat het gesprek gewoon door, met alleen geluid.",
+            "Opa en oma zien per kleinkind wat het deze week heeft geleerd: rondjes, sterren en stickers. Nooit de fouten.",
+            "Ze sturen een duimpje, hartje, ster of knuffel, of één sticker per dag. Extra speeltijd kan ook, binnen wat jij toestaat.",
+            "Jij zet per opa of oma en per kind aan wat mag. Alles staat eerst uit, en gesprekken worden nooit opgenomen.",
+        ]),
     ],
     wij=dict(h="Zo blijft het privé", lijst=[
         "Alleen jullie eigen gezin hoort de opnames.",
@@ -491,7 +498,7 @@ PAGINAS["kind-naar-spaanse-school/"] = dict(
             "Je kind hoort een Spaans woord en kiest het goede plaatje. Alles wordt voorgelezen, dus ook kleuters die nog niet lezen kunnen meedoen.",
             "Ook klokkijken en het winkeltje kunnen in het Spaans, met de uitleg in het Nederlands erbij.",
             "Het niveau past zich aan: gaat het goed, dan wordt het moeilijker. Gaat het nog niet, dan oefent je kind wat langer op hetzelfde niveau.",
-            "Bij goed oefenen verdient je kind een sticker, en stickers leveren extra speeltijd op.",
+            "Bij goed oefenen verdient je kind sterren en stickers. Een vol stickerboek geeft extra speeltijd.",
         ]),
         dict(h="Wil je meer? Een taalcoach", p=[
             "Wil je dat je kind sneller vooruitgaat, of heeft het extra hulp nodig bij de nieuwe school? Dan boek je in de app online les bij een taalcoach Spaans. Je begint met een gratis kennismaking van 15 minuten.",
@@ -754,7 +761,7 @@ PAGINAS["klusjes-en-zakgeld/"] = dict(
         dict(h="Zo werken klusjes in Nestmundo", lijst=[
             "Jij maakt een klusje op je telefoon, met een eigen getekend plaatje, zoals tafel dekken, opruimen of de planten water geven.",
             "Je kiest voor welk kind, op welke dagen, of één keer.",
-            "De beloning kies je zelf: zakgeld (tot 20 euro), extra speeltijd, of allebei.",
+            "De beloning kies je zelf: zakgeld (tot 20 euro), extra speeltijd of stickers voor het stickerboek.",
             "Je kind tikt op het plaatje om te horen wat het moet doen, en op het groene vinkje als het klaar is.",
             "Jij keurt goed op je telefoon. Of je vraagt “nog een keer”, met een berichtje erbij.",
         ]),
@@ -782,7 +789,7 @@ PAGINAS["klusjes-en-zakgeld/"] = dict(
         ("Is het echt geld?",
          "Nee. Het echte geld houd jij zelf. In Nestmundo zie je samen wat je kind heeft verdiend en gespaard."),
         ("Kan ik ook speeltijd geven in plaats van geld?",
-         "Ja. Per klusje kies je zakgeld, extra speeltijd, of allebei. Je kunt ook per kind instellen dat klusjes alleen speeltijd opleveren."),
+         "Ja. Per klusje kies je zakgeld, extra speeltijd of stickers. Je kunt ook per kind instellen dat klusjes alleen speeltijd opleveren."),
     ],
     verder=[("schermtijd/", "Schermtijd voor kinderen: hoeveel is genoeg?"), ("spelletjes-zonder-reclame/", "Spelletjes zonder reclame")],
 )
@@ -845,7 +852,7 @@ PAGINAS["leren-en-spelen/"] = dict(
     label="Leren en spelen",
     kaart="Wil je kind alleen spelen? In Nestmundo levert leren speeltijd en stickers op.",
     h1="“Mijn kind wil alleen maar spelen”",
-    lead="Spelletjes, ja graag. Sommen of woordjes, geen zin. Herkenbaar? In Nestmundo levert leren iets op: goed geoefend betekent een sticker, en stickers leveren extra speeltijd op. Zo hoef jij niet steeds te zeuren.",
+    lead="Spelletjes, ja graag. Sommen of woordjes, geen zin. Herkenbaar? In Nestmundo levert leren iets op: elk goed antwoord is een ster, sterren worden stickers, en een vol stickerboek geeft extra speeltijd. Zo hoef jij niet steeds te zeuren.",
     film=dict(bestand="leren-en-spelen-nl", duur="PT25S", datum="2026-12-11",
               naam="Eerst leren, dan spelen",
               uitleg="Kort filmpje met Mila, Teo en Nesto over leren dat speeltijd oplevert."),
@@ -856,8 +863,9 @@ PAGINAS["leren-en-spelen/"] = dict(
         ]),
         dict(h="Zo levert leren iets op", lijst=[
             "Je kind oefent sommen of woordjes, in rondjes van acht vragen.",
-            "Goed geoefend? Dan krijgt je kind een sticker voor in het stickerboek.",
-            "Stickers leveren extra speeltijd op. Dat rekent de server uit, dus je kind kan het niet omzeilen.",
+            "Elk goed antwoord is een ster. Elke 10 sterren worden een sticker voor in het stickerboek.",
+            "Is het stickerboek vol, standaard bij 8 stickers? Dan krijgt je kind extra speeltijd, standaard 30 minuten.",
+            "Dat rekent de server uit, dus je kind kan het niet omzeilen.",
             "Ook klokkijken en een kassaspel met geld tellen mee.",
         ]),
         dict(h="Het leerpad laat zien wat er komt", p=[
@@ -877,7 +885,7 @@ PAGINAS["leren-en-spelen/"] = dict(
     ]),
     vragen=[
         ("Hoeveel extra speeltijd krijgt mijn kind?",
-         "Dat bepaal jij. Je stelt per kind de speeltijd in, en kunt zelf extra minuten geven."),
+         "Standaard 30 minuten voor een vol stickerboek. Dat stel jij per kind in, net als hoeveel goede antwoorden een sticker is en hoeveel stickers een vol boek is, tot 16."),
         ("Wat als mijn kind het te moeilijk vindt?",
          "Gaat er veel fout, dan wordt het vanzelf makkelijker. Zo blijft het haalbaar."),
         ("Kan mijn kind valsspelen om speeltijd te krijgen?",
