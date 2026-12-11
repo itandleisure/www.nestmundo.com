@@ -226,7 +226,7 @@ RIJEN = [
     }, False),
     ("groep", dict(nl="Familie op afstand", en="Family far away", es="La familia a distancia")),
     (dict(nl="Videobellen met opa en oma", en="Video calls with grandparents", es="Videollamadas con los abuelos"), {
-        "nm": C("j", "En tegelijk samen spelen", "And play together during the call", "Y jugar juntos a la vez"),
+        "nm": C("p", "En tegelijk samen spelen", "And play together during the call", "Y jugar juntos a la vez"),
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, True),
     (dict(nl="Opa en oma doen mee zonder account of wachtwoord", en="Grandparents join without an account or password", es="Los abuelos participan sin cuenta ni contraseña"), {
@@ -234,7 +234,7 @@ RIJEN = [
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, False),
     (dict(nl="Opa en oma zien wat de kleinkinderen leren", en="Grandparents see what the grandchildren learn", es="Los abuelos ven lo que aprenden los nietos"), {
-        "nm": C("j", "En sturen een duim: knap!", "And send a thumbs-up", "Y envían un pulgar arriba"),
+        "nm": C("p", "En sturen een duim: knap!", "And send a thumbs-up", "Y envían un pulgar arriba"),
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, False),
     ("groep", dict(nl="Spelen en schermtijd", en="Play and screen time", es="Juego y tiempo de pantalla")),
@@ -309,11 +309,11 @@ RIJEN = [
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, True),
     (dict(nl="Prikbord per regio", en="Notice board per region", es="Tablón por región"), {
-        "nm": C("j", "Hulpvraag, tip, samen iets doen, spullen te geef", "Ask for help, share a tip, meet up, give things away", "Pedir ayuda, dar un consejo, quedar, regalar cosas"),
+        "nm": C("p", "Hulpvraag, tip, samen iets doen, spullen te geef", "Ask for help, share a tip, meet up, give things away", "Pedir ayuda, dar un consejo, quedar, regalar cosas"),
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, False),
     (dict(nl="Gids met aanbevolen bedrijven", en="Guide to recommended businesses", es="Guía de empresas recomendadas"), {
-        "nm": C("j", "Gestorías, artsen, makelaars; nooit te koop", "Gestorías, doctors, estate agents; never for sale", "Gestorías, médicos, inmobiliarias; nunca a la venta"),
+        "nm": C("p", "Gestorías, artsen, makelaars; nooit te koop", "Gestorías, doctors, estate agents; never for sale", "Gestorías, médicos, inmobiliarias; nunca a la venta"),
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, False),
 ]

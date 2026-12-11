@@ -127,7 +127,7 @@ T["nl"] = dict(
     t_dubbel="Dit e-mailadres staat al op de lijst. Tot snel!",
     t_fout="Dat lukte niet. Probeer het straks nog eens.",
     t_niet="Aanmelden is binnenkort mogelijk. Kom over een paar dagen terug.",
-    voet="Nestmundo is in ontwikkeling. De schermen zijn voorbeelden; een deel van de functies, zoals videobellen en de opa-en-oma-toegang, komt later. Prijzen onder voorbehoud. Nestmundo geeft geen juridisch of fiscaal advies. Apple, iPad, Android, WhatsApp en YouTube zijn merken van hun eigenaren.",
+    voet="Nestmundo is in ontwikkeling. De schermen zijn voorbeelden; een deel van de functies, zoals videobellen, het prikbord en de gids met bedrijven, komt later. Prijzen onder voorbehoud. Nestmundo geeft geen juridisch of fiscaal advies. Apple, iPad, Android, WhatsApp en YouTube zijn merken van hun eigenaren.",
 )
 
 T["en"] = dict(
@@ -242,7 +242,7 @@ T["en"] = dict(
     t_dubbel="This email address is already on the list. See you soon!",
     t_fout="That didn't work. Please try again later.",
     t_niet="Sign-up opens soon. Please come back in a few days.",
-    voet="Nestmundo is in development. The screens are examples; some features, such as video calls and grandparent access, come later. Prices subject to change. Nestmundo does not give legal or tax advice. Apple, iPad, Android, WhatsApp and YouTube are trademarks of their owners.",
+    voet="Nestmundo is in development. The screens are examples; some features, such as video calls, the notice board and the business guide, come later. Prices subject to change. Nestmundo does not give legal or tax advice. Apple, iPad, Android, WhatsApp and YouTube are trademarks of their owners.",
 )
 
 T["es"] = dict(
@@ -357,7 +357,7 @@ T["es"] = dict(
     t_dubbel="Este correo ya está en la lista. ¡Hasta pronto!",
     t_fout="No ha funcionado. Inténtalo de nuevo más tarde.",
     t_niet="Pronto podrás apuntarte. Vuelve en unos días.",
-    voet="Nestmundo está en desarrollo. Las pantallas son ejemplos; algunas funciones, como las videollamadas y el acceso para abuelos, llegarán más tarde. Precios sujetos a cambios. Nestmundo no ofrece asesoramiento legal ni fiscal. Apple, iPad, Android, WhatsApp y YouTube son marcas de sus propietarios.",
+    voet="Nestmundo está en desarrollo. Las pantallas son ejemplos; algunas funciones, como las videollamadas, el tablón y la guía de empresas, llegarán más tarde. Precios sujetos a cambios. Nestmundo no ofrece asesoramiento legal ni fiscal. Apple, iPad, Android, WhatsApp y YouTube son marcas de sus propietarios.",
 )
 
 # ---------------------------------------------------------------------------
