@@ -309,7 +309,7 @@ RIJEN = [
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, True),
     (dict(nl="Prikbord voor ouders", en="Notice board for parents", es="Tablón para padres"), {
-        "nm": C("j", "Per land (Spanje, Nederland): hulpvraag, tip, samen iets doen, te geef, te koop of lenen", "Per country (Spain, the Netherlands): ask for help, share a tip, meet up, give away, sell or lend", "Por país (España, Países Bajos): pedir ayuda, dar un consejo, quedar, regalar, vender o prestar"),
+        "nm": C("j", "Per land (Spanje, Nederland, Duitsland, Engeland): hulpvraag, tip, samen iets doen, te geef, te koop of lenen", "Per country (Spain, the Netherlands, Germany, England): ask for help, share a tip, meet up, give away, sell or lend", "Por país (España, Países Bajos, Alemania, Inglaterra): pedir ayuda, dar un consejo, quedar, regalar, vender o prestar"),
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, False),
     (dict(nl="Gids met aanbevolen bedrijven", en="Guide to recommended businesses", es="Guía de empresas recomendadas"), {
