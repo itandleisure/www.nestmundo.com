@@ -226,7 +226,7 @@ RIJEN = [
     }, False),
     ("groep", dict(nl="Familie op afstand", en="Family far away", es="La familia a distancia")),
     (dict(nl="Videobellen met opa en oma", en="Video calls with grandparents", es="Videollamadas con los abuelos"), {
-        "nm": C("p", "En tegelijk samen spelen", "And play together during the call", "Y jugar juntos a la vez"),
+        "nm": C("j", "Met een spelletje erbij; 10 uur video per maand", "With a game alongside; 10 hours of video a month", "Con un juego a la vez; 10 horas de vídeo al mes"),
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, True),
     (dict(nl="Opa en oma doen mee zonder account of wachtwoord", en="Grandparents join without an account or password", es="Los abuelos participan sin cuenta ni contraseña"), {
@@ -234,7 +234,7 @@ RIJEN = [
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, False),
     (dict(nl="Opa en oma zien wat de kleinkinderen leren", en="Grandparents see what the grandchildren learn", es="Los abuelos ven lo que aprenden los nietos"), {
-        "nm": C("p", "En sturen een duim: knap!", "And send a thumbs-up", "Y envían un pulgar arriba"),
+        "nm": C("j", "En sturen een duim, hartje of extra speeltijd", "And send a thumbs-up, a heart or extra play time", "Y envían un pulgar, un corazón o tiempo de juego extra"),
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, False),
     ("groep", dict(nl="Spelen en schermtijd", en="Play and screen time", es="Juego y tiempo de pantalla")),
@@ -313,7 +313,7 @@ RIJEN = [
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, False),
     (dict(nl="Gids met aanbevolen bedrijven", en="Guide to recommended businesses", es="Guía de empresas recomendadas"), {
-        "nm": C("p", "Gestorías, artsen, makelaars; nooit te koop", "Gestorías, doctors, estate agents; never for sale", "Gestorías, médicos, inmobiliarias; nunca a la venta"),
+        "nm": C("j", "Gestorías, artsen, makelaars; nooit te koop", "Gestorías, doctors, estate agents; never for sale", "Gestorías, médicos, inmobiliarias; nunca a la venta"),
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, False),
 ]

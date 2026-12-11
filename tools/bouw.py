@@ -127,7 +127,7 @@ T["nl"] = dict(
     t_dubbel="Dit e-mailadres staat al op de lijst. Tot snel!",
     t_fout="Dat lukte niet. Probeer het straks nog eens.",
     t_niet="Aanmelden is binnenkort mogelijk. Kom over een paar dagen terug.",
-    voet="Nestmundo is in ontwikkeling. De schermen zijn voorbeelden; een deel van de functies, zoals videobellen en de gids met bedrijven, komt later. Prijzen onder voorbehoud. Nestmundo geeft geen juridisch of fiscaal advies. Apple, iPad, Android, WhatsApp en YouTube zijn merken van hun eigenaren.",
+    voet="Nestmundo is in ontwikkeling. De schermen zijn voorbeelden. Prijzen onder voorbehoud. Nestmundo geeft geen juridisch of fiscaal advies. Apple, iPad, Android, WhatsApp en YouTube zijn merken van hun eigenaren.",
 )
 
 T["en"] = dict(
@@ -242,7 +242,7 @@ T["en"] = dict(
     t_dubbel="This email address is already on the list. See you soon!",
     t_fout="That didn't work. Please try again later.",
     t_niet="Sign-up opens soon. Please come back in a few days.",
-    voet="Nestmundo is in development. The screens are examples; some features, such as video calls and the business guide, come later. Prices subject to change. Nestmundo does not give legal or tax advice. Apple, iPad, Android, WhatsApp and YouTube are trademarks of their owners.",
+    voet="Nestmundo is in development. The screens are examples. Prices subject to change. Nestmundo does not give legal or tax advice. Apple, iPad, Android, WhatsApp and YouTube are trademarks of their owners.",
 )
 
 T["es"] = dict(
@@ -357,7 +357,7 @@ T["es"] = dict(
     t_dubbel="Este correo ya está en la lista. ¡Hasta pronto!",
     t_fout="No ha funcionado. Inténtalo de nuevo más tarde.",
     t_niet="Pronto podrás apuntarte. Vuelve en unos días.",
-    voet="Nestmundo está en desarrollo. Las pantallas son ejemplos; algunas funciones, como las videollamadas y la guía de empresas, llegarán más tarde. Precios sujetos a cambios. Nestmundo no ofrece asesoramiento legal ni fiscal. Apple, iPad, Android, WhatsApp y YouTube son marcas de sus propietarios.",
+    voet="Nestmundo está en desarrollo. Las pantallas son ejemplos. Precios sujetos a cambios. Nestmundo no ofrece asesoramiento legal ni fiscal. Apple, iPad, Android, WhatsApp y YouTube son marcas de sus propietarios.",
 )
 
 # ---------------------------------------------------------------------------
@@ -809,12 +809,12 @@ PRIVACY = {
             ('Taallessen', 'Wanneer de les is en met welke coach. Lessen worden nooit opgenomen.', 'Om lessen te plannen en af te rekenen.', 'Zolang je account bestaat.'),
             ('Betalingen', 'Wie betaald heeft en welk abonnement. Kaart- en bankgegevens regelt de betaalprovider; die zien wij niet.', 'Voor je abonnement en de facturen.', 'Facturen 7 jaar, omdat de wet dat vraagt.'),
             ('Prikbord', 'Je bericht met een plaatsnaam. Je voornaam alleen als je dat aanvinkt, anders staat er “Een gezin”. Nummers, e-mailadressen, links en namen uit je gezin halen we uit openbare berichten. Je nummer delen kan alleen in een privéreactie die alleen jullie twee zien.', 'Om iets te vragen of aan te bieden aan andere ouders. Kinderen kunnen niet op het prikbord.', 'Een bericht verdwijnt na 60 dagen.'),
-            ('Videobellen', 'Dit komt later. Gesprekken nemen we dan niet op.', '', 'Volgt zodra het er is.')],
+            ('Videobellen met opa en oma', 'Niets van het gesprek: er wordt nooit iets opgenomen. Wel hoeveel minuten er gebeld is, voor de 10 uur video per maand.', 'Zodat we het tegoed kunnen bijhouden. Jij zet per opa en oma en per kind aan of ze mogen bellen.', 'Het tegoed per maand.')],
         diensten_h='Welke diensten we gebruiken, en wat zij krijgen', diensten_i='Je gegevens staan in onze eigen database. Voor een paar onderdelen werken we met een andere dienst. Die krijgt alleen wat nodig is, nooit meer.', diensten_k=('Dienst', 'Waar'),
         diensten=[('Supabase', "Onze database, het inloggen en de opslag van foto's en opnames. Hier staan je gegevens.", 'Frankfurt, Duitsland (EU)'),
             ('Vercel', 'Laat de app zien in je browser. Ziet je IP-adres, zoals elke website, maar bewaart geen gegevens van je gezin.', 'Wereldwijd netwerk, bedrijf in de VS'),
             ('Stripe', 'Regelt de betalingen. Alleen Stripe ziet je kaart- of bankgegevens.', 'Ierland'),
-            ('Whereby', 'De videoverbinding bij taallessen. Er wordt niets opgenomen.', 'Noorwegen'),
+            ('Whereby', 'De videoverbinding bij taallessen en bij videobellen met opa en oma. Er wordt niets opgenomen.', 'Noorwegen'),
             ('DeepL', 'Vertaalt tips, vragen en prikbordberichten naar jouw taal. Alleen de tekst gaat erheen, zonder naam of gezin.', 'Duitsland'),
             ('ElevenLabs', 'Spreekt vaste zinnen van de app in, zoals uitleg bij een spel. Zinnen met een naam uit je gezin gaan er nooit heen: die leest je eigen toestel voor.', 'VS'),
             ('YouTube', 'Speelt alleen filmpjes van kanalen die jij kiest, in de speler zonder volgcookies. YouTube ziet wel dat er een filmpje wordt bekeken.', 'VS'),
@@ -849,12 +849,12 @@ PRIVACY = {
             ('Language lessons', 'When the lesson is and with which coach. Lessons are never recorded.', 'To plan and pay for lessons.', 'As long as your account exists.'),
             ('Payments', 'Who paid and which plan. Card and bank details are handled by the payment provider; we never see them.', 'For your subscription and invoices.', 'Invoices 7 years, because the law requires it.'),
             ('Notice board', 'Your post with a place name. Your first name only if you tick the box, otherwise it says “A family”. We remove numbers, email addresses, links and the names of your family from public posts. You can only share your number in a private reply that only the two of you see.', 'To ask for or offer something to other parents. Children cannot use the notice board.', 'A post disappears after 60 days.'),
-            ('Video calls', 'This comes later. Calls will not be recorded.', '', 'Will follow once it exists.')],
+            ('Video calls with grandparents', 'Nothing of the call: nothing is ever recorded. Only how many minutes were used, for the 10 hours of video a month.', 'To keep track of the allowance. You choose per grandparent and per child whether they may call.', 'The allowance per month.')],
         diensten_h='Which services we use, and what they get', diensten_i='Your data is in our own database. For a few parts we work with another service. It only gets what it needs, never more.', diensten_k=('Service', 'Where'),
         diensten=[('Supabase', 'Our database, logging in, and storage of photos and recordings. This is where your data is.', 'Frankfurt, Germany (EU)'),
             ('Vercel', 'Shows the app in your browser. Sees your IP address, like any website, but keeps no family data.', 'Global network, US company'),
             ('Stripe', 'Handles payments. Only Stripe sees your card or bank details.', 'Ireland'),
-            ('Whereby', 'The video connection for language lessons. Nothing is recorded.', 'Norway'),
+            ('Whereby', 'The video connection for language lessons and video calls with grandparents. Nothing is recorded.', 'Norway'),
             ('DeepL', 'Translates tips, questions and notice board posts into your language. Only the text goes there, without a name or family.', 'Germany'),
             ('ElevenLabs', "Voices fixed sentences in the app, such as game instructions. Sentences with a family member's name never go there: your own device reads those.", 'US'),
             ('YouTube', 'Plays only videos from channels you choose, in the player without tracking cookies. YouTube does see that a video is watched.', 'US'),
@@ -889,12 +889,12 @@ PRIVACY = {
             ('Clases de idioma', 'Cuándo es la clase y con qué profesor. Las clases nunca se graban.', 'Para planificar y pagar las clases.', 'Mientras exista tu cuenta.'),
             ('Pagos', 'Quién pagó y qué plan. Los datos de tarjeta y banco los gestiona el proveedor de pagos; nosotros no los vemos.', 'Para tu suscripción y las facturas.', 'Facturas 7 años, porque lo exige la ley.'),
             ('Tablón', 'Tu anuncio con el nombre de un lugar. Tu nombre solo si marcas la casilla; si no, pone “Una familia”. Quitamos teléfonos, correos, enlaces y los nombres de tu familia de los anuncios públicos. Tu número solo se puede compartir en una respuesta privada que solo veis los dos.', 'Para pedir u ofrecer algo a otros padres. Los niños no pueden usar el tablón.', 'Un anuncio desaparece a los 60 días.'),
-            ('Videollamadas', 'Llegarán más adelante. Las llamadas no se grabarán.', '', 'Se completará cuando existan.')],
+            ('Videollamadas con los abuelos', 'Nada de la llamada: nunca se graba nada. Solo cuántos minutos se han usado, para las 10 horas de vídeo al mes.', 'Para llevar la cuenta del saldo. Tú decides por abuelo y por hijo si pueden llamar.', 'El saldo por mes.')],
         diensten_h='Qué servicios usamos y qué reciben', diensten_i='Tus datos están en nuestra propia base de datos. Para algunas partes trabajamos con otro servicio. Solo recibe lo que necesita, nunca más.', diensten_k=('Servicio', 'Dónde'),
         diensten=[('Supabase', 'Nuestra base de datos, el inicio de sesión y el almacenamiento de fotos y grabaciones. Aquí están tus datos.', 'Fráncfort, Alemania (UE)'),
             ('Vercel', 'Muestra la app en tu navegador. Ve tu dirección IP, como cualquier web, pero no guarda datos de tu familia.', 'Red mundial, empresa de EE. UU.'),
             ('Stripe', 'Gestiona los pagos. Solo Stripe ve los datos de tu tarjeta o banco.', 'Irlanda'),
-            ('Whereby', 'La conexión de vídeo de las clases de idioma. No se graba nada.', 'Noruega'),
+            ('Whereby', 'La conexión de vídeo de las clases de idioma y de las videollamadas con los abuelos. No se graba nada.', 'Noruega'),
             ('DeepL', 'Traduce consejos, preguntas y anuncios del tablón a tu idioma. Solo va el texto, sin nombre ni familia.', 'Alemania'),
             ('ElevenLabs', 'Pone voz a frases fijas de la app, como las instrucciones de un juego. Las frases con el nombre de alguien de tu familia nunca van allí: las lee tu propio dispositivo.', 'EE. UU.'),
             ('YouTube', 'Solo reproduce vídeos de los canales que eliges, en el reproductor sin cookies de seguimiento. YouTube sí ve que se mira un vídeo.', 'EE. UU.'),
