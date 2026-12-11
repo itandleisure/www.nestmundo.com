@@ -678,6 +678,63 @@ PAGINAS["online-spelen-zonder-chat/"] = dict(
 )
 
 
+PAGINAS["spaans-voor-ouders/"] = dict(
+    lang="nl",
+    titel="Spaanse zinnen voor ouders: bij de huisarts, op school en de gemeente · Nestmundo",
+    omschrijving="Je woont in Spanje maar spreekt nog geen Spaans? Geen hele cursus, wel precies de Spaanse zinnen die je nu nodig hebt: bij de huisarts, op school, bij de gemeente. Met uitspraak en stem.",
+    label="Spaans voor ouders",
+    kaart="Je kind heeft koorts, en jij spreekt geen Spaans. Precies de zinnen die je nu nodig hebt, met uitspraak en stem.",
+    h1="Spaanse zinnen voor ouders: precies wat je nu nodig hebt",
+    lead="Je kind heeft koorts, je staat bij de huisarts, en jij spreekt geen Spaans. Een hele cursus heb je op dat moment niks aan. In Nestmundo krijg je precies de zinnen voor jouw situatie: voor de huisarts, de school of de gemeente.",
+    film=dict(bestand="spaans-voor-ouders-nl", duur="PT28S", datum="2026-12-11",
+              naam="Spaans voor jou, precies wanneer je het nodig hebt",
+              uitleg="Kort filmpje met een vader, Teo, Mila en Nesto over Spaanse zinnen voor ouders."),
+    blokken=[
+        dict(h="Waarom een cursus je in het begin niet helpt", p=[
+            "Na een emigratie leren de kinderen Spaans op school. Maar jij moet vanaf dag één regelen: inschrijven bij de gemeente, een bankrekening, de school, de huisarts. Allemaal in het Spaans.",
+            "Een cursus begint bij het begin: de tijden, de lidwoorden, de getallen. Dat is nuttig voor later. Maar morgen moet je de huisarts vertellen dat je kind al twee dagen koorts heeft.",
+        ]),
+        dict(h="Voorbeelden van zinnen in de app", p=[
+            "Elke zin staat er met de betekenis en de uitspraak, geschreven zoals je het in het Nederlands leest. De hoofdletters geven aan waar de klemtoon ligt.",
+        ], tabel=[
+            ("Perdone, no hablo bien español.", "Sorry, ik spreek niet goed Spaans. Zeg: per-DO-ne, no A-blo bjen es-pa-NJOL"),
+            ("Mi hijo tiene fiebre desde ayer.", "Mijn zoon heeft koorts sinds gisteren. Zeg: mi I-cho TJE-ne FJE-bre DES-de a-JER"),
+            ("Todavía no habla español.", "Hij of zij spreekt nog geen Spaans (op school). Zeg: to-da-BI-a no A-bla es-pa-NJOL"),
+            ("¿Hay apoyo para niños que aprenden español?", "Is er extra hulp voor kinderen die Spaans leren? Zeg: ai a-PO-jo PA-ra NI-njos ke a-PREN-den es-pa-NJOL"),
+            ("Quería empadronarme.", "Ik wil me inschrijven bij de gemeente. Zeg: ke-RI-a em-pa-dro-NAR-me"),
+            ("¿Me lo puede escribir?", "Kunt u het voor me opschrijven? Zeg: me lo PWE-de es-kri-BIER"),
+        ]),
+        dict(h="Zo werkt Spaans voor jou", lijst=[
+            "Zinnen per situatie: eerste hulp bij Spaans, huisarts en apotheek, school en opvang, gemeente en papieren, bank, huis en huur, winkel, restaurant, buren en andere ouders, noodgeval, bellen en de auto.",
+            "Tik op 🔊 om de zin te horen, of op 🐢 om hem langzaam te horen.",
+            "Met 📣 laat je de zin groot zien op je telefoon, om aan de ander te laten zien.",
+            "Bewaar je vaste zinnen met ☆ in “Mijn zinnen”.",
+            "Per situatie staat ook wat je misschien terug hoort, zodat je het antwoord herkent.",
+            "Kies zelf de details, zoals mijn zoon of mijn dochter, of waar het pijn doet. Dan klopt de zin precies.",
+        ]),
+        dict(h="Gericht op jullie situatie", p=[
+            "Spaans voor jou kijkt mee met de verhuisgids. Onder “Voor jullie nu” zie je de zinnen die passen bij waar jullie nu zijn: vlak voor vertrek, of in de eerste maanden. Zinnen voor de leeftijd van je eigen kinderen staan vooraan.",
+            "En bij stappen in de verhuisgids, zoals inschrijven bij de gemeente of een bankrekening openen, staat een link naar de zinnen die je daar nodig hebt.",
+        ]),
+    ],
+    wij=dict(h="Zo doet Nestmundo het", lijst=[
+        "Werkt zonder internet, dus ook in de wachtkamer zonder bereik.",
+        "Geen vrije tekst: je kiest uit vaste woorden. Zo gaan er geen namen of adressen naar de stemdienst.",
+        "Je bewaarde zinnen blijven op je eigen telefoon.",
+        "Wil je het echt leren spreken? Dan kun je ook les boeken bij een taalcoach Spaans, voor ouders en kinderen.",
+    ], eerlijk="Spaans voor jou is geen cursus. Het helpt je de eerste maanden door de belangrijkste gesprekken. Echt Spaans leren kost meer tijd."),
+    vragen=[
+        ("Is dit een cursus Spaans?",
+         "Nee. Het zijn kant-en-klare zinnen voor de situaties waar je als ouder na een emigratie mee te maken krijgt. Voor een echte cursus kun je les nemen bij een taalcoach."),
+        ("Moet ik Spaans kunnen lezen?",
+         "Nee. Bij elke zin staat de uitspraak zoals je het in het Nederlands leest, en je kunt de zin laten voorlezen, ook langzaam."),
+        ("Leren mijn kinderen ook Spaans?",
+         "Ja. Kinderen oefenen in Nestmundo met Spaanse woordjes, spelletjes en plaatjes, op hun eigen niveau."),
+    ],
+    verder=[("kind-naar-spaanse-school/", "Je kind naar een Spaanse school: zo went het sneller"), ("emigreren-naar-spanje-met-kinderen/", "Emigreren naar Spanje met kinderen: stap voor stap")],
+)
+
+
 def bouw(g):
     e, T, SITE = g["e"], g["T"], g["SITE"]
     LOGO, LOGO_LICHT, PRIVACY = g["LOGO"], g["LOGO_LICHT"], g["PRIVACY"]
