@@ -271,7 +271,7 @@ RIJEN = [
         "fl": C("j", "Per app op het toestel", "Per app on the device", "Por app en el dispositivo"),
     }, False),
     (dict(nl="Schermtijd en andere apps op het hele toestel", en="Screen time and other apps on the whole device", es="Tiempo de pantalla y otras apps en todo el dispositivo"), {
-        "nm": C("d", "Binnen Nestmundo; op Android als vast startscherm", "Inside Nestmundo; on Android as a locked home screen", "Dentro de Nestmundo; en Android como pantalla de inicio fija"),
+        "nm": C("d", "Binnen Nestmundo; vastgezet blijft je kind in Nestmundo (Android en iPad)", "Inside Nestmundo; once locked, your child stays in Nestmundo (Android and iPad)", "Dentro de Nestmundo; con la tableta bloqueada, tu hijo se queda en Nestmundo (Android y iPad)"),
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"),
         "fl": C("j", "Daar is het voor gemaakt", "That is what it is built for", "Está hecha para eso"),
     }, False),
