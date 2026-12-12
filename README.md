@@ -16,6 +16,7 @@ De website van Nestmundo, de gezinsapp voor emigreren met kinderen. Een statisch
 - `assets/film/` zelf gehoste uitlegfilmpjes (mp4, ondertitels, poster); geen YouTube, geen cookies
 - `tools/oefenen.py` gratis oefenpagina's (tafels, topografie, vlaggen, hoofdsteden), gebouwd via `pijnpunten.py`. Het spel staat in `assets/oefenen.js` en `assets/oefenen.css`; kaarten komen uit de app (`tools/oefenkaarten.json`, met namen uit het taalpakket), vlaggen uit flag-icons (MIT) in `assets/vlaggen/`
 - `tools/sitemap.py` schrijft `sitemap.xml` (alle pagina's met canonical, met taalvarianten) en `robots.txt`; draait automatisch mee met `bouw.py`
+- `assets/meting.js` eigen bezoekersteller en heatmap, zonder cookies, IP-adres of ID (niets bij Google of Hotjar). Wordt door `route.py` op elke pagina gezet en schrijft via twee databasefuncties naar Supabase; de cijfers staan in Beheer onder Websitebezoek. Respecteert Do Not Track en Global Privacy Control
 - `CNAME` het eigen domein nestmundo.com
 
 De illustraties zijn getekend met de figuurtjes uit de app; de schermen zijn voorbeelden met een verzonnen gezin.
