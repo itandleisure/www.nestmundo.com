@@ -159,7 +159,7 @@ PAGINAS["veilig-en-prive/"] = dict(
         "Alles staat op servers in de Europese Unie.",
         "We verkopen geen gegevens en tonen geen reclame. We verdienen aan het abonnement, niet aan je kind.",
         "Kinderen chatten nooit met mensen die jij niet hebt goedgekeurd. Videobellen wordt nooit opgenomen.",
-        "Verwijder je je account, dan is alles van je gezin direct weg. Uit de back-ups binnen 30 dagen.",
+        "Verwijder je je account, dan is alles van je gezin direct weg. Uit de back-ups binnen 30 dagen. Wat je met andere gezinnen deelde, blijft zonder naam staan, tenzij je ook dat wist.",
     ], eerlijk="Precies wat we bewaren, waarom en hoe lang, staat op onze privacypagina."),
     vragen=[
         ("Ziet Nestmundo wat mijn kind doet?",
@@ -167,7 +167,7 @@ PAGINAS["veilig-en-prive/"] = dict(
         ("Kan een vreemde contact zoeken met mijn kind?",
          "Nee. Kinderen kunnen alleen contact hebben met mensen die jij hebt goedgekeurd, zoals familie en vrienden. Lessen met een taalcoach gaan alleen via de app, en jij kijkt mee."),
         ("Wat gebeurt er als ik stop?",
-         "Verwijder je je account, dan halen we alles van je gezin direct weg: profielen, voortgang, foto's, opnames en berichten. Alleen facturen bewaren we langer, omdat de wet dat vraagt."),
+         "Verwijder je je account, dan halen we alles van je gezin direct weg: profielen, voortgang, tekeningen, opnames en prikbordberichten. Wat je met andere gezinnen deelde, zoals foto's bij uitjes en antwoorden in de community, blijft staan zonder naam, tenzij je kiest om ook dat te wissen. Alleen facturen bewaren we langer, omdat de wet dat vraagt."),
     ],
     verder=[("privacy/", "Wat we precies bewaren, en hoe lang"), ("schermtijd/", "Schermtijd voor kinderen: hoeveel is genoeg?")],
 )
