@@ -967,7 +967,7 @@ PAGINAS["een-prijs-per-gezin/"] = dict(
             ("Vriendjes", "Gratis samen spelen, ook vriendjes in Nederland. Met een uitnodiging van jou."),
             ("Proberen", "De eerste 14 dagen gratis."),
         ], na=[
-            "Wie vroeg instapt, kan een founder-plek nemen: 89 euro voor 3 jaar, daarna 25 euro per jaar.",
+            "Wie vroeg instapt, kan een founder-plek nemen: altijd 25 euro per jaar.",
         ]),
         dict(h="Alles zit erin", lijst=[
             "Leren: rekenen, schoolvakken en het leerpad.",
