@@ -591,3 +591,96 @@ def vertaal(o, ontbreekt=None):
     if top and ontbreekt:
         raise SystemExit("Duitse vertaling ontbreekt in tools/duits.py voor:\n- " + "\n- ".join(dict.fromkeys(ontbreekt)))
     return uit
+
+
+# Werkgeverspagina (tools/werkgevers.py)
+DE.update({
+    "For employers": "Für Arbeitgeber",
+    "€1,500": "1.500 €",
+    "€5,000": "5.000 €",
+    "Nestmundo for employers: a strong start for your expat families · Nestmundo": "Nestmundo für Arbeitgeber: ein guter Start für eure Expat-Familien · Nestmundo",
+    "Offer Nestmundo as a benefit to employees who move abroad with their family. Learning, play and settling in for the whole family. From €1,500 a year for 25 families.":
+        "Biete Nestmundo als Zusatzleistung für Mitarbeitende an, die mit ihrer Familie ins Ausland ziehen. Lernen, Spielen und Ankommen für die ganze Familie. Ab 1.500 € pro Jahr für 25 Familien.",
+    "For employers and HR": "Für Arbeitgeber und HR",
+    "You hire one colleague. A whole family moves with them.": "Du holst eine Kollegin oder einen Kollegen. Eine ganze Familie zieht mit.",
+    "A move abroad often succeeds or fails at home: the children can't keep up at school, the partner feels alone, grandma and grandpa are far away. With Nestmundo you give the whole family a good start, as an employee benefit.":
+        "Ein Umzug ins Ausland gelingt oder scheitert oft zu Hause: Die Kinder kommen in der Schule nicht mit, der Partner fühlt sich allein, Oma und Opa sind weit weg. Mit Nestmundo gibst du der ganzen Familie einen guten Start, als Zusatzleistung für Mitarbeitende.",
+    "Request a quote": "Angebot anfordern",
+    "Why employers offer Nestmundo": "Warum Arbeitgeber Nestmundo anbieten",
+    "Families who feel at home stay longer. A family that doesn't settle is often why an assignment ends early.":
+        "Familien, die sich zu Hause fühlen, bleiben länger. Eine Familie, die nicht ankommt, ist oft der Grund, warum eine Entsendung früh endet.",
+    "Your employee can focus on the job sooner, because there is less to worry about at home.":
+        "Deine Mitarbeitenden sind schneller mit dem Kopf bei der Arbeit, weil es zu Hause weniger Sorgen gibt.",
+    "A benefit that stands out when hiring: not another allowance, but real help for the family.":
+        "Eine Zusatzleistung, die bei der Gewinnung auffällt: nicht noch eine Pauschale, sondern echte Hilfe für die Familie.",
+    "No extra work for HR. We handle the invitations, the support and the families' questions.":
+        "Kein Mehraufwand für HR. Wir kümmern uns um die Einladungen, die Hilfe und die Fragen der Familien.",
+    "What each family gets": "Was jede Familie bekommt",
+    "The full Nestmundo subscription for the whole family (2 parents and 3 children), for a year":
+        "Das volle Nestmundo-Abo für die ganze Familie (2 Eltern und 3 Kinder), ein Jahr lang",
+    "Children learn the new language through play, with rewards, read aloud for those who can't read yet":
+        "Kinder lernen spielerisch die neue Sprache, mit Belohnungen und vorgelesen für alle, die noch nicht lesen",
+    "Keeping up with their own school subjects and home language, so moving back later is easy too":
+        "Den eigenen Schulstoff und die Muttersprache weiterführen, damit auch die Rückkehr später leicht fällt",
+    "Games without ads and without purchases, also offline": "Spiele ohne Werbung und ohne Käufe, auch offline",
+    "A step-by-step moving plan, and translation help for parents at the doctor, the school and the town hall":
+        "Ein Umzugsplan Schritt für Schritt und Übersetzungshilfe für die Eltern beim Arzt, in der Schule und im Rathaus",
+    "Video calls and playing together with grandparents and friends back home":
+        "Videoanrufe und gemeinsames Spielen mit Großeltern und Freunden in der Heimat",
+    "What it costs": "Was es kostet",
+    "One price per year for all your families together. You only pay for the number of families you choose.":
+        "Ein Preis pro Jahr für alle eure Familien zusammen. Du zahlst nur für die Anzahl Familien, die du wählst.",
+    "Up to 25 families": "Bis zu 25 Familien",
+    "That is €60 per family per year. For a small organisation or a first group.":
+        "Das sind 60 € pro Familie und Jahr. Für eine kleine Organisation oder eine erste Gruppe.",
+    "Up to 100 families": "Bis zu 100 Familien",
+    "That is €50 per family per year. For companies that relocate people regularly.":
+        "Das sind 50 € pro Familie und Jahr. Für Unternehmen, die regelmäßig Mitarbeitende entsenden.",
+    "Most popular": "Am beliebtesten",
+    "More than 100 families": "Mehr als 100 Familien",
+    "On request": "Auf Anfrage",
+    "For large organisations with many expats. We make a proposal that fits.":
+        "Für große Organisationen mit vielen Expats. Wir machen ein passendes Angebot.",
+    "Prices per year, excluding VAT. You receive one invoice a year. When a family leaves or returns, let us know; the place goes to the next family.":
+        "Preise pro Jahr, zuzüglich MwSt. Du bekommst eine Rechnung pro Jahr. Zieht eine Familie weg oder zurück, sag uns Bescheid; der Platz geht an die nächste Familie.",
+    "How it works": "So funktioniert es",
+    "Fill in the form below. We will contact you within two working days and send a quote.":
+        "Fülle das Formular unten aus. Wir melden uns innerhalb von zwei Werktagen und schicken ein Angebot.",
+    "Invite families": "Familien einladen",
+    "You receive invitations to give to your employees. They decide for themselves whether to use them.":
+        "Du bekommst Einladungen für deine Mitarbeitenden. Sie entscheiden selbst, ob sie sie nutzen.",
+    "The family starts": "Die Familie legt los",
+    "The family creates its own account. We help the parents if they have questions.":
+        "Die Familie erstellt ihr eigenes Konto. Wir helfen den Eltern, wenn sie Fragen haben.",
+    "Privacy: what you do and don't see as an employer": "Datenschutz: was du als Arbeitgeber siehst und was nicht",
+    "You only see how many invitations have been used. Never what a family or child does in the app.":
+        "Du siehst nur, wie viele Einladungen genutzt wurden. Nie, was eine Familie oder ein Kind in der App macht.",
+    "We share no data about your employees or their children with anyone, not even with you.":
+        "Wir geben keine Daten deiner Mitarbeitenden oder ihrer Kinder weiter, an niemanden, auch nicht an dich.",
+    "No ads, no tracking, no selling of data. The data is stored in the EU.":
+        "Keine Werbung, kein Tracking, kein Verkauf von Daten. Die Daten liegen in der EU.",
+    "Which countries?": "In welche Länder?",
+    "Nestmundo starts with families moving to Spain from the Netherlands, the United Kingdom and Germany. Are your families going somewhere else? Tell us in the form: we are expanding, and employers help decide which country comes next.":
+        "Nestmundo beginnt mit Familien, die aus den Niederlanden, dem Vereinigten Königreich und Deutschland nach Spanien ziehen. Ziehen eure Familien woanders hin? Sag es uns im Formular: Wir bauen aus, und Arbeitgeber entscheiden mit, welches Land als Nächstes kommt.",
+    "Organisation": "Organisation",
+    "Your name": "Dein Name",
+    "Job title (optional)": "Funktion (optional)",
+    "Work email address": "Geschäftliche E-Mail-Adresse",
+    "Phone number (optional)": "Telefonnummer (optional)",
+    "How many families?": "Um wie viele Familien geht es?",
+    "Up to 25 families (€1,500 a year)": "Bis zu 25 Familien (1.500 € pro Jahr)",
+    "Up to 100 families (€5,000 a year)": "Bis zu 100 Familien (5.000 € pro Jahr)",
+    "About how many families a year? (optional)": "Ungefähr wie viele Familien pro Jahr? (optional)",
+    "From and to which countries do they move? (optional)": "Von wo nach wo ziehen sie? (optional)",
+    "For example: from the Netherlands to Spain, or from India to the Netherlands.":
+        "Zum Beispiel: von Deutschland nach Spanien oder von Indien nach Deutschland.",
+    "Question or details (optional)": "Frage oder Erläuterung (optional)",
+    "Please don't include names or details of employees.": "Bitte keine Namen oder Daten von Mitarbeitenden angeben.",
+    "Yes, Nestmundo may keep these details and email or call me about this quote.":
+        "Ja, Nestmundo darf diese Angaben speichern und mich zu diesem Angebot per E-Mail oder Telefon kontaktieren.",
+    "We only use your details for this quote, share them with no one and store them in the EU. If nothing comes of it, we delete them.":
+        "Wir nutzen deine Angaben nur für dieses Angebot, geben sie an niemanden weiter und speichern sie in der EU. Wird nichts daraus, löschen wir sie.",
+    "Thank you! Your request has arrived. We will contact you within two working days.":
+        "Danke! Deine Anfrage ist angekommen. Wir melden uns innerhalb von zwei Werktagen.",
+    "Requests open soon. Please come back in a few days.": "Anfragen sind bald möglich. Schau in ein paar Tagen wieder vorbei.",
+})

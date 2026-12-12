@@ -483,6 +483,7 @@ TEKEN = {"j": ("ja", "✓"), "d": ("deels", "◐"), "n": ("nee", "–"), "-": ("
 
 
 import pijnpunten
+import werkgevers
 
 
 def bouw(g):
@@ -569,7 +570,7 @@ def bouw(g):
 </div></div></section>
 </main>
 <footer><div class="wrap">
-<div class="voet-rij"><span class="logo">{LOGO}</span><span>www.nestmundo.com · {voettalen} · <a href="{p}{TAALPAD[lang]}privacy/">{e(PRIVACY[lang]["menu"])}</a></span></div>
+<div class="voet-rij"><span class="logo">{LOGO}</span><span>www.nestmundo.com · {voettalen} · <a href="{p}{TAALPAD[lang]}privacy/">{e(PRIVACY[lang]["menu"])}</a>{werkgevers.voet_link(lang, p)}</span></div>
 <div>{e(t["voet"])}</div>
 <div>© 2026 Nestmundo</div>
 </div></footer>

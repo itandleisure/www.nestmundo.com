@@ -589,6 +589,7 @@ import vergelijk
 import pijnpunten
 import testgezin
 import overons
+import werkgevers
 import route
 VERGELIJK_PAGINAS, VTABEL = None, None
 
@@ -783,7 +784,7 @@ def pagina(lang):
 </main>
 
 <footer><div class="wrap">
-<div class="voet-rij"><span class="logo">{LOGO}</span><span>www.nestmundo.com · {voettalen} · <a href="{p}{TAALPAD[lang]}privacy/">{e(PRIVACY[lang]["menu"])}</a>{(' · <a href="' + p + 'over-ons/">Over ons</a>') if lang == "nl" else ""}</span></div>
+<div class="voet-rij"><span class="logo">{LOGO}</span><span>www.nestmundo.com · {voettalen} · <a href="{p}{TAALPAD[lang]}privacy/">{e(PRIVACY[lang]["menu"])}</a>{(' · <a href="' + p + 'over-ons/">Over ons</a>') if lang == "nl" else ""}{werkgevers.voet_link(lang, p)}</span></div>
 <div>{e(t["voet"])}</div>
 <div>© 2026 Nestmundo</div>
 </div></footer>
@@ -1016,7 +1017,7 @@ def privacy_pagina(lang):
 
 
 VERGELIJK_PAGINAS, VTABEL = vergelijk.bouw(globals())
-for pad, inhoud in {**testgezin.bouw(globals()), **overons.bouw(globals())}.items():
+for pad, inhoud in {**testgezin.bouw(globals()), **overons.bouw(globals()), **werkgevers.bouw(globals())}.items():
     uit = ROOT / pad
     uit.parent.mkdir(parents=True, exist_ok=True)
     uit.write_text(route.stijl(inhoud, pad), encoding="utf-8")

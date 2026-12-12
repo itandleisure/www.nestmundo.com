@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://www.nestmundo.com/de/arbeitgeber/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/werkgevers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nestmundo.com/en/employers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.nestmundo.com/es/empresas/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.nestmundo.com/de/arbeitgeber/"/>
+  </url>
+  <url>
     <loc>https://www.nestmundo.com/de/</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.nestmundo.com/en/"/>
@@ -75,6 +82,13 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.nestmundo.com/de/vergleich/squla/"/>
   </url>
   <url>
+    <loc>https://www.nestmundo.com/en/employers/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/werkgevers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nestmundo.com/en/employers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.nestmundo.com/es/empresas/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.nestmundo.com/de/arbeitgeber/"/>
+  </url>
+  <url>
     <loc>https://www.nestmundo.com/en/</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.nestmundo.com/en/"/>
@@ -111,6 +125,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.nestmundo.com/en/compare/squla/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.nestmundo.com/es/comparar/squla/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.nestmundo.com/de/vergleich/squla/"/>
+  </url>
+  <url>
+    <loc>https://www.nestmundo.com/es/empresas/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/werkgevers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nestmundo.com/en/employers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.nestmundo.com/es/empresas/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.nestmundo.com/de/arbeitgeber/"/>
   </url>
   <url>
     <loc>https://www.nestmundo.com/es/</loc>
@@ -301,6 +322,13 @@
   <url>
     <loc>https://www.nestmundo.com/voor-ouders/</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/voor-ouders/"/>
+  </url>
+  <url>
+    <loc>https://www.nestmundo.com/werkgevers/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/werkgevers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nestmundo.com/en/employers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.nestmundo.com/es/empresas/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.nestmundo.com/de/arbeitgeber/"/>
   </url>
   <url>
     <loc>https://www.nestmundo.com/wonen-in-spanje-met-kinderen/</loc>
