@@ -138,3 +138,38 @@ main{overflow-x:clip}
 .podium .tab{display:none}
 .podium .foto.tekening{aspect-ratio:16/9}
 .glas .stempel.s-terra{color:var(--terra)}.glas .stempel.s-groen{color:#2f8a5a}.glas span.stempel{font-size:.95rem}
+
+/* ---------- golvende overgangen op de homepage ----------
+   Elke sectie heeft een eigen achtergrond en steekt met een golf (::before) omhoog in de sectie erboven.
+   Alleen waar twee kleuren elkaar raken is de golf te zien. Vormen: zacht, dubbel, heuvel, deinend. */
+:root{
+  --creme:#fdf6ee;--lucht-licht:#eef6fd;
+  --golf-h:clamp(26px,4.2vw,60px);
+  --golf-zacht:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 100' preserveAspectRatio='none'%3E%3Cpath d='M0 62C240 8 480 8 720 50S1200 96 1440 38V100H0Z'/%3E%3C/svg%3E");
+  --golf-dubbel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 100' preserveAspectRatio='none'%3E%3Cpath d='M0 48C180 8 360 8 540 48S900 92 1080 52 1350 18 1440 40V100H0Z'/%3E%3C/svg%3E");
+  --golf-heuvel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 100' preserveAspectRatio='none'%3E%3Cpath d='M0 74Q360 0 720 56T1440 46V100H0Z'/%3E%3C/svg%3E");
+  --golf-deining:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 100' preserveAspectRatio='none'%3E%3Cpath d='M0 50C180 0 180 0 360 50S540 100 720 50V100H0Z'/%3E%3C/svg%3E");
+}
+#functies,#functies~.onderwerp,#ouders,#reis,#vergelijken,#prijzen,#prijzen~.sectie,body:has(#aanmelden) footer{
+  position:relative;background:var(--vlak,var(--bg))}
+#functies::before,#functies~.onderwerp::before,#ouders::before,#reis::before,#vergelijken::before,#prijzen::before,#aanmelden::before,body:has(#aanmelden) footer::before{
+  content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:var(--golf-h);background:var(--vlak,var(--bg));pointer-events:none;
+  -webkit-mask:var(--golf,var(--golf-zacht)) center bottom/100% 100% no-repeat;mask:var(--golf,var(--golf-zacht)) center bottom/100% 100% no-repeat}
+/* kleuren: om en om wit, licht blauw en crème */
+#onderwerp-1,#onderwerp-5{--vlak:var(--lucht-licht)}
+#onderwerp-3,#vergelijken{--vlak:var(--creme)}
+#ouders,#aanmelden{--vlak:var(--lucht-licht)}
+body:has(#aanmelden) footer{--vlak:#0f1830;margin-top:0}
+/* vormen afwisselen, soms gespiegeld */
+#functies{--golf:var(--golf-heuvel)}
+#onderwerp-1,#ouders{--golf:var(--golf-dubbel)}
+#onderwerp-2,#reis,body:has(#aanmelden) footer{--golf:var(--golf-zacht)}
+#onderwerp-3,#prijzen{--golf:var(--golf-heuvel)}
+#onderwerp-4,#onderwerp-6,#vergelijken{--golf:var(--golf-zacht)}
+#onderwerp-4::before,#onderwerp-6::before,#reis::before,#prijzen::before{transform:scaleX(-1)}
+#onderwerp-5{--golf:var(--golf-dubbel)}
+/* de golf boven het aanmeldblok deint heel langzaam mee */
+#aanmelden::before{-webkit-mask:var(--golf-deining) 0 bottom/720px 100% repeat-x;mask:var(--golf-deining) 0 bottom/720px 100% repeat-x;animation:deinen 16s linear infinite}
+@keyframes deinen{to{-webkit-mask-position:720px bottom;mask-position:720px bottom}}
+@media (max-width:760px){#aanmelden::before{-webkit-mask-size:420px 100%;mask-size:420px 100%}@keyframes deinen{to{-webkit-mask-position:420px bottom;mask-position:420px bottom}}}
+@media (prefers-reduced-motion:reduce){#aanmelden::before{animation:none}}
