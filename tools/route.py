@@ -174,4 +174,8 @@ def stijl(doc, pad):
     else:
         doc = re.sub(r'(<body[^>]*>)', r'\1' + _INKT + _REIS, doc, count=1)
     doc = doc.replace("</body>", f'<script src="{p}assets/route.js"></script>\n</body>', 1)
+    # eigen bezoekersteller zonder cookies (assets/meting.js); heeft het Supabase-adres uit config.js nodig
+    if "assets/config.js" not in doc:
+        doc = doc.replace("</body>", f'<script src="{p}assets/config.js"></script>\n</body>', 1)
+    doc = doc.replace("</body>", f'<script src="{p}assets/meting.js" defer></script>\n</body>', 1)
     return doc

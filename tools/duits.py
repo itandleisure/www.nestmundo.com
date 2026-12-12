@@ -314,7 +314,7 @@ DE = {
     "United Kingdom": "Vereinigtes Königreich",
     "Checks that you are not a robot when you sign up in the app, without tracking cookies.": "Prüft bei der Anmeldung in der App, dass du kein Roboter bist, ohne Tracking-Cookies.",
     "This website": "Diese Website",
-    "No cookies and no visitor counter that tracks you.": "Keine Cookies und kein Besucherzähler, der dich verfolgt.",
+    "No cookies. We count visits with our own counter: which page, how far you scroll and where you click. Without your IP address and without recognising you, and the numbers stay in our own database. If “do not track” is on in your browser, we do not count you.": "Keine Cookies. Wir zählen Besuche mit unserem eigenen Zähler: welche Seite, wie weit du scrollst und wo du klickst. Ohne deine IP-Adresse und ohne dich wiederzuerkennen, und die Zahlen bleiben in unserer eigenen Datenbank. Ist „Nicht verfolgen“ in deinem Browser aktiv, zählen wir dich nicht.",
     "The videos are on our own site, not on YouTube. So nobody is watching along.": "Die Videos liegen auf unserer eigenen Seite, nicht auf YouTube. Es schaut also niemand mit.",
     "The fonts are on our own server. The site loads nothing from anyone else.": "Die Schriften liegen auf unserem eigenen Server. Die Seite lädt nichts von anderen.",
     "The site is hosted on GitHub Pages, which sees your IP address like any host.": "Die Seite läuft auf GitHub Pages, das wie jeder Hoster deine IP-Adresse sieht.",
