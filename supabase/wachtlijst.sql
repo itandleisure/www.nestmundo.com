@@ -13,7 +13,7 @@ create table if not exists public.wachtlijst (
                  ('binnen-6-maanden', '6-12-maanden', 'later', 'al-verhuisd', 'niet-verhuizen')),
   regio        text check (regio is null or char_length(regio) <= 80),
   kinderen     smallint check (kinderen is null or kinderen between 0 and 12),
-  taal         text not null default 'nl' check (taal in ('nl', 'en', 'es')),
+  taal         text not null default 'nl' check (taal in ('nl', 'en', 'es', 'de')),
   bron         text check (bron is null or char_length(bron) <= 200),
   toestemming  boolean not null check (toestemming)
 );
