@@ -14,6 +14,7 @@ De website van Nestmundo, de gezinsapp voor emigreren met kinderen. Een statisch
 - `assets/fonts/` zelf gehoste lettertypes (Baloo 2 en Atkinson Hyperlegible, OFL); geen verzoeken naar externe lettertypediensten
 - `assets/tekening/` getekende scènes met de figuurtjes uit de app (Nesto, Mila, Teo, Kiko, oma Rosa, opa Max); gemaakt met `tools/tekeningen.py`
 - `assets/film/` zelf gehoste uitlegfilmpjes (mp4, ondertitels, poster); geen YouTube, geen cookies
+- `tools/oefenen.py` gratis oefenpagina's (tafels, topografie, vlaggen, hoofdsteden), gebouwd via `pijnpunten.py`. Het spel staat in `assets/oefenen.js` en `assets/oefenen.css`; kaarten komen uit de app (`tools/oefenkaarten.json`, met namen uit het taalpakket), vlaggen uit flag-icons (MIT) in `assets/vlaggen/`
 - `tools/sitemap.py` schrijft `sitemap.xml` (alle pagina's met canonical, met taalvarianten) en `robots.txt`; draait automatisch mee met `bouw.py`
 - `CNAME` het eigen domein nestmundo.com
 

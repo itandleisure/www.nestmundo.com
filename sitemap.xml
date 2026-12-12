@@ -123,6 +123,10 @@
     <loc>https://www.nestmundo.com/es/privacy/</loc>
   </url>
   <url>
+    <loc>https://www.nestmundo.com/hoofdsteden-quiz/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/hoofdsteden-quiz/"/>
+  </url>
+  <url>
     <loc>https://www.nestmundo.com/</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.nestmundo.com/en/"/>
@@ -160,6 +164,10 @@
   <url>
     <loc>https://www.nestmundo.com/nederlandse-schoolstof-bijhouden/</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/nederlandse-schoolstof-bijhouden/"/>
+  </url>
+  <url>
+    <loc>https://www.nestmundo.com/nie-nummer-aanvragen/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/nie-nummer-aanvragen/"/>
   </url>
   <url>
     <loc>https://www.nestmundo.com/nieuw-in-spanje/</loc>
@@ -204,7 +212,55 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/spelletjes-zonder-reclame/"/>
   </url>
   <url>
+    <loc>https://www.nestmundo.com/tafels-oefenen/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/tafels-oefenen/"/>
+  </url>
+  <url>
+    <loc>https://www.nestmundo.com/tafels-oefenen/tafel-van-1/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/tafels-oefenen/tafel-van-1/"/>
+  </url>
+  <url>
+    <loc>https://www.nestmundo.com/tafels-oefenen/tafel-van-10/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/tafels-oefenen/tafel-van-10/"/>
+  </url>
+  <url>
+    <loc>https://www.nestmundo.com/tafels-oefenen/tafel-van-2/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/tafels-oefenen/tafel-van-2/"/>
+  </url>
+  <url>
+    <loc>https://www.nestmundo.com/tafels-oefenen/tafel-van-3/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/tafels-oefenen/tafel-van-3/"/>
+  </url>
+  <url>
+    <loc>https://www.nestmundo.com/tafels-oefenen/tafel-van-4/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/tafels-oefenen/tafel-van-4/"/>
+  </url>
+  <url>
+    <loc>https://www.nestmundo.com/tafels-oefenen/tafel-van-5/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/tafels-oefenen/tafel-van-5/"/>
+  </url>
+  <url>
+    <loc>https://www.nestmundo.com/tafels-oefenen/tafel-van-6/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/tafels-oefenen/tafel-van-6/"/>
+  </url>
+  <url>
+    <loc>https://www.nestmundo.com/tafels-oefenen/tafel-van-7/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/tafels-oefenen/tafel-van-7/"/>
+  </url>
+  <url>
+    <loc>https://www.nestmundo.com/tafels-oefenen/tafel-van-8/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/tafels-oefenen/tafel-van-8/"/>
+  </url>
+  <url>
+    <loc>https://www.nestmundo.com/tafels-oefenen/tafel-van-9/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/tafels-oefenen/tafel-van-9/"/>
+  </url>
+  <url>
     <loc>https://www.nestmundo.com/testgezin/</loc>
+  </url>
+  <url>
+    <loc>https://www.nestmundo.com/topografie-oefenen/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/topografie-oefenen/"/>
   </url>
   <url>
     <loc>https://www.nestmundo.com/veilig-en-prive/</loc>
@@ -239,7 +295,15 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.nestmundo.com/de/vergleich/squla/"/>
   </url>
   <url>
+    <loc>https://www.nestmundo.com/vlaggen-quiz/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/vlaggen-quiz/"/>
+  </url>
+  <url>
     <loc>https://www.nestmundo.com/voor-ouders/</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/voor-ouders/"/>
+  </url>
+  <url>
+    <loc>https://www.nestmundo.com/wonen-in-spanje-met-kinderen/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/wonen-in-spanje-met-kinderen/"/>
   </url>
 </urlset>

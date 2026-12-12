@@ -746,11 +746,11 @@ PAGINAS["spaans-voor-ouders/"] = dict(
 
 PAGINAS["klusjes-en-zakgeld/"] = dict(
     lang="nl",
-    titel="Zakgeld en klusjes voor kinderen: per leeftijd leren omgaan met geld · Nestmundo",
-    omschrijving="Zakgeld en klusjes zonder gedoe: jij zet klusjes klaar met plaatjes, je kind vinkt af, jij keurt goed. Met een spaarpot die meegroeit met de leeftijd, van muntjes tot budgetteren en rente op rente.",
+    titel="Zakgeld per leeftijd: hoeveel geef je, en hoe koppel je het aan klusjes? · Nestmundo",
+    omschrijving="Hoeveel zakgeld geef je per leeftijd? De bedragen van het Nibud voor 6 tot 18 jaar, tips voor goede afspraken, en hoe je zakgeld koppelt aan klusjes met een spaarpot die meegroeit.",
     label="Klusjes en zakgeld",
     kaart="Wie heeft de tafel gedekt, en hoeveel zit er nog in de pot? Klusjes met plaatjes en een spaarpot die meegroeit.",
-    h1="Zakgeld en klusjes: zo leert je kind wat geld waard is",
+    h1="Zakgeld per leeftijd en klusjes: zo leert je kind wat geld waard is",
     lead="Heeft iemand de tafel gedekt? Was het zakgeld al gegeven? En hoeveel zit er nog in de pot? Met briefjes op de koelkast raak je snel het overzicht kwijt. In Nestmundo zet jij de klusjes klaar, vinkt je kind ze af, en groeit de spaarpot mee met de leeftijd.",
     film=dict(bestand="klusjes-en-zakgeld-nl", duur="PT29S", datum="2026-12-11",
               naam="Klusjes en zakgeld: zo leert je kind wat geld waard is",
@@ -759,6 +759,32 @@ PAGINAS["klusjes-en-zakgeld/"] = dict(
         dict(h="Waarom zakgeld en klusjes vaak misgaan", p=[
             "Klusjes afspreken is makkelijk, ze volhouden niet. Wie deed wat, en is het al beloond? Al snel wordt het een discussie.",
             "En geld is voor kinderen abstract. Een bedrag op een bankapp zegt een kleuter niks. Ze leren pas wat sparen is als ze zien dat de pot voller wordt, en wat kiezen is als ze het zelf mogen verdelen.",
+        ]),
+        dict(h="Hoeveel zakgeld geef je per leeftijd?", p=[
+            "Het Nibud heeft onderzocht hoeveel zakgeld kinderen in Nederland ongeveer krijgen. Basisschoolkinderen krijgen het meestal per week, middelbare scholieren per maand. Het zijn geen normen: wat past, hangt af van wat jullie te besteden hebben en wat je kind er zelf van moet betalen.",
+        ], tabel=[
+            ("6 jaar", "€ 1,20 tot € 2,30 per week"),
+            ("7 jaar", "€ 1,40 tot € 2,30 per week"),
+            ("8 jaar", "€ 1,90 tot € 2,80 per week"),
+            ("9 jaar", "€ 2,30 tot € 2,90 per week"),
+            ("10 jaar", "€ 2,30 tot € 2,80 per week"),
+            ("11 jaar", "€ 2,30 tot € 3,50 per week"),
+            ("12 jaar", "€ 2,60 tot € 4,70 per week, of € 20 tot € 22 per maand op de middelbare school"),
+            ("13 jaar", "€ 20 tot € 25 per maand"),
+            ("14 jaar", "€ 25 tot € 32 per maand"),
+            ("15 jaar", "€ 25 tot € 35 per maand"),
+            ("16 jaar", "€ 25 tot € 43 per maand"),
+            ("17 jaar", "€ 25 tot € 40 per maand"),
+            ("18 jaar", "€ 40 tot € 50 per maand"),
+        ], na=[
+            "Het Nibud noemt 6 jaar een goede leeftijd om te beginnen: dan herkennen de meeste kinderen de munten. Is je kind er eerder aan toe, of juist later? Sluit daar dan bij aan.",
+        ], bron=("https://www.nibud.nl/onderwerpen/kinderen-en-geld/zakgeld/", "Nibud, Zakgeld en kleedgeld (Kinderonderzoek 2023 en Scholierenonderzoek 2025)")),
+        dict(h="Goede afspraken over zakgeld", lijst=[
+            "Geef steeds hetzelfde bedrag, op een vaste dag.",
+            "Spreek af wat je kind er zelf van betaalt, bijvoorbeeld snoep, kleine speeltjes of cadeautjes voor vriendjes.",
+            "Op is op. Geef geen extra geld als het zakgeld halverwege de week al weg is: daar leert je kind juist van.",
+            "Kijk rond de verjaardag of het bedrag omhoog kan.",
+            "Gebruik zakgeld niet om te straffen. Wil je belonen voor extra hulp in huis? Koppel dat dan los van het vaste zakgeld aan klusjes.",
         ]),
         dict(h="Zo werken klusjes in Nestmundo", lijst=[
             "Jij maakt een klusje op je telefoon, met een eigen getekend plaatje, zoals tafel dekken, opruimen of de planten water geven.",
@@ -776,8 +802,7 @@ PAGINAS["klusjes-en-zakgeld/"] = dict(
             ("8 tot 9 jaar", "Euro's met centen, en zelf een spaardoel kiezen: “nog 2 weken sparen”."),
             ("10 tot 12 jaar", "Budgetteren met drie potjes: uitgeven, sparen en geven. Met een eigen verdeling, en zelf geld verplaatsen."),
         ], na=[
-            "Je kunt ook een vast zakgeld per week instellen, per kind.",
-            "Hoeveel zakgeld past bij welke leeftijd? Het Nibud geeft daar richtbedragen voor. Uiteindelijk bepaal jij het.",
+            "Je kunt ook een vast zakgeld per week instellen, per kind. Hoeveel, dat bepaal jij. De bedragen van het Nibud hierboven helpen bij het kiezen.",
         ]),
         dict(h="Geldwijs: rente op rente, het 8e wereldwonder", lijst=[
             "De ouderbank: jij geeft rente op het spaargeld, tussen 0 en 10% per maand, met een maximum dat jij kiest. Op de 1e van de maand komt het erbij, en de maand erna krijgt je kind ook rente over die rente.",
@@ -792,6 +817,8 @@ PAGINAS["klusjes-en-zakgeld/"] = dict(
         "Niets gaat naar buiten: alleen jullie gezin ziet de klusjes en de spaarpot.",
     ], eerlijk="Klusjes en de spaarpot werken alleen met internet, omdat jij en je kind elk op een ander toestel kijken."),
     vragen=[
+        ("Hoeveel zakgeld krijgt een kind van 8 jaar?",
+         "Volgens het Nibud krijgen kinderen van 8 jaar meestal tussen de € 1,90 en € 2,80 per week. Op 10 jaar is dat € 2,30 tot € 2,80, op 12 jaar € 2,60 tot € 4,70 per week."),
         ("Vanaf welke leeftijd kan mijn kind meedoen?",
          "Vanaf 3 jaar. Kleuters sparen muntjes en horen alles voorgelezen. Hoe ouder je kind, hoe meer het met echte bedragen doet."),
         ("Is het echt geld?",
@@ -1038,13 +1065,147 @@ PAGINAS["kinderen-van-verschillende-leeftijden/"] = dict(
 )
 
 
+PAGINAS["nie-nummer-aanvragen/"] = dict(
+    lang="nl",
+    titel="NIE-nummer aanvragen voor het hele gezin: zo werkt het · Nestmundo",
+    omschrijving="NIE-nummer aanvragen als je met kinderen naar Spanje verhuist. Wanneer bij het consulaat, wanneer in Spanje, welke papieren je meeneemt en wat er voor kinderen anders is. Stap voor stap uitgelegd.",
+    label="NIE-nummer",
+    kaart="Wanneer vraag je het aan bij het consulaat, en wanneer in Spanje? Welke papieren neem je mee, en hoe zit het met de kinderen?",
+    h1="NIE-nummer aanvragen voor het hele gezin",
+    lead="Zonder NIE-nummer kom je in Spanje niet ver: geen huurcontract, geen bankrekening, geen inschrijving op school. Maar waar vraag je het aan, en hoe zit het met de kinderen? Zo werkt het als je met je gezin naar Spanje verhuist.",
+    film=None,
+    blokken=[
+        dict(h="Wat is een NIE-nummer?", p=[
+            "NIE staat voor Número de Identidad de Extranjero: je persoonlijke nummer als buitenlander in Spanje. Het lijkt op ons BSN. Je hebt het nodig voor bijna alles wat met geld, wonen of de overheid te maken heeft: een huis huren of kopen, een bankrekening openen, werken, belasting betalen, een auto kopen, en vaak ook om je kind op school in te schrijven.",
+            "Elk gezinslid krijgt een eigen NIE-nummer, ook baby's en kinderen. Het nummer blijft je hele leven hetzelfde.",
+        ]),
+        dict(h="Consulaat of in Spanje: wat geldt voor jullie?", p=[
+            "Dit is het belangrijkste om te weten, en hier gaat het vaak mis:",
+        ], tabel=[
+            ("Je gaat in Spanje wonen", "Dan schrijf je je na aankomst in als EU-burger bij de vreemdelingendienst (Oficina de Extranjería) of de politie in jullie nieuwe woonplaats. Daarbij krijg je automatisch een NIE-nummer, op het Certificado de Registro de Ciudadano de la Unión. Dat moet binnen drie maanden na aankomst."),
+            ("Je hebt het nummer nodig vóór de verhuizing", "Bijvoorbeeld omdat je al een huis koopt of een bankrekening wilt openen. Dan kun je een los NIE-nummer aanvragen bij het Spaanse consulaat. Het consulaat in Amsterdam doet dit alleen voor mensen die korter dan drie maanden in Spanje zijn en een duidelijke reden hebben, zoals de koop van een huis."),
+            ("Je bent al in Spanje, maar woont er (nog) niet", "Dan vraag je het NIE-nummer aan bij de vreemdelingendienst of het politiebureau, met een afspraak (cita previa)."),
+        ], na=[
+            "Regels en werkwijzen verschillen per kantoor en veranderen soms. Kijk daarom altijd even op de officiële website, en bel of mail bij twijfel.",
+        ], bron=("https://www.exteriores.gob.es/Consulados/amsterdam/nl/ServiciosConsulares/Paginas/Consular/NIE.aspx", "Spaans consulaat-generaal in Amsterdam, NIE")),
+        dict(h="Stap voor stap: inschrijven als EU-burger in Spanje", lijst=[
+            "Schrijf jullie eerst in bij de gemeente (empadronamiento). Het bewijs daarvan, het certificado de empadronamiento, heb je vaak nodig bij de volgende stappen.",
+            "Maak een afspraak (cita previa) bij de vreemdelingendienst of het politiebureau voor het \"Certificado de registro de ciudadano de la UE\". Afspraken zijn in drukke regio's schaars: kijk vaak, ook vroeg in de ochtend.",
+            "Vul het formulier EX-18 in, voor elk gezinslid apart. Gebruik het formulier van de officiële website.",
+            "Betaal de leges met formulier 790, code 012, bij een Spaanse bank of online. Het gaat om een klein bedrag per persoon.",
+            "Neem je paspoort of ID-kaart mee, met een kopie, en bewijs van werk of inkomen in Spanje. Werk je niet in Spanje? Dan moet je laten zien dat je genoeg geld hebt om van te leven en een zorgverzekering hebt.",
+            "Op de afspraak krijg je het certificaat met je NIE-nummer meestal meteen mee.",
+        ]),
+        dict(h="Wat is er anders voor kinderen?", lijst=[
+            "Elk kind krijgt een eigen NIE-nummer en een eigen certificaat.",
+            "Een ouder vraagt het aan voor het kind en tekent het formulier.",
+            "Neem het paspoort of de ID-kaart van je kind mee, en je eigen paspoort of ID-kaart.",
+            "Neem een internationaal uittreksel van de geboorteakte mee (meertalig, bij je gemeente aan te vragen). Daarmee laat je zien dat je de ouder bent. Vraag het ruim voor vertrek aan.",
+            "Gaat één ouder alleen naar de afspraak? Neem dan voor de zekerheid een getekende toestemming en een kopie van het ID van de andere ouder mee.",
+        ]),
+        dict(h="Tips die veel gezinnen achteraf hadden willen weten", lijst=[
+            "Maak van alles een paar kopieën. Veel kantoren hebben geen kopieerapparaat voor bezoekers.",
+            "Ga je alles samen doen? Vraag dan bij het maken van de afspraak of er voor elk gezinslid een eigen afspraak nodig is.",
+            "Lukt het niet om een afspraak te krijgen? Een gestor (een soort administratiekantoor) kan het voor je regelen, tegen betaling.",
+            "Bewaar het certificaat goed. Het is een A4'tje en geen pasje, maar je hebt het nog vaak nodig.",
+        ]),
+    ],
+    wij=dict(h="Zo helpt Nestmundo", lijst=[
+        "In de verhuisgids staan alle stappen op een tijdlijn bij jullie vertrekdatum, met de NIE-aanvraag en de inschrijving bij de gemeente op het goede moment.",
+        "Bij elke stap staat uitleg in gewone taal en een link naar de officiële website.",
+        "Kom je er niet uit? Stel je vraag aan andere gezinnen die al in Spanje wonen. Zij zien nooit je naam.",
+        "Met \"Spaans voor ouders\" heb je de zinnen voor het loket en de afspraak op zak.",
+    ], eerlijk="Dit is uitleg, geen juridisch advies. Voor jullie eigen situatie blijft het slim om het na te vragen bij het kantoor of een gestor."),
+    vragen=[
+        ("Heeft mijn kind een NIE-nummer nodig?",
+         "Ja. Als jullie in Spanje gaan wonen, krijgt elk gezinslid een eigen NIE-nummer, ook kinderen en baby's. Je hebt het onder andere nodig voor de school en de zorg."),
+        ("Kan ik het NIE-nummer in Nederland aanvragen?",
+         "Alleen als je korter dan drie maanden in Spanje bent en een duidelijke reden hebt, zoals de koop van een huis. Ga je er wonen, dan krijg je het NIE-nummer in Spanje bij je inschrijving als EU-burger."),
+        ("Wat kost een NIE-nummer?",
+         "Je betaalt leges met formulier 790, code 012. Het gaat om een klein bedrag per persoon, rond de tien euro. Het precieze bedrag staat op het formulier."),
+        ("Hoe lang duurt het?",
+         "Bij de inschrijving als EU-burger krijg je het certificaat met je NIE-nummer meestal direct mee. Het lastigste is vaak een afspraak krijgen, dus begin daar op tijd mee."),
+    ],
+    verder=[("emigreren-naar-spanje-met-kinderen/", "Emigreren naar Spanje met kinderen: stap voor stap"), ("wonen-in-spanje-met-kinderen/", "Wonen in Spanje met kinderen"), ("spaans-voor-ouders/", "Spaanse zinnen voor ouders")],
+)
+
+PAGINAS["wonen-in-spanje-met-kinderen/"] = dict(
+    lang="nl",
+    titel="Wonen in Spanje met kinderen: school, taal, ritme en zorg · Nestmundo",
+    omschrijving="Wonen in Spanje met kinderen: hoe het Spaanse schoolsysteem werkt, welke taal je kind op school krijgt per regio, de lange zomervakantie, het dagritme en de kinderarts. Praktisch uitgelegd voor Nederlandse gezinnen.",
+    label="Wonen in Spanje",
+    kaart="Hoe werkt de Spaanse school, welke taal krijgt je kind in welke regio, en hoe ziet een dag eruit?",
+    h1="Wonen in Spanje met kinderen: wat is er anders?",
+    lead="Zon, ruimte en buiten spelen tot laat in de avond. Maar ook een ander schoolsysteem, soms een tweede taal op school, en een zomervakantie van bijna drie maanden. Dit moet je weten als je met kinderen in Spanje gaat wonen.",
+    film=None,
+    blokken=[
+        dict(h="Het Spaanse schoolsysteem", p=[
+            "Kinderen gaan in Spanje naar school in de klas van hun geboortejaar. Alle kinderen die in hetzelfde kalenderjaar zijn geboren, zitten bij elkaar. Een kind dat in december jarig is, is dus altijd een van de jongsten.",
+        ], tabel=[
+            ("Educación Infantil (3 tot 6 jaar)", "De kleuterschool. Niet verplicht, maar gratis op openbare scholen en bijna alle kinderen gaan. Kinderen beginnen in het jaar dat ze 3 worden."),
+            ("Educación Primaria (6 tot 12 jaar)", "De basisschool, zes leerjaren. Verplicht."),
+            ("ESO (12 tot 16 jaar)", "Het eerste deel van de middelbare school, vier leerjaren. Ook verplicht."),
+            ("Bachillerato of FP (16 tot 18 jaar)", "Voorbereiding op de universiteit, of een beroepsopleiding."),
+        ], na=[
+            "Je kunt kiezen uit openbare scholen (gratis), concertada-scholen (deels betaald door de overheid, met een kleine eigen bijdrage) en privé- of internationale scholen. Aanmelden voor openbare scholen gaat per regio, met vaste periodes in het voorjaar.",
+        ]),
+        dict(h="Welke taal krijgt je kind op school?", p=[
+            "Dit verschilt sterk per regio, en is voor veel gezinnen een verrassing:",
+        ], tabel=[
+            ("Andalusië, Madrid, Murcia, de Canarische Eilanden", "Les in het Spaans."),
+            ("Catalonië", "Het Catalaans is de belangrijkste voertaal op openbare scholen. Spaans krijgt je kind er ook."),
+            ("Valencia en Alicante", "Les in het Spaans en het Valenciaans (een vorm van Catalaans), de verdeling hangt af van de school."),
+            ("Balearen (Mallorca, Ibiza)", "Een groot deel van de lessen is in het Catalaans."),
+            ("Baskenland, Galicië, Navarra", "Afhankelijk van de school en het gekozen model ook les in het Baskisch of Galicisch."),
+        ], na=[
+            "Kies je voor een internationale school, dan is de voertaal meestal Engels. Wil je dat je kind snel meedoet in de buurt, dan helpt een lokale school juist enorm.",
+        ]),
+        dict(h="Het jaar en de dag zien er anders uit", lijst=[
+            "De zomervakantie is lang: van ongeveer eind juni tot begin of half september. Veel gemeentes en sportclubs organiseren zomerkampen (campamentos de verano).",
+            "Schooltijden verschillen per regio en school. Sommige scholen draaien een doorlopende ochtend tot ongeveer twee uur, andere hebben een lange middagpauze en gaan tot vijf uur.",
+            "Er wordt later gegeten. Lunch is de grote maaltijd, rond twee uur. Avondeten is vaak pas na half negen, en kinderen spelen 's avonds nog buiten.",
+            "Naast de nationale feestdagen heeft elke regio en elke gemeente eigen feestdagen. Kijk aan het begin van het schooljaar welke vrije dagen jullie school heeft.",
+        ]),
+        dict(h="Zorg voor je kinderen", lijst=[
+            "Kinderen gaan in Spanje niet naar de huisarts, maar naar een kinderarts (pediatra) in het gezondheidscentrum (centro de salud).",
+            "Om je in te schrijven bij het centro de salud heb je meestal je inschrijving bij de gemeente (empadronamiento) en een zorgkaart (tarjeta sanitaria) nodig.",
+            "Neem het vaccinatieboekje en de medische papieren van je kinderen mee. Het Spaanse vaccinatieschema is iets anders dan het Nederlandse.",
+        ]),
+        dict(h="De volgorde van de eerste weken", lijst=[
+            "Inschrijven bij de gemeente (empadronamiento): de basis voor bijna alles.",
+            "Inschrijven als EU-burger, waarbij elk gezinslid een NIE-nummer krijgt.",
+            "De school afronden: inschrijving, uniform en boeken.",
+            "Zorgkaart en kinderarts regelen.",
+            "Een Spaanse bankrekening openen.",
+        ]),
+    ],
+    wij=dict(h="Zo helpt Nestmundo", lijst=[
+        "De verhuisgids zet al deze stappen op een tijdlijn bij jullie vertrekdatum, met de officiële links erbij.",
+        "Je kind oefent elke dag een beetje Spaans (en zo nodig Engels), en houdt ondertussen zijn Nederlands en de Nederlandse schoolstof bij.",
+        "Op het prikbord per land stel je vragen aan andere gezinnen in Spanje, en vind je uitjes in de buurt.",
+        "Opa, oma en vrienden in Nederland blijven dichtbij: ze lezen voor in hun eigen stem en spelen samen een spelletje.",
+    ], eerlijk="Elke regio, gemeente en school doet dingen net anders. Gebruik deze pagina als overzicht, en check de details altijd bij de school of de gemeente."),
+    vragen=[
+        ("Op welke leeftijd gaan kinderen in Spanje naar school?",
+         "De kleuterschool (Educación Infantil) begint in het jaar dat een kind 3 wordt. Die is niet verplicht, maar bijna alle kinderen gaan. Vanaf 6 jaar is school verplicht."),
+        ("Moet mijn kind Catalaans leren?",
+         "Alleen als jullie in Catalonië, Valencia of op de Balearen gaan wonen en je kind naar een lokale school gaat. Daar is het Catalaans (of Valenciaans) een belangrijke voertaal. Kinderen pikken het meestal sneller op dan ouders verwachten."),
+        ("Hoe lang is de zomervakantie in Spanje?",
+         "Ongeveer elf weken: van eind juni tot begin of half september. De precieze data verschillen per regio."),
+        ("Mijn kind spreekt nog geen Spaans. Is dat een probleem?",
+         "Jonge kinderen leren een nieuwe taal vaak in een paar maanden. Het helpt als ze voor vertrek al wat woorden kennen, en als je thuis ook Nederlands blijft spreken. Veel scholen bieden extra taalsteun voor nieuwkomers."),
+    ],
+    verder=[("nie-nummer-aanvragen/", "NIE-nummer aanvragen voor het hele gezin"), ("kind-naar-spaanse-school/", "Je kind naar een Spaanse school"), ("nederlands-blijven-spreken/", "Nederlands blijven spreken in het buitenland")],
+)
+
+
 def bouw(g):
     e, T, SITE = g["e"], g["T"], g["SITE"]
     LOGO, LOGO_LICHT, PRIVACY = g["LOGO"], g["LOGO_LICHT"], g["PRIVACY"]
     uit = {}
     pag = dict(PAGINAS)
     for lang, o in OVERZICHT.items():
-        kaarten = [(u, x) for u, x in PAGINAS.items() if x["lang"] == lang]
+        kaarten = [(u, x) for u, x in PAGINAS.items() if x["lang"] == lang and x.get("kaart")]
         pag[o["pad"]] = dict(lang=lang, titel=o["titel"], omschrijving=o["lead"], label=o["label"], h1=o["h1"], lead=o["lead"],
                              film=None, blokken=[], wij=None, vragen=[], verder=[], kaarten=kaarten)
     for pad, d in pag.items():
@@ -1067,6 +1228,7 @@ def bouw(g):
                        "description": f["uitleg"], "thumbnailUrl": f'{SITE}assets/film/{f["bestand"]}.webp',
                        "uploadDate": f["datum"], "duration": f["duur"], "contentUrl": f'{SITE}assets/film/{f["bestand"]}.mp4',
                        "inLanguage": lang})
+        ld += d.get("ld", [])
         if d["vragen"]:
           ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": v, "acceptedAnswer": {"@type": "Answer", "text": a}} for v, a in d["vragen"]]})
@@ -1074,6 +1236,7 @@ def bouw(g):
         blokken = ""
         for b in d["blokken"]:
             inhoud = "".join(f'<p class="zacht">{e(x)}</p>' for x in b.get("p", []))
+            inhoud += b.get("html", "")
             if b.get("tabel"):
                 inhoud += ('<div class="ptabel leeftijd">' + "".join(
                     f'<div class="prow"><h3>{e(a)}</h3><div>{e(c)}</div></div>' for a, c in b["tabel"]) + "</div>")
@@ -1126,7 +1289,7 @@ def bouw(g):
 <link rel="icon" href="{p}assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{p}assets/apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.bunny.net/css?family=inter:400,500,600,700,800&display=swap">
-<link rel="stylesheet" href="{p}assets/site.css">
+<link rel="stylesheet" href="{p}assets/site.css">{f'{chr(10)}<link rel="stylesheet" href="{p}assets/oefenen.css">' if d.get("spel") else ""}
 <script>document.documentElement.classList.add('js')</script>
 {ld_html}
 </head>
@@ -1144,7 +1307,7 @@ def bouw(g):
 <span class="pill">{e(d["label"])}</span>
 <h1>{e(d["h1"])}</h1>
 <p class="lead">{e(d["lead"])}</p>
-</div></div></section>
+</div></div></section>{(chr(10) + d["spel"]) if d.get("spel") else ""}
 {film_html}
 <section class="sectie kort"><div class="wrap smal">
 {blokken}
@@ -1162,8 +1325,13 @@ def bouw(g):
 <div>{e(t["voet"])}</div>
 <div>© 2026 Nestmundo</div>
 </div></footer>
-<script src="{p}assets/effecten.js"></script>
+<script src="{p}assets/effecten.js"></script>{f'{chr(10)}<script src="{p}assets/oefenen.js" defer></script>' if d.get("spel") else ""}
 </body>
 </html>
 """
     return uit
+
+
+# Gratis oefenpagina's (tafels, topografie, vlaggen, hoofdsteden): zie oefenen.py
+import oefenen as _oefenen
+PAGINAS.update(_oefenen.PAGINAS)
