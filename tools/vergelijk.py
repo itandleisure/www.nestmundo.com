@@ -214,7 +214,7 @@ RIJEN = [
         "khan": C("j", "Veel voorleesboeken, Engelstalig", "Many read-along books, in English", "Muchos libros narrados, en inglés"),
         "fl": C("n"),
     }, False),
-    (dict(nl="Opa en oma lezen voor met hun eigen stem", en="Grandparents read aloud in their own voice", es="Los abuelos leen en voz alta con su propia voz"), {
+    (dict(nl="Familie leest voor met de eigen stem", en="Family read aloud in their own voice", es="La familia lee en voz alta con su propia voz"), {
         "nm": C("j", "Via een link in WhatsApp", "Through a WhatsApp link", "Con un enlace de WhatsApp"),
         "duo": C("n"), "squla": C("n"), "anton": C("n"),
         "khan": C("n", "Wel voorleesboeken, niet in eigen stem", "Has read-along books, not in a family voice", "Tiene libros narrados, no con voz de la familia"),
@@ -225,15 +225,15 @@ RIJEN = [
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, False),
     ("groep", dict(nl="Familie op afstand", en="Family far away", es="La familia a distancia")),
-    (dict(nl="Videobellen met opa en oma", en="Video calls with grandparents", es="Videollamadas con los abuelos"), {
+    (dict(nl="Videobellen met familie en vrienden", en="Video calls with family and friends", es="Videollamadas con familia y amigos"), {
         "nm": C("j", "Met een spelletje erbij; 5 uur video per maand", "With a game alongside; 5 hours of video a month", "Con un juego a la vez; 5 horas de vídeo al mes"),
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, True),
-    (dict(nl="Opa en oma doen mee zonder account of wachtwoord", en="Grandparents join without an account or password", es="Los abuelos participan sin cuenta ni contraseña"), {
+    (dict(nl="Familie en vrienden doen mee zonder account of wachtwoord", en="Family and friends join without an account or password", es="Familia y amigos participan sin cuenta ni contraseña"), {
         "nm": C("j", "Via WhatsApp, e-mail, sms of QR-code", "Via WhatsApp, email, text or QR code", "Por WhatsApp, email, SMS o código QR"),
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, False),
-    (dict(nl="Opa en oma zien wat de kleinkinderen leren", en="Grandparents see what the grandchildren learn", es="Los abuelos ven lo que aprenden los nietos"), {
+    (dict(nl="Familie ziet wat de kinderen leren", en="Family see what the children learn", es="La familia ve lo que aprenden los niños"), {
         "nm": C("j", "En sturen een duim, hartje of extra speeltijd", "And send a thumbs-up, a heart or extra play time", "Y envían un pulgar, un corazón o tiempo de juego extra"),
         "duo": C("n"), "squla": C("n"), "anton": C("n"), "khan": C("n"), "fl": C("n"),
     }, False),
@@ -395,21 +395,21 @@ VS_TEKST = {
         "nl": dict(
             lead="Duolingo is de bekendste taalapp ter wereld. Nestmundo is een gezinsapp voor gezinnen die emigreren. Ze lijken op elkaar, maar doen iets anders. Hier eerlijk naast elkaar.",
             zij=["Een bewezen methode, gebruikt door miljoenen mensen.", "Heel veel talen, en ook rekenen, muziek en schaken.", "Sterk voor tieners en volwassenen die zelf een taal willen leren.", "Er is een gratis versie, met reclame."],
-            wij=["Gemaakt voor jonge kinderen, ook als ze nog niet lezen.", "Spaans én Nederlands op het niveau van de Spaanse en de Nederlandse school, zodat je kind de eigen taal niet kwijtraakt.", "Leren levert echte speeltijd op, en jij bepaalt wat je kind kijkt en speelt.", "Opa en oma bellen en lezen voor, en hulp bij het emigreren, in één app voor het hele gezin."],
+            wij=["Gemaakt voor jonge kinderen, ook als ze nog niet lezen.", "Spaans én Nederlands op het niveau van de Spaanse en de Nederlandse school, zodat je kind de eigen taal niet kwijtraakt.", "Leren levert echte speeltijd op, en jij bepaalt wat je kind kijkt en speelt.", "Bellen en voorlezen met familie en vrienden, en hulp bij het emigreren, in één app voor het hele gezin."],
             kies_zij="Jij als ouder zelf Spaans wilt leren, of je tiener er een taal bij wil oefenen.",
             kies_wij="Je jonge kinderen hebt die mee verhuizen, en je één veilige plek wilt voor leren, spelen en contact met familie.",
             samen="Veel ouders leren zelf met Duolingo, terwijl de kinderen Nestmundo gebruiken. Dat werkt prima naast elkaar."),
         "en": dict(
             lead="Duolingo is the best-known language app in the world. Nestmundo is a family app for families moving abroad. They look alike, but do different things. Here they are, side by side.",
             zij=["A proven method used by millions of people.", "Many languages, plus maths, music and chess.", "Great for teens and adults who want to learn a language themselves.", "There is a free version, with ads."],
-            wij=["Made for young children, even before they can read.", "Spanish and Dutch at the level of Spanish and Dutch schools, so your child keeps their own language.", "Learning earns real play time, and you decide what your child watches and plays.", "Video calls and read-aloud with grandparents, plus help with moving abroad, in one app for the whole family."],
+            wij=["Made for young children, even before they can read.", "Spanish and Dutch at the level of Spanish and Dutch schools, so your child keeps their own language.", "Learning earns real play time, and you decide what your child watches and plays.", "Video calls and read-aloud with family and friends, plus help with moving abroad, in one app for the whole family."],
             kies_zij="You as a parent want to learn Spanish yourself, or your teenager wants to practise another language.",
             kies_wij="You have young children moving with you and want one safe place for learning, playing and staying close to family.",
             samen="Many parents learn with Duolingo themselves while the children use Nestmundo. They work fine side by side."),
         "es": dict(
             lead="Duolingo es la app de idiomas más conocida del mundo. Nestmundo es una app para familias que emigran. Se parecen, pero hacen cosas distintas. Aquí van lado a lado.",
             zij=["Un método probado que usan millones de personas.", "Muchos idiomas, y también matemáticas, música y ajedrez.", "Muy buena para adolescentes y adultos que quieren aprender un idioma.", "Tiene una versión gratis, con anuncios."],
-            wij=["Hecha para niños pequeños, incluso antes de saber leer.", "Español y neerlandés al nivel del colegio español y del neerlandés, para que tu hijo no pierda su idioma.", "Aprender da tiempo de juego real, y tú decides qué ve y a qué juega.", "Videollamadas y cuentos leídos por los abuelos, y ayuda para emigrar, en una sola app para toda la familia."],
+            wij=["Hecha para niños pequeños, incluso antes de saber leer.", "Español y neerlandés al nivel del colegio español y del neerlandés, para que tu hijo no pierda su idioma.", "Aprender da tiempo de juego real, y tú decides qué ve y a qué juega.", "Videollamadas y cuentos con familia y amigos, y ayuda para emigrar, en una sola app para toda la familia."],
             kies_zij="Tú quieres aprender español, o tu hijo adolescente quiere practicar otro idioma.",
             kies_wij="Tienes niños pequeños que se mudan contigo y quieres un solo sitio seguro para aprender, jugar y estar cerca de la familia.",
             samen="Muchos padres aprenden con Duolingo mientras los niños usan Nestmundo. Funcionan bien juntas."),
@@ -418,21 +418,21 @@ VS_TEKST = {
         "nl": dict(
             lead="Squla is in Nederland dé leerapp voor de basisschool. Nestmundo is gemaakt voor gezinnen die naar het buitenland verhuizen. Hier eerlijk naast elkaar.",
             zij=["Heel veel oefenstof voor groep 1 tot en met 8.", "Alle vakken van de Nederlandse basisschool.", "Al jaren bekend bij Nederlandse ouders en scholen."],
-            wij=["Ook Spaans, op het niveau van de Spaanse school (cursos), met uitleg in twee talen.", "Speeltijd verdienen, filmpjes en spelletjes die jij kiest, en een speeltijdklok per kind.", "Opa en oma bellen en voorlezen, klusjes, en hulp bij het emigreren.", "Eén prijs voor het hele gezin, niet per kind: €40 per jaar."],
+            wij=["Ook Spaans, op het niveau van de Spaanse school (cursos), met uitleg in twee talen.", "Speeltijd verdienen, filmpjes en spelletjes die jij kiest, en een speeltijdklok per kind.", "Bellen en voorlezen met familie en vrienden, klusjes, en hulp bij het emigreren.", "Eén prijs voor het hele gezin, niet per kind: €40 per jaar."],
             kies_zij="Je in Nederland woont en vooral extra wilt oefenen met de Nederlandse schoolstof.",
             kies_wij="Je gaat emigreren of al in het buitenland woont, en je kind de nieuwe taal wil leren zonder de eigen taal te verliezen.",
             samen="Woon je net in het buitenland en wil je de Nederlandse schoolstof heel grondig bijhouden? Dan kan Squla goed naast Nestmundo werken."),
         "en": dict(
             lead="Squla is the leading learning app for Dutch primary schools. Nestmundo is made for families moving abroad. Here they are, side by side.",
             zij=["A huge amount of practice material for years 1 to 8.", "Every subject of the Dutch primary school.", "Well known among Dutch parents and schools for years."],
-            wij=["Spanish too, at the level of Spanish schools (cursos), explained in two languages.", "Earn play time, videos and games you choose, and a play-time clock per child.", "Calls and read-aloud with grandparents, chores, and help with moving abroad.", "One price for the whole family, not per child: €40 a year."],
+            wij=["Spanish too, at the level of Spanish schools (cursos), explained in two languages.", "Earn play time, videos and games you choose, and a play-time clock per child.", "Calls and read-aloud with family and friends, chores, and help with moving abroad.", "One price for the whole family, not per child: €40 a year."],
             kies_zij="You live in the Netherlands and mostly want extra practice with Dutch school work.",
             kies_wij="You are moving abroad or already live there, and want your child to learn the new language without losing their own.",
             samen="Just moved abroad and want to keep up very thoroughly with Dutch school work? Then Squla can work well next to Nestmundo."),
         "es": dict(
             lead="Squla es la app de aprendizaje de referencia para la primaria en los Países Bajos. Nestmundo está hecha para familias que se mudan al extranjero. Aquí van lado a lado.",
             zij=["Muchísimos ejercicios para los grupos 1 a 8.", "Todas las asignaturas de la primaria neerlandesa.", "Conocida desde hace años por padres y colegios neerlandeses."],
-            wij=["También español, al nivel del colegio español (cursos), con explicaciones en dos idiomas.", "Ganar tiempo de juego, vídeos y juegos que eliges tú, y un reloj de juego por niño.", "Llamadas y cuentos con los abuelos, tareas y ayuda para emigrar.", "Un solo precio para toda la familia, no por niño: 40 € al año."],
+            wij=["También español, al nivel del colegio español (cursos), con explicaciones en dos idiomas.", "Ganar tiempo de juego, vídeos y juegos que eliges tú, y un reloj de juego por niño.", "Llamadas y cuentos con familia y amigos, tareas y ayuda para emigrar.", "Un solo precio para toda la familia, no por niño: 40 € al año."],
             kies_zij="Vives en los Países Bajos y sobre todo quieres practicar el temario escolar neerlandés.",
             kies_wij="Vas a emigrar o ya vives fuera, y quieres que tu hijo aprenda el nuevo idioma sin perder el suyo.",
             samen="¿Acabas de mudarte al extranjero y quieres seguir muy a fondo el temario neerlandés? Entonces Squla puede ir bien junto a Nestmundo."),
@@ -441,21 +441,21 @@ VS_TEKST = {
         "nl": dict(
             lead="ANTON is een grote, gratis leerapp uit Duitsland. Nestmundo is een gezinsapp voor gezinnen die emigreren. Hier eerlijk naast elkaar.",
             zij=["Gratis en zonder reclame.", "Heel veel oefeningen, volgens het Duitse leerplan.", "Sterk in Duits als tweede taal, voor kinderen die in Duitsland gaan wonen.", "Veel gebruikt op scholen."],
-            wij=["Gemaakt voor gezinnen die emigreren: de nieuwe taal en de eigen taal op schoolniveau, nu met Spaans en Nederlands.", "Leren levert echte speeltijd op, en jij bepaalt welke filmpjes en spelletjes er zijn.", "Opa en oma bellen en lezen voor, ook van ver weg.", "Hulp bij het emigreren: prikbord, uitjes en een gids per regio."],
+            wij=["Gemaakt voor gezinnen die emigreren: de nieuwe taal en de eigen taal op schoolniveau, nu met Spaans en Nederlands.", "Leren levert echte speeltijd op, en jij bepaalt welke filmpjes en spelletjes er zijn.", "Familie en vrienden bellen en lezen voor, ook van ver weg.", "Hulp bij het emigreren: prikbord, uitjes en een gids per regio."],
             kies_zij="Je naar Duitsland verhuist, of een gratis app zoekt met veel oefenstof.",
             kies_wij="Je naar het buitenland verhuist en één app wilt voor leren, spelen, familie en je nieuwe leven daar.",
             samen="ANTON is gratis, dus je kunt het gerust naast Nestmundo gebruiken."),
         "en": dict(
             lead="ANTON is a large, free learning app from Germany. Nestmundo is a family app for families moving abroad. Here they are, side by side.",
             zij=["Free and without ads.", "A huge number of exercises, following the German curriculum.", "Strong in German as a second language, for children moving to Germany.", "Widely used in schools."],
-            wij=["Made for families moving abroad: the new language and their own language at school level, starting with Spanish and Dutch.", "Learning earns real play time, and you decide which videos and games are there.", "Calls and read-aloud with grandparents, even from far away.", "Help with moving abroad: notice board, outings and a local guide."],
+            wij=["Made for families moving abroad: the new language and their own language at school level, starting with Spanish and Dutch.", "Learning earns real play time, and you decide which videos and games are there.", "Calls and read-aloud with family and friends, even from far away.", "Help with moving abroad: notice board, outings and a local guide."],
             kies_zij="You are moving to Germany, or want a free app with lots of practice material.",
             kies_wij="You are moving abroad and want one app for learning, playing, family and your new life there.",
             samen="ANTON is free, so you can happily use it next to Nestmundo."),
         "es": dict(
             lead="ANTON es una gran app de aprendizaje gratuita de Alemania. Nestmundo es una app para familias que emigran. Aquí van lado a lado.",
             zij=["Gratis y sin anuncios.", "Muchísimos ejercicios, según el temario alemán.", "Fuerte en alemán como segunda lengua, para niños que se mudan a Alemania.", "Muy usada en colegios."],
-            wij=["Hecha para familias que emigran: el nuevo idioma y el propio a nivel escolar, empezando por español y neerlandés.", "Aprender da tiempo de juego real, y tú decides qué vídeos y juegos hay.", "Llamadas y cuentos leídos por los abuelos, aunque estén lejos.", "Ayuda para emigrar: tablón, salidas y una guía por región."],
+            wij=["Hecha para familias que emigran: el nuevo idioma y el propio a nivel escolar, empezando por español y neerlandés.", "Aprender da tiempo de juego real, y tú decides qué vídeos y juegos hay.", "Llamadas y cuentos con familia y amigos, aunque estén lejos.", "Ayuda para emigrar: tablón, salidas y una guía por región."],
             kies_zij="Te mudas a Alemania, o buscas una app gratis con muchos ejercicios.",
             kies_wij="Te mudas al extranjero y quieres una sola app para aprender, jugar, la familia y tu nueva vida allí.",
             samen="ANTON es gratis, así que puedes usarla tranquilamente junto a Nestmundo."),

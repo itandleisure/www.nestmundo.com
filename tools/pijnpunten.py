@@ -165,7 +165,7 @@ PAGINAS["veilig-en-prive/"] = dict(
         ("Ziet Nestmundo wat mijn kind doet?",
          "Alleen wat nodig is om de app te laten werken: het niveau, de stickers en hoeveel speeltijd er nog is. Dat ziet alleen jullie gezin."),
         ("Kan een vreemde contact zoeken met mijn kind?",
-         "Nee. Kinderen kunnen alleen contact hebben met mensen die jij hebt goedgekeurd, zoals opa en oma. Lessen met een taalcoach gaan alleen via de app, en jij kijkt mee."),
+         "Nee. Kinderen kunnen alleen contact hebben met mensen die jij hebt goedgekeurd, zoals familie en vrienden. Lessen met een taalcoach gaan alleen via de app, en jij kijkt mee."),
         ("Wat gebeurt er als ik stop?",
          "Verwijder je je account, dan halen we alles van je gezin direct weg: profielen, voortgang, foto's, opnames en berichten. Alleen facturen bewaren we langer, omdat de wet dat vraagt."),
     ],
@@ -624,7 +624,7 @@ PAGINAS["nieuw-in-spanje/"] = dict(
     ], eerlijk="De eerste plekken liggen rond Málaga. Speeltuinen, minigolf en bowlingbanen uit OpenStreetMap staan er overal bij. Hoe meer gezinnen plekken toevoegen, hoe voller de kaart wordt."),
     vragen=[
         ("Kunnen mijn kinderen de kaart en de community zien?",
-         "Nee. De uitjeskaart en de community zijn alleen voor ouders. Opa en oma kunnen de uitjeskaart wel bekijken."),
+         "Nee. De uitjeskaart en de community zijn alleen voor ouders. Familie en vrienden kunnen de uitjeskaart wel bekijken."),
         ("Wie ziet de plekken die ik toevoeg?",
          "Alle gezinnen in Nestmundo, maar niemand ziet wie een plek of een duimpje gaf."),
         ("Hoe werkt het vertalen?",
@@ -948,9 +948,9 @@ PAGINAS["minder-scherm-meer-papier/"] = dict(
 PAGINAS["een-prijs-per-gezin/"] = dict(
     lang="nl",
     titel="Eén abonnement voor het hele gezin · Nestmundo",
-    omschrijving="Geen abonnement per kind. Nestmundo is één prijs voor het hele gezin: leren, spelletjes, voorlezen en de verhuisgids, voor 40 euro per jaar. Opa en oma gratis.",
+    omschrijving="Geen abonnement per kind. Nestmundo is één prijs voor het hele gezin: leren, spelletjes, voorlezen en de verhuisgids, voor 40 euro per jaar. Familie en vrienden gratis.",
     label="Eén prijs per gezin",
-    kaart="Geen abonnement per kind: één prijs voor het hele gezin, en opa en oma doen gratis mee.",
+    kaart="Geen abonnement per kind: één prijs voor het hele gezin, en familie en vrienden doen gratis mee.",
     h1="Eén prijs, voor het hele gezin",
     lead="Een leerapp voor de oudste, een taalapp voor de jongste, nog iets voor jezelf. Bij drie kinderen loopt dat snel op. Nestmundo is één abonnement voor het hele gezin.",
     film=dict(bestand="een-prijs-per-gezin-nl", duur="PT29S", datum="2026-12-11",
@@ -963,7 +963,7 @@ PAGINAS["een-prijs-per-gezin/"] = dict(
         dict(h="Wat je bij Nestmundo betaalt", tabel=[
             ("Gezin", "40 euro per jaar, of 5 euro per maand. Voor 2 ouders en 3 kinderen."),
             ("Extra kind", "10 euro per jaar, of 2 euro per maand."),
-            ("Opa en oma", "Gratis."),
+            ("Familie en vrienden", "Gratis."),
             ("Vriendjes", "Gratis samen spelen, ook vriendjes in Nederland. Met een uitnodiging van jou."),
             ("Proberen", "De eerste 14 dagen gratis."),
         ], na=[
@@ -979,13 +979,13 @@ PAGINAS["een-prijs-per-gezin/"] = dict(
     wij=dict(h="Zo doet Nestmundo het", lijst=[
         "Eén prijs voor het hele gezin, geen abonnement per kind.",
         "Geen reclame en geen aankopen in de app.",
-        "Opa en oma doen gratis mee, en vriendjes spelen gratis samen met je kind.",
+        "Familie en vrienden doen gratis mee, en vriendjes spelen gratis samen met je kind.",
     ], eerlijk="Prijzen onder voorbehoud: Nestmundo is nog in ontwikkeling. Taallessen met een coach betaal je apart."),
     vragen=[
         ("Wat als we meer dan drie kinderen hebben?",
          "Elk extra kind kost 10 euro per jaar, of 2 euro per maand."),
-        ("Betalen opa en oma mee?",
-         "Nee, opa en oma tellen gratis mee."),
+        ("Betalen familie en vrienden mee?",
+         "Nee, familie en vrienden doen gratis mee."),
         ("Kunnen vriendjes in Nederland meespelen?",
          "Ja. Je maakt een uitnodiging voor een vriendje zonder Nestmundo. Die ouders maken een gratis account, en de kinderen kunnen samen spelen. Alleen vriendjes die jullie allebei goedkeuren."),
         ("Kan ik het eerst proberen?",
