@@ -58,6 +58,39 @@ def huis_es(x, y, w, h, deur=C['lucht']):
             f'<rect x="{x+w*.15:.0f}" y="{y-h+26}" width="{w*.24:.0f}" height="26" rx="12" fill="{C["luchtL"]}"/>'
             f'<rect x="{x+w*.58:.0f}" y="{y-46}" width="{w*.26:.0f}" height="46" rx="{w*.13:.0f}" fill="{deur}"/>')
 
+def huis_uk(x, y, w, h, kl, deur):
+    """Rijtjeshuis van baksteen met schoorsteen en witte schuiframen."""
+    return (f'<rect x="{x}" y="{y-h}" width="{w}" height="{h}" fill="{kl}"/>'
+            f'<path d="M{x-6} {y-h} L{x+w/2} {y-h-40} L{x+w+6} {y-h}Z" fill="{C["diep"]}"/>'
+            f'<rect x="{x+w*.66:.0f}" y="{y-h-46}" width="16" height="30" fill="{kl}"/><rect x="{x+w*.66-2:.0f}" y="{y-h-50}" width="20" height="6" fill="{C["diep"]}"/>'
+            + ''.join(f'<rect x="{x+w*.16+c*w*.4:.0f}" y="{y-h+16+r*44}" width="{w*.28:.0f}" height="30" rx="2" fill="#fff" stroke="#f3efe6" stroke-width="3"/><path d="M{x+w*.16+c*w*.4:.0f} {y-h+31+r*44} h{w*.28:.0f}" stroke="{kl}" stroke-width="2"/>' for r in range(int((h-50)//44)) for c in range(2))
+            + f'<rect x="{x+w*.36:.0f}" y="{y-42}" width="{w*.28:.0f}" height="42" rx="{w*.14:.0f}" fill="{deur}"/>')
+
+def telefooncel(x, y, s=1):
+    return (f'<g transform="translate({x},{y}) scale({s})"><rect x="-22" y="-112" width="44" height="112" rx="4" fill="#d1242f"/>'
+            f'<path d="M-24 -112 Q0 -126 24 -112Z" fill="#d1242f"/><rect x="-16" y="-104" width="32" height="8" rx="2" fill="#fff"/>'
+            + ''.join(f'<rect x="{-15+c*11}" y="{-90+r*14}" width="8" height="10" fill="{C["luchtL"]}"/>' for r in range(5) for c in range(3))
+            + '</g>')
+
+def klokkentoren(x, y, s=1):
+    return (f'<g transform="translate({x},{y}) scale({s})"><rect x="-18" y="-190" width="36" height="190" fill="#d8c08f"/>'
+            f'<rect x="-22" y="-200" width="44" height="40" fill="#cdb27c"/><circle cx="0" cy="-180" r="13" fill="#fff" stroke="{C["diep"]}" stroke-width="3"/>'
+            f'<path d="M0 -180 v-8 M0 -180 h6" stroke="{C["diep"]}" stroke-width="2.5"/><path d="M-22 -200 L0 -250 L22 -200Z" fill="{C["diep"]}"/></g>')
+
+def vlag(x, y, soort):
+    """Vlag aan een paal met de voet op (x, y)."""
+    if soort == 'nl':
+        doek = '<rect width="84" height="18" fill="#ae1c28"/><rect y="18" width="84" height="18" fill="#fff"/><rect y="36" width="84" height="18" fill="#21468b"/>'
+    elif soort == 'es':
+        doek = '<rect width="84" height="14" fill="#c60b1e"/><rect y="14" width="84" height="28" fill="#ffc400"/><rect y="42" width="84" height="14" fill="#c60b1e"/>'
+    else:  # Verenigd Koninkrijk
+        doek = ('<svg width="84" height="42" viewBox="0 0 60 30"><clipPath id="uk-s"><path d="M0 0v30h60V0z"/></clipPath><clipPath id="uk-t"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath>'
+                '<g clip-path="url(#uk-s)"><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/>'
+                '<path d="M0 0l60 30m0-30L0 30" clip-path="url(#uk-t)" stroke="#c8102e" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/>'
+                '<path d="M30 0v30M0 15h60" stroke="#c8102e" stroke-width="6"/></g></svg>')
+    return (f'<g transform="translate({x},{y})"><rect x="-4" y="-150" width="8" height="150" rx="3" fill="{C["diep"]}"/>'
+            f'<g transform="translate(4,-148)">{doek}</g></g>')
+
 def palm(x, y, s=1):
     return (f'<g transform="translate({x},{y}) scale({s})"><path d="M0 0 C 6 -60, -4 -120, 10 -170" stroke="{C["houtD"]}" stroke-width="14" fill="none" stroke-linecap="round"/>'
             + ''.join(f'<path d="M10 -170 q{dx*.5} {dy-30} {dx} {dy}" stroke="{C["blad"]}" stroke-width="16" fill="none" stroke-linecap="round"/>' for dx, dy in [(-80, 10), (80, 0), (-60, -40), (60, -50), (0, -70)])
@@ -77,14 +110,19 @@ def bel(x, y, tekst, kl="#fff", ink=C['navy'], staart='l', fs=30):
 S = {}
 
 # 1. Op reis: het nest gaat mee (cover)
-S['cover'] = svg(''.join([
+def cover(van='nl'):
+    """De voorplaat: het gezin op reis van het oude land (van) naar Spanje."""
+    vertrek = ([molen(90, 440, .78), huis_nl(170, 452, 70, 150, C['terra']), huis_nl(244, 452, 64, 124, C['navy']), huis_nl(312, 452, 70, 140, C['houtD']), huis_nl(386, 456, 58, 110, C['terraD'])]
+               if van == 'nl' else
+               [klokkentoren(70, 452, .9), huis_uk(120, 456, 86, 130, '#b5563a', C['navy']), huis_uk(206, 456, 86, 130, '#a14b33', C['blad']), huis_uk(292, 456, 86, 130, '#b5563a', C['honing']), telefooncel(410, 462, .9)])
+    return svg(''.join([
     f'<circle cx="1110" cy="120" r="62" fill="{C["honing"]}"/>', wolk(120, 110, 170), wolk(560, 70, 130, .9), wolk(860, 170, 110, .8),
     # zee in het midden
     f'<rect x="0" y="430" width="1280" height="160" fill="{C["zee"]}"/>',
     ''.join(f'<path d="M{x} {y} q14 -10 28 0 t28 0" stroke="#fff" stroke-width="4" fill="none" opacity=".7" stroke-linecap="round"/>' for x, y in [(520, 470), (640, 500), (760, 465), (590, 540), (720, 550)]),
-    # Nederland links
+    # het oude land links
     f'<path d="M0 470 C 120 430, 300 420, 470 452 L470 600 H0Z" fill="{C["gras"]}"/>',
-    molen(90, 440, .78), huis_nl(170, 452, 70, 150, C['terra']), huis_nl(244, 452, 64, 124, C['navy']), huis_nl(312, 452, 70, 140, C['houtD']), huis_nl(386, 456, 58, 110, C['terraD']),
+    *vertrek,
     # Spanje rechts
     f'<path d="M800 452 C 940 410, 1120 400, 1280 420 L1280 600 H800Z" fill="{C["zand"]}"/>',
     huis_es(880, 446, 90, 86), huis_es(980, 436, 110, 112, C['blad']), huis_es(1100, 432, 84, 80), huis_es(1186, 430, 80, 120, C['terra']), palm(920, 446, .9), palm(1250, 440, .7),
@@ -95,9 +133,9 @@ S['cover'] = svg(''.join([
     f'<path d="M0 560 C 300 540, 900 540, 1280 560 V720 H0Z" fill="{C["gras2"]}"/>',
     f'<path d="M0 640 C 300 600, 900 600, 1280 630 V720 H0Z" fill="#f1dcb6"/>',
     route("M40 672 C 360 628, 900 628, 1240 660", C['terra'], 7),
-    # vlaggen: van Nederland naar Spanje
-    f'<g transform="translate(455,470)"><rect x="-4" y="-150" width="8" height="150" rx="3" fill="{C["diep"]}"/><g transform="translate(4,-148)"><rect width="84" height="18" fill="#ae1c28"/><rect y="18" width="84" height="18" fill="#fff"/><rect y="36" width="84" height="18" fill="#21468b"/></g></g>',
-    f'<g transform="translate(835,456)"><rect x="-4" y="-150" width="8" height="150" rx="3" fill="{C["diep"]}"/><g transform="translate(4,-148)"><rect width="84" height="14" fill="#c60b1e"/><rect y="14" width="84" height="28" fill="#ffc400"/><rect y="42" width="84" height="14" fill="#c60b1e"/></g></g>',
+    # vlaggen: van het oude land naar Spanje
+    vlag(455, 470, van),
+    vlag(835, 456, 'es'),
     # het gezin onderweg
     fig('kiko', 860, 690, 1.0, flip=True),
     fig('teo', 690, 694, 1.2),
@@ -105,6 +143,8 @@ S['cover'] = svg(''.join([
     fig('nesto', 560, 508, .62),
     fig('mila', 440, 700, 1.4),
 ]))
+
+S['cover'] = cover('nl')
 
 # 2. Schermtijd: Teo op de bank met de tablet, de speeltijdklok aan de muur
 TABLET_APP = (f'<path d="M0 120 C 60 96, 120 104, 200 92 V200 H0Z" fill="{C["gras"]}"/><circle cx="170" cy="30" r="14" fill="{C["honing"]}"/>'
@@ -212,8 +252,30 @@ S['klusjes'] = svg(''.join([
     fig('kiko', 330, 690, 1.05),
 ]))
 
+# Teksten in de tekeningen per taal van de website. Nederlands staat in de scènes zelf.
+# De taal-scène toont een Nederlands gezin dat Spaans leert; op de Engelse site een Engels gezin.
+VERTAAL = {
+    'en': {'>Hoi Teo!<': '>Hi Teo!<', '>nog 20 minuten<': '>20 minutes left<', "'Hoi... ¡hola!'": "'Hi... ¡hola!'",
+           '>hola = hoi<': '>hola = hi<', '>Utrecht<': '>Leeds<', '>Paar!<': '>A pair!<', '>Klusjes<': '>Chores<', "'Goed gedaan!'": "'Well done!'"},
+    'es': {'>Hoi Teo!<': '>¡Hola, Teo!<', '>nog 20 minuten<': '>quedan 20 minutos<', '>Paar!<': '>¡Pareja!<',
+           '>Klusjes<': '>Tareas<', "'Goed gedaan!'": "'¡Muy bien!'"},
+}
+
 UIT = HIER / 'tekening-svg'
+
 os.makedirs(UIT, exist_ok=True)
 for k, v in S.items():
     open(UIT / f'{k}.svg', 'w').write(v)
+# Per taal alleen de scènes die echt anders zijn: <naam>-en.svg, <naam>-es.svg
+SCENES = {'nl': S}
+for taal, tabel in VERTAAL.items():
+    for k, v in S.items():
+        if k == 'cover':
+            v = cover('uk') if taal == 'en' else v
+        else:
+            for oud, nieuw in tabel.items():
+                v = v.replace(oud, nieuw)
+        if v != S[k]:
+            open(UIT / f'{k}-{taal}.svg', 'w').write(v)
+            print(f'{k}-{taal}')
 print(list(S))

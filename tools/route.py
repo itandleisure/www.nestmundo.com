@@ -12,6 +12,8 @@ Stijl staat in assets/route.css, beweging in assets/route.js.
 """
 import html as _html
 import re
+from pathlib import Path
+_ROOT = Path(__file__).resolve().parent.parent
 
 # Pictogrammen in de stempels (viewBox 0 0 28 28, lijn). Sleutel = woorden in het label, in alle talen.
 _I = {
@@ -60,7 +62,7 @@ _ALT = {
            "opaoma": "Getekend: Mila en Teo videobellen met oma Rosa en opa Max, met een spelletje erbij",
            "contacten": "Getekend: Mila, Teo en Lina spelen op het strand",
            "klusjes": "Getekend: Teo dekt de tafel, op het klusjesbord staan al twee vinkjes"},
-    "en": {"cover": "Illustration: Mila, Teo and Kiko the dog on their way from the Netherlands to Spain, with Nesto in his nest on the suitcase",
+    "en": {"cover": "Illustration: Mila, Teo and Kiko the dog on their way from the United Kingdom to Spain, with Nesto in his nest on the suitcase",
            "schermtijd": "Illustration: Teo on the sofa with the tablet, the play-time clock on the wall",
            "taal": "Illustration: Mila and Lina, the girl next door, practise Spanish together at the table",
            "opaoma": "Illustration: Mila and Teo on a video call with grandma Rosa and grandpa Max, playing a game",
@@ -143,16 +145,20 @@ def stijl(doc, pad):
         doc = re.sub(rf'<div class="glas {g}[^"]*"><b>(.*?)</b><span>(.*?)</span></div>',
                      rf'<div class="glas {g}"><span class="stempel s-{kleur} mini" style="--rot:{rot}deg"><span class="regels"><small>\2</small>\1</span></span></div>', doc)
 
-    # getekende scenes in plaats van AI-foto's
+    # getekende scenes in plaats van AI-foto's; per taal een eigen versie als die er is (cover-en.webp)
+    def bestand(naam):
+        eigen = f"{naam}-{lang}"
+        return eigen if (_ROOT / "assets" / "tekening" / f"{eigen}.webp").exists() else naam
+
     def tekening(m):
         cls, pre, naam, rest = m.group(1), m.group(2), m.group(3), m.group(4)
         alt = _ALT[lang].get(naam)
         if not alt:
             return m.group(0)
         rest = re.sub(r'\s*style="[^"]*"', "", rest)
-        return f'<img class="{cls} tekening" src="{pre}assets/tekening/{naam}.webp" alt="{_html.escape(alt)}"{rest}>'
+        return f'<img class="{cls} tekening" src="{pre}assets/tekening/{bestand(naam)}.webp" alt="{_html.escape(alt)}"{rest}>'
     doc = re.sub(r'<img class="(foto[^"]*)" src="((?:\.\./)*)assets/foto/(\w+)\.webp" alt="[^"]*"([^>]*)>', tekening, doc)
-    doc = re.sub(r'assets/foto/(cover|schermtijd|taal|opaoma|contacten|klusjes)\.webp', r'assets/tekening/\1.webp', doc)
+    doc = re.sub(r'assets/foto/(cover|schermtijd|taal|opaoma|contacten|klusjes)\.webp', lambda m: f'assets/tekening/{bestand(m.group(1))}.webp', doc)
 
     # Nesto vliegt mee langs de route
     if '<main id="inhoud">' in doc:
