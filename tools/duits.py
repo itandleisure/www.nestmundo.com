@@ -7,6 +7,10 @@ Codes (zoals 'binnen-6-maanden'), bestandsnamen, prijzen en getallen blijven zoa
 import re
 
 DE = {
+    "Invitations and partners": "Einladungen und Partner",
+    "Which code brought a family in, and the payments in the first year (without names). For partners: name, email, company, company or VAT number and IBAN.": "Mit welchem Code eine Familie gekommen ist und die Zahlungen im ersten Jahr (ohne Namen). Von Partnern: Name, E-Mail, Unternehmen, Handelsregister- oder USt-IdNr. und IBAN.",
+    "For the discount, the free month and the commission.": "Für den Rabatt, den Gratismonat und die Provision.",
+    "As long as the code runs; accounts 7 years.": "Solange der Code läuft; Buchhaltung 7 Jahre.",
     "Nestmundo · the family app for moving abroad with children": "Nestmundo · die Familien-App zum Auswandern mit Kindern",
     "Children learn the new language through play, parents plan the move step by step, and family and friends, like grandma and grandpa, stay close. Games without ads. Become one of the first 250 founder families.":
         "Kinder lernen spielerisch die neue Sprache, Eltern planen den Umzug Schritt für Schritt, und Familie und Freunde wie Oma und Opa bleiben nah. Spiele ohne Werbung. Werde eine der ersten 250 Gründerfamilien.",

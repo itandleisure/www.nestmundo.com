@@ -18,6 +18,8 @@ De website van Nestmundo, de gezinsapp voor emigreren met kinderen. Een statisch
 - `tools/sitemap.py` schrijft `sitemap.xml` (alle pagina's met canonical, met taalvarianten) en `robots.txt`; draait automatisch mee met `bouw.py`
 - `assets/meting.js` eigen bezoekersteller en heatmap, zonder cookies, IP-adres of ID (niets bij Google of Hotjar). Wordt door `route.py` op elke pagina gezet en schrijft via twee databasefuncties naar Supabase; de cijfers staan in Beheer onder Websitebezoek. Respecteert Do Not Track en Global Privacy Control
 - `tools/werkgevers.py` pagina voor werkgevers (NL `werkgevers/`, EN `en/employers/`, ES `es/empresas/`, DE `de/arbeitgeber/`): Nestmundo als arbeidsvoorwaarde voor expatgezinnen, staffels en offerteaanvraag. Het formulier (`assets/werkgevers.js`) schrijft naar de tabel `werkgever_offertes` (migratie in Nestmundo.com-app); aanvragen staan in beheer onder Werkgevers
+- `tools/partners.py` partnerprogramma (NL `partners/`, EN `en/partners/`, ES `es/socios/`, DE `de/partner/`): bloggers, scholen, makelaars en relocatiebureaus brengen gezinnen aan met een eigen code (gezin €10 korting op het eerste jaar, partner 20% commissie). Het formulier (`assets/partners.js`) schrijft naar `aanbreng_aanmeldingen` (migratie in Nestmundo.com-app); aanmeldingen staan in beheer onder Aanbrengers
+- `assets/ref.js` uitnodigingslink `?ref=CODE`: balkje met de korting en de code gaat mee in de links naar andere pagina's en de app. Geen cookies of opslag; staat via `route.py` op elke pagina
 - `CNAME` het eigen domein nestmundo.com
 
 De illustraties zijn getekend met de figuurtjes uit de app; de schermen zijn voorbeelden met een verzonnen gezin.

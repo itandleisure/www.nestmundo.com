@@ -15,6 +15,13 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.nestmundo.com/de/"/>
   </url>
   <url>
+    <loc>https://www.nestmundo.com/de/partner/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/partners/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nestmundo.com/en/partners/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.nestmundo.com/es/socios/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.nestmundo.com/de/partner/"/>
+  </url>
+  <url>
     <loc>https://www.nestmundo.com/de/privacy/</loc>
   </url>
   <url>
@@ -96,6 +103,13 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.nestmundo.com/de/"/>
   </url>
   <url>
+    <loc>https://www.nestmundo.com/en/partners/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/partners/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nestmundo.com/en/partners/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.nestmundo.com/es/socios/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.nestmundo.com/de/partner/"/>
+  </url>
+  <url>
     <loc>https://www.nestmundo.com/en/privacy/</loc>
   </url>
   <url>
@@ -142,6 +156,13 @@
   </url>
   <url>
     <loc>https://www.nestmundo.com/es/privacy/</loc>
+  </url>
+  <url>
+    <loc>https://www.nestmundo.com/es/socios/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/partners/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nestmundo.com/en/partners/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.nestmundo.com/es/socios/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.nestmundo.com/de/partner/"/>
   </url>
   <url>
     <loc>https://www.nestmundo.com/hoofdsteden-quiz/</loc>
@@ -212,6 +233,13 @@
   </url>
   <url>
     <loc>https://www.nestmundo.com/over-ons/</loc>
+  </url>
+  <url>
+    <loc>https://www.nestmundo.com/partners/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.nestmundo.com/partners/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nestmundo.com/en/partners/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.nestmundo.com/es/socios/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.nestmundo.com/de/partner/"/>
   </url>
   <url>
     <loc>https://www.nestmundo.com/privacy/</loc>

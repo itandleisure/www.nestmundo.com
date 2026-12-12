@@ -590,6 +590,7 @@ import pijnpunten
 import testgezin
 import overons
 import werkgevers
+import partners
 import route
 VERGELIJK_PAGINAS, VTABEL = None, None
 
@@ -784,7 +785,7 @@ def pagina(lang):
 </main>
 
 <footer><div class="wrap">
-<div class="voet-rij"><span class="logo">{LOGO}</span><span>www.nestmundo.com · {voettalen} · <a href="{p}{TAALPAD[lang]}privacy/">{e(PRIVACY[lang]["menu"])}</a>{(' · <a href="' + p + 'over-ons/">Over ons</a>') if lang == "nl" else ""}{werkgevers.voet_link(lang, p)}</span></div>
+<div class="voet-rij"><span class="logo">{LOGO}</span><span>www.nestmundo.com · {voettalen} · <a href="{p}{TAALPAD[lang]}privacy/">{e(PRIVACY[lang]["menu"])}</a>{(' · <a href="' + p + 'over-ons/">Over ons</a>') if lang == "nl" else ""}{werkgevers.voet_link(lang, p)}{partners.voet_link(lang, p)}</span></div>
 <div>{e(t["voet"])}</div>
 <div>© 2026 Nestmundo</div>
 </div></footer>
@@ -817,6 +818,7 @@ PRIVACY = {
             ('Vragen in de verhuisgids', 'Je vraag of antwoord. Telefoonnummers, e-mailadressen, links en de namen van je gezin halen we er automatisch uit.', 'Om andere gezinnen iets te vragen over de verhuizing.', 'Tot jij het verwijdert. Stop je met Nestmundo, dan blijft het staan zonder naam, tenzij je kiest om alles te wissen.'),
             ('Taallessen', 'Wanneer de les is en met welke coach. Lessen worden nooit opgenomen.', 'Om lessen te plannen en af te rekenen.', 'Zolang je account bestaat.'),
             ('Betalingen', 'Wie betaald heeft en welk abonnement. Kaart- en bankgegevens regelt de betaalprovider; die zien wij niet.', 'Voor je abonnement en de facturen.', 'Facturen 7 jaar, omdat de wet dat vraagt.'),
+            ('Uitnodigen en partners', 'Met welke code een gezin is aangebracht, en de betalingen in het eerste jaar (zonder naam). Van partners: naam, e-mail, bedrijf, KvK- of btw-nummer en IBAN.', 'Voor de korting, de gratis maand en de commissie.', 'Zolang de code loopt; boekhouding 7 jaar.'),
             ('Prikbord', 'Je bericht met een plaatsnaam. Je voornaam alleen als je dat aanvinkt, anders staat er “Een gezin”. Nummers, e-mailadressen, links en namen uit je gezin halen we uit openbare berichten. Je nummer delen kan alleen in een privéreactie die alleen jullie twee zien.', 'Om iets te vragen of aan te bieden aan andere ouders. Kinderen kunnen niet op het prikbord.', 'Een bericht verdwijnt na 60 dagen.'),
             ('Videobellen met familie en vrienden', 'Niets van het gesprek: er wordt nooit iets opgenomen. Wel hoeveel minuten er gebeld is, voor de 5 uur video per maand.', 'Zodat we het tegoed kunnen bijhouden. Jij zet per familielid of vriend en per kind aan of ze mogen bellen.', 'Het tegoed per maand.')],
         diensten_h='Welke diensten we gebruiken, en wat zij krijgen', diensten_i='Je gegevens staan in onze eigen database. Voor een paar onderdelen werken we met een andere dienst. Die krijgt alleen wat nodig is, nooit meer.', diensten_k=('Dienst', 'Waar'),
@@ -862,6 +864,7 @@ PRIVACY = {
             ('Questions in the moving guide', "Your question or answer. We automatically remove phone numbers, email addresses, links and your family's names.", 'To ask other families about the move.', 'Until you delete it. If you leave Nestmundo, it stays without your name, unless you choose to delete everything.'),
             ('Language lessons', 'When the lesson is and with which coach. Lessons are never recorded.', 'To plan and pay for lessons.', 'As long as your account exists.'),
             ('Payments', 'Who paid and which plan. Card and bank details are handled by the payment provider; we never see them.', 'For your subscription and invoices.', 'Invoices 7 years, because the law requires it.'),
+            ('Invitations and partners', 'Which code brought a family in, and the payments in the first year (without names). For partners: name, email, company, company or VAT number and IBAN.', 'For the discount, the free month and the commission.', 'As long as the code runs; accounts 7 years.'),
             ('Notice board', 'Your post with a place name. Your first name only if you tick the box, otherwise it says “A family”. We remove numbers, email addresses, links and the names of your family from public posts. You can only share your number in a private reply that only the two of you see.', 'To ask for or offer something to other parents. Children cannot use the notice board.', 'A post disappears after 60 days.'),
             ('Video calls with family and friends', 'Nothing of the call: nothing is ever recorded. Only how many minutes were used, for the 5 hours of video a month.', 'To keep track of the allowance. You choose per family member or friend and per child whether they may call.', 'The allowance per month.')],
         diensten_h='Which services we use, and what they get', diensten_i='Your data is in our own database. For a few parts we work with another service. It only gets what it needs, never more.', diensten_k=('Service', 'Where'),
@@ -907,6 +910,7 @@ PRIVACY = {
             ('Preguntas en la guía de mudanza', 'Tu pregunta o respuesta. Quitamos automáticamente teléfonos, correos, enlaces y los nombres de tu familia.', 'Para preguntar a otras familias sobre la mudanza.', 'Hasta que la borres. Si dejas Nestmundo, se queda sin tu nombre, salvo que elijas borrarlo todo.'),
             ('Clases de idioma', 'Cuándo es la clase y con qué profesor. Las clases nunca se graban.', 'Para planificar y pagar las clases.', 'Mientras exista tu cuenta.'),
             ('Pagos', 'Quién pagó y qué plan. Los datos de tarjeta y banco los gestiona el proveedor de pagos; nosotros no los vemos.', 'Para tu suscripción y las facturas.', 'Facturas 7 años, porque lo exige la ley.'),
+            ('Invitaciones y socios', 'Con qué código llegó una familia y los pagos del primer año (sin nombres). De los socios: nombre, correo, empresa, NIF o número de IVA e IBAN.', 'Para el descuento, el mes gratis y la comisión.', 'Mientras el código esté activo; contabilidad 7 años.'),
             ('Tablón', 'Tu anuncio con el nombre de un lugar. Tu nombre solo si marcas la casilla; si no, pone “Una familia”. Quitamos teléfonos, correos, enlaces y los nombres de tu familia de los anuncios públicos. Tu número solo se puede compartir en una respuesta privada que solo veis los dos.', 'Para pedir u ofrecer algo a otros padres. Los niños no pueden usar el tablón.', 'Un anuncio desaparece a los 60 días.'),
             ('Videollamadas con familia y amigos', 'Nada de la llamada: nunca se graba nada. Solo cuántos minutos se han usado, para las 5 horas de vídeo al mes.', 'Para llevar la cuenta del saldo. Tú decides por familiar o amigo y por hijo si pueden llamar.', 'El saldo por mes.')],
         diensten_h='Qué servicios usamos y qué reciben', diensten_i='Tus datos están en nuestra propia base de datos. Para algunas partes trabajamos con otro servicio. Solo recibe lo que necesita, nunca más.', diensten_k=('Servicio', 'Dónde'),
@@ -1017,7 +1021,7 @@ def privacy_pagina(lang):
 
 
 VERGELIJK_PAGINAS, VTABEL = vergelijk.bouw(globals())
-for pad, inhoud in {**testgezin.bouw(globals()), **overons.bouw(globals()), **werkgevers.bouw(globals())}.items():
+for pad, inhoud in {**testgezin.bouw(globals()), **overons.bouw(globals()), **werkgevers.bouw(globals()), **partners.bouw(globals())}.items():
     uit = ROOT / pad
     uit.parent.mkdir(parents=True, exist_ok=True)
     uit.write_text(route.stijl(inhoud, pad), encoding="utf-8")

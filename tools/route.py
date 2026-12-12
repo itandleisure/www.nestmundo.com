@@ -178,4 +178,6 @@ def stijl(doc, pad):
     if "assets/config.js" not in doc:
         doc = doc.replace("</body>", f'<script src="{p}assets/config.js"></script>\n</body>', 1)
     doc = doc.replace("</body>", f'<script src="{p}assets/meting.js" defer></script>\n</body>', 1)
+    # uitnodigingslink ?ref=CODE (assets/ref.js): balkje met de korting, code gaat mee in de links; geen opslag
+    doc = doc.replace("</body>", f'<script src="{p}assets/ref.js" defer></script>\n</body>', 1)
     return doc
