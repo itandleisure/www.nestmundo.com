@@ -413,7 +413,7 @@ PAGINAS["emigreren-naar-spanje-met-kinderen/"] = dict(
         "Telefoonnummers, e-mailadressen en links worden automatisch uit vragen en antwoorden gehaald.",
         "De verhuisgids werkt ook zonder internet, met de laatst bewaarde stand.",
         "Voor de kinderen is er het verhuisavontuur: korte hoofdstukken die ze voorbereiden op de grote reis.",
-        "Hulp nodig van een gestoría, belastingadviseur of verhuizer? In de bedrijvengids zie je wie andere gezinnen aanraden. Aanbevelingen zijn nooit te koop.",
+        "Hulp nodig van een gestor, advocaat of accountant? Bij \"Partners van Nestmundo\" in de app vind je er een in jullie regio, door ons gekozen. Dit zijn betaalde partners, en dat staat er ook bij.",
     ], eerlijk="De verhuisgids geeft uitleg en de volgorde, maar is geen juridisch of fiscaal advies. Voor je eigen situatie blijft een gestor of adviseur slim."),
     vragen=[
         ("Werkt de verhuisgids ook voor andere landen?",
@@ -1107,7 +1107,7 @@ PAGINAS["nie-nummer-aanvragen/"] = dict(
         dict(h="Tips die veel gezinnen achteraf hadden willen weten", lijst=[
             "Maak van alles een paar kopieën. Veel kantoren hebben geen kopieerapparaat voor bezoekers.",
             "Ga je alles samen doen? Vraag dan bij het maken van de afspraak of er voor elk gezinslid een eigen afspraak nodig is.",
-            "Lukt het niet om een afspraak te krijgen? Een gestor (een soort administratiekantoor) kan het voor je regelen, tegen betaling. In de bedrijvengids van Nestmundo zie je welke gestorías andere gezinnen aanraden.",
+            "Lukt het niet om een afspraak te krijgen? Een gestor (een soort administratiekantoor) kan het voor je regelen, tegen betaling. In de app vind je bij \"Partners van Nestmundo\" een gestor in jullie regio.",
             "Bewaar het certificaat goed. Het is een A4'tje en geen pasje, maar je hebt het nog vaak nodig.",
         ]),
     ],
@@ -1116,7 +1116,7 @@ PAGINAS["nie-nummer-aanvragen/"] = dict(
         "Bij elke stap staat uitleg in gewone taal en een link naar de officiële website.",
         "Kom je er niet uit? Stel je vraag aan andere gezinnen die al in Spanje wonen. Zij zien nooit je naam.",
         "Met \"Spaans voor ouders\" heb je de zinnen voor het loket en de afspraak op zak.",
-        "Liever hulp bij het papierwerk? In de bedrijvengids in de app vind je gestorías die andere gezinnen in jullie regio aanraden. Aanbevelingen zijn nooit te koop.",
+        "Liever hulp bij het papierwerk? Bij \"Partners van Nestmundo\" in de app vind je een gestor, advocaat of accountant in jullie regio, door ons gekozen. Dit zijn betaalde partners, en dat staat er ook bij.",
     ], eerlijk="Dit is uitleg, geen juridisch advies. Voor jullie eigen situatie blijft het slim om het na te vragen bij het kantoor of een gestor."),
     vragen=[
         ("Heeft mijn kind een NIE-nummer nodig?",
@@ -1185,7 +1185,7 @@ PAGINAS["wonen-in-spanje-met-kinderen/"] = dict(
         "De verhuisgids zet al deze stappen op een tijdlijn bij jullie vertrekdatum, met de officiële links erbij.",
         "Je kind oefent elke dag een beetje Spaans (en zo nodig Engels), en houdt ondertussen zijn Nederlands en de Nederlandse schoolstof bij.",
         "Op het prikbord per land stel je vragen aan andere gezinnen in Spanje, en vind je uitjes in de buurt.",
-        "In de bedrijvengids vind je gestorías, kinderartsen, makelaars en meer die andere gezinnen aanraden. Aanbevelingen zijn nooit te koop.",
+        "Hulp nodig van een gestor, advocaat of accountant? Bij \"Partners van Nestmundo\" in de app vind je er een in jullie regio, door ons gekozen. Dit zijn betaalde partners, en dat staat er ook bij.",
         "Opa, oma en vrienden in Nederland blijven dichtbij: ze lezen voor in hun eigen stem en spelen samen een spelletje.",
     ], eerlijk="Elke regio, gemeente en school doet dingen net anders. Gebruik deze pagina als overzicht, en check de details altijd bij de school of de gemeente."),
     vragen=[
