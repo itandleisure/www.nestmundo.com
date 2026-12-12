@@ -49,10 +49,23 @@
     if (cfg.supabaseKey.indexOf("eyJ") === 0) headers.Authorization = "Bearer " + cfg.supabaseKey;
 
     knop.disabled = true;
-    fetch(cfg.supabaseUrl.replace(/\/$/, "") + "/rest/v1/wachtlijst", {
-      method: "POST",
-      headers: headers,
-      body: JSON.stringify(rij)
+    var stuur = function (r) {
+      return fetch(cfg.supabaseUrl.replace(/\/$/, "") + "/rest/v1/wachtlijst", {
+        method: "POST",
+        headers: headers,
+        body: JSON.stringify(r)
+      });
+    };
+    stuur(rij).then(function (res) {
+      // Kent de database deze taal nog niet (bijv. Duits), dan bewaren we Engels en zetten de taal in "bron".
+      if (res.status === 400 && rij.taal !== "en") {
+        return res.clone().text().then(function (x) {
+          if (x.indexOf("23514") === -1 || x.indexOf("taal") === -1) return res;
+          var r2 = Object.assign({}, rij, { taal: "en", bron: ("taal:" + rij.taal + " " + (rij.bron || "")).trim().slice(0, 200) });
+          return stuur(r2);
+        });
+      }
+      return res;
     }).then(function (res) {
       if (res.ok) { toon("ok", t.ok); form.reset(); }
       else if (res.status === 409) { toon("ok", t.dubbel); form.reset(); }

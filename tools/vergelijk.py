@@ -7,7 +7,7 @@ NAMEN = {"nm": "Nestmundo", "duo": "Duolingo", "squla": "Squla", "anton": "ANTON
          "khan": "Khan Academy Kids", "fl": "Google Family Link"}
 
 # Map per taal; vs-pagina's staan eronder (bv. vergelijken/duolingo/)
-MAP = {"nl": "vergelijken/", "en": "en/compare/", "es": "es/comparar/"}
+MAP = {"nl": "vergelijken/", "en": "en/compare/", "es": "es/comparar/", "de": "de/vergleich/"}
 VS = ["duo", "squla", "anton"]
 VS_SLUG = {"duo": "duolingo", "squla": "squla", "anton": "anton"}
 
@@ -462,6 +462,23 @@ VS_TEKST = {
     },
 }
 
+# Duits: de Engelse teksten, vertaald via tools/duits.py
+def _duits():
+    import duits
+    TEKST["de"] = duits.vertaal(TEKST["en"])
+    for v in VS_TEKST.values():
+        v["de"] = duits.vertaal(v["en"])
+    for rij in RIJEN:
+        if rij[0] == "groep":
+            rij[1]["de"] = duits.vertaal(rij[1]["en"])
+            continue
+        rij[0]["de"] = duits.vertaal(rij[0]["en"])
+        for code, tekst in rij[1].values():
+            tekst["de"] = duits.vertaal(tekst["en"])
+
+
+_duits()
+
 TEKEN = {"j": ("ja", "✓"), "d": ("deels", "◐"), "n": ("nee", "–"), "-": ("nvt", "·"), "p": ("gepland", "◷")}
 
 
@@ -513,10 +530,10 @@ def bouw(g):
         home = f'{p}{TAALPAD[lang] or "./"}'
         talen = "".join(
             f'<a href="{p}{alt[l]}" hreflang="{l}" lang="{l}"{" aria-current=page" if l == lang else ""}>{l.upper()}</a>'
-            for l in ("nl", "en", "es"))
-        alternates = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{alt[l]}">' for l in ("nl", "en", "es"))
+            for l in ("nl", "en", "es", "de"))
+        alternates = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{alt[l]}">' for l in ("nl", "en", "es", "de"))
         voettalen = " · ".join(f'<a href="{p}{alt[l]}" hreflang="{l}">{n}</a>'
-                               for l, n in (("nl", "Nederlands"), ("en", "English"), ("es", "Español")))
+                               for l, n in (("nl", "Nederlands"), ("en", "English"), ("es", "Español"), ("de", "Deutsch")))
         m = t["menu"]
         return p, f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -569,7 +586,7 @@ def bouw(g):
             for k in VS if k != behalve)
 
     uit = {}
-    for lang in ("nl", "en", "es"):
+    for lang in ("nl", "en", "es", "de"):
         v = TEKST[lang]
         # overzichtspagina
         alt = {l: MAP[l] for l in MAP}

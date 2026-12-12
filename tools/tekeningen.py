@@ -77,10 +77,23 @@ def klokkentoren(x, y, s=1):
             f'<rect x="-22" y="-200" width="44" height="40" fill="#cdb27c"/><circle cx="0" cy="-180" r="13" fill="#fff" stroke="{C["diep"]}" stroke-width="3"/>'
             f'<path d="M0 -180 v-8 M0 -180 h6" stroke="{C["diep"]}" stroke-width="2.5"/><path d="M-22 -200 L0 -250 L22 -200Z" fill="{C["diep"]}"/></g>')
 
+def huis_de(x, y, w, h, kl):
+    """Vakwerkhuis: wit met donkere balken en een steil rood dak."""
+    balk = C["houtD"]
+    return (f'<rect x="{x}" y="{y-h}" width="{w}" height="{h}" fill="#fbf4e6"/>'
+            f'<path d="M{x-6} {y-h} L{x+w/2} {y-h-58} L{x+w+6} {y-h}Z" fill="{kl}"/>'
+            f'<path d="M{x} {y-h} h{w} M{x} {y-h/2} h{w} M{x} {y} h{w} M{x+3} {y-h} v{h} M{x+w-3} {y-h} v{h} M{x+w/2} {y-h} v{h}'
+            f' M{x} {y-h} L{x+w/2} {y-h/2} L{x+w} {y-h} M{x} {y-h/2} L{x+w/2} {y} L{x+w} {y-h/2}" stroke="{balk}" stroke-width="5" fill="none"/>'
+            f'<rect x="{x+w*.12:.0f}" y="{y-h*.88:.0f}" width="{w*.24:.0f}" height="{h*.22:.0f}" rx="2" fill="{C["luchtL"]}"/>'
+            f'<rect x="{x+w*.64:.0f}" y="{y-h*.88:.0f}" width="{w*.24:.0f}" height="{h*.22:.0f}" rx="2" fill="{C["luchtL"]}"/>'
+            f'<rect x="{x+w*.62:.0f}" y="{y-40}" width="{w*.24:.0f}" height="40" rx="3" fill="{C["diep"]}"/>')
+
 def vlag(x, y, soort):
     """Vlag aan een paal met de voet op (x, y)."""
     if soort == 'nl':
         doek = '<rect width="84" height="18" fill="#ae1c28"/><rect y="18" width="84" height="18" fill="#fff"/><rect y="36" width="84" height="18" fill="#21468b"/>'
+    elif soort == 'de':
+        doek = '<rect width="84" height="18" fill="#111"/><rect y="18" width="84" height="18" fill="#dd0000"/><rect y="36" width="84" height="18" fill="#ffce00"/>'
     elif soort == 'es':
         doek = '<rect width="84" height="14" fill="#c60b1e"/><rect y="14" width="84" height="28" fill="#ffc400"/><rect y="42" width="84" height="14" fill="#c60b1e"/>'
     else:  # Verenigd Koninkrijk
@@ -114,6 +127,8 @@ def cover(van='nl'):
     """De voorplaat: het gezin op reis van het oude land (van) naar Spanje."""
     vertrek = ([molen(90, 440, .78), huis_nl(170, 452, 70, 150, C['terra']), huis_nl(244, 452, 64, 124, C['navy']), huis_nl(312, 452, 70, 140, C['houtD']), huis_nl(386, 456, 58, 110, C['terraD'])]
                if van == 'nl' else
+               [huis_de(70, 456, 84, 130, C['terra']), huis_de(164, 456, 80, 112, C['terraD']), huis_de(254, 456, 84, 140, C['navy']), huis_de(348, 456, 74, 104, C['terra'])]
+               if van == 'de' else
                [klokkentoren(70, 452, .9), huis_uk(120, 456, 86, 130, '#b5563a', C['navy']), huis_uk(206, 456, 86, 130, '#a14b33', C['blad']), huis_uk(292, 456, 86, 130, '#b5563a', C['honing']), telefooncel(410, 462, .9)])
     return svg(''.join([
     f'<circle cx="1110" cy="120" r="62" fill="{C["honing"]}"/>', wolk(120, 110, 170), wolk(560, 70, 130, .9), wolk(860, 170, 110, .8),
@@ -257,6 +272,8 @@ S['klusjes'] = svg(''.join([
 VERTAAL = {
     'en': {'>Hoi Teo!<': '>Hi Teo!<', '>nog 20 minuten<': '>20 minutes left<', "'Hoi... ¡hola!'": "'Hi... ¡hola!'",
            '>hola = hoi<': '>hola = hi<', '>Utrecht<': '>Leeds<', '>Paar!<': '>A pair!<', '>Klusjes<': '>Chores<', "'Goed gedaan!'": "'Well done!'"},
+    'de': {'>Hoi Teo!<': '>Hallo Teo!<', '>nog 20 minuten<': '>noch 20 Minuten<', "'Hoi... ¡hola!'": "'Hallo... ¡hola!'",
+           '>hola = hoi<': '>hola = hallo<', '>Utrecht<': '>München<', '>Paar!<': '>Ein Paar!<', '>Klusjes<': '>Aufgaben<', "'Goed gedaan!'": "'Gut gemacht!'"},
     'es': {'>Hoi Teo!<': '>¡Hola, Teo!<', '>nog 20 minuten<': '>quedan 20 minutos<', '>Paar!<': '>¡Pareja!<',
            '>Klusjes<': '>Tareas<', "'Goed gedaan!'": "'¡Muy bien!'"},
 }
@@ -271,7 +288,7 @@ SCENES = {'nl': S}
 for taal, tabel in VERTAAL.items():
     for k, v in S.items():
         if k == 'cover':
-            v = cover('uk') if taal == 'en' else v
+            v = {'en': cover('uk'), 'de': cover('de')}.get(taal, v)
         else:
             for oud, nieuw in tabel.items():
                 v = v.replace(oud, nieuw)

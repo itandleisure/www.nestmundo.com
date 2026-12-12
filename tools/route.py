@@ -54,6 +54,7 @@ _FASE = {
     "nl": ("Halte", ["Vertrek", "Onderweg", "Aangekomen"]),
     "en": ("Stop", ["Departure", "On the way", "Arrived"]),
     "es": ("Parada", ["Salida", "En camino", "Llegada"]),
+    "de": ("Halt", ["Abfahrt", "Unterwegs", "Angekommen"]),
 }
 _ALT = {
     "nl": {"cover": "Getekend: Mila, Teo en hond Kiko op weg van Nederland naar Spanje, met Nesto in zijn nest op de koffer",
@@ -75,6 +76,8 @@ _ALT = {
            "contacten": "Ilustración: Mila, Teo y Lina juegan en la playa",
            "klusjes": "Ilustración: Teo pone la mesa, en el tablero de tareas ya hay dos marcas"},
 }
+import duits as _duits
+_ALT["de"] = _duits.vertaal(_ALT["en"])
 _PIP = ('<svg viewBox="0 52 50 43" aria-hidden="true"><circle cx="10.5" cy="67" r="8" fill="#3aa66a"/><path d="M8.9 59.5 q1-4 4-4.5" stroke="#3aa66a" stroke-width="2.4" fill="none" stroke-linecap="round"/>'
         '<circle cx="13.3" cy="65" r="2.4" fill="#fff"/><circle cx="13.9" cy="65" r="1.2" fill="#163a5b"/><path d="M17.3 66.6 l5 2 l-5 2Z" fill="#efc56b"/>'
         '<path d="M2 72 Q25 66 48 72 Q45 93 25 93 Q5 93 2 72Z" fill="#c8643b"/><path d="M7 81 Q25 85 43 81" stroke="#eba07a" stroke-width="3" fill="none" stroke-linecap="round"/></svg>')

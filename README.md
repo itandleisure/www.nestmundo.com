@@ -2,9 +2,11 @@
 
 De website van Nestmundo, de gezinsapp voor emigreren met kinderen. Een statische site zonder bouwstap: GitHub Pages serveert de bestanden direct vanaf `main` (root).
 
-- `index.html` Nederlands, `en/` Engels, `es/` Spaans
+- `index.html` Nederlands, `en/` Engels, `es/` Spaans, `de/` Duits
+- `tools/duits.py` de Duitse teksten: per Engelse tekst de Duitse vertaling. Verander je een Engelse tekst, zet dan hier de Duitse erbij; `bouw.py` stopt en noemt wat ontbreekt
 - `assets/` stijl, foto's, schermafbeeldingen en het script voor het wachtlijstformulier
 - `assets/config.js` adres en publieke sleutel van het Supabase-project voor de wachtlijst
+- `supabase/wachtlijst-duits.sql` eenmalig uitvoeren: de wachtlijst accepteert dan ook Duits (tot die tijd komen Duitse aanmeldingen binnen als `en` met `taal:de` in bron)
 - `supabase/wachtlijst.sql` eenmalig uitvoeren in Supabase: maakt de tabel `wachtlijst` waar de website alleen aan kan toevoegen
 - `tools/bouw.py` teksten aanpassen? Wijzig ze in dit script en draai `python3 tools/bouw.py`; dat schrijft de drie HTML-pagina's opnieuw
 - `tools/pijnpunten.py` pagina's per zorg van ouders (nu: `spelletjes-zonder-reclame/` en `schermtijd/`), gebouwd door `bouw.py`

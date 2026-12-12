@@ -1106,7 +1106,7 @@ def bouw(g):
                          f'<span class="zacht">Met Duolingo, Squla, ANTON en meer</span><span class="pijl-link">Vergelijken →</span></a></div></div></section>'
                          if d["verder"] else "")
         talen = "".join(f'<a href="{p}{u}" hreflang="{l}" lang="{l}"{" aria-current=page" if l == lang else ""}>{l.upper()}</a>'
-                        for l, u in (("nl", pad), ("en", "en/"), ("es", "es/")))
+                        for l, u in (("nl", pad), ("en", "en/"), ("es", "es/"), ("de", "de/")))
         ld_html = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
 
         uit[pad + "index.html"] = f"""<!DOCTYPE html>
@@ -1158,7 +1158,7 @@ def bouw(g):
 </div></div></section>
 </main>
 <footer><div class="wrap">
-<div class="voet-rij"><span class="logo">{LOGO}</span><span>www.nestmundo.com · <a href="{p}" hreflang="nl">Nederlands</a> · <a href="{p}en/" hreflang="en">English</a> · <a href="{p}es/" hreflang="es">Español</a> · <a href="{p}privacy/">{e(PRIVACY[lang]["menu"])}</a></span></div>
+<div class="voet-rij"><span class="logo">{LOGO}</span><span>www.nestmundo.com · <a href="{p}" hreflang="nl">Nederlands</a> · <a href="{p}en/" hreflang="en">English</a> · <a href="{p}es/" hreflang="es">Español</a> · <a href="{p}de/" hreflang="de">Deutsch</a> · <a href="{p}privacy/">{e(PRIVACY[lang]["menu"])}</a></span></div>
 <div>{e(t["voet"])}</div>
 <div>© 2026 Nestmundo</div>
 </div></footer>

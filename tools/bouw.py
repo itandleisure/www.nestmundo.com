@@ -1,4 +1,5 @@
-"""Maakt index.html (NL), en/index.html en es/index.html uit de teksten hieronder.
+"""Maakt index.html (NL), en/index.html, es/index.html en de/index.html uit de teksten hieronder.
+Duits: bouw.py vertaalt de Engelse teksten met tools/duits.py.
 
 Gebruik: python3 tools/bouw.py   (vanuit de hoofdmap van de repository)
 De website zelf heeft geen bouwstap nodig: de gemaakte HTML-bestanden staan gewoon in de repository.
@@ -134,7 +135,7 @@ T["en"] = dict(
     pad="../", titel="Nestmundo · the family app for moving abroad with children",
     omschrijving="Children learn the new language through play, parents plan the move step by step, and family and friends, like grandma and grandpa, stay close. Games without ads. Become one of the first 250 founder families.",
     menu=["What it does", "Pricing", "Sign up"],
-    hero_label="From the Netherlands to Spain",
+    hero_label="From the UK to Spain",
     hero_h1="You are moving to a new country. The nest comes along.",
     hero_lead="Nestmundo is the family app for moving abroad with children. One safe place where children learn the new language through play, parents plan the move step by step, and family and friends, like grandma and grandpa, stay close.",
     chips=["For children aged 4 to 12", "Games without ads", "14 days free"],
@@ -170,8 +171,8 @@ T["en"] = dict(
              eerlijk="To be fair: videos play in YouTube's own player. Nestmundo never shows ads itself, but YouTube may in its player.",
              foto=None, scherm="games", staand=False, alt="", salt="Games overview in Nestmundo"),
         dict(label="Learning earns play time", h="Your child learns the new language without losing their own",
-             p="The first months at a Spanish school are hard. At the same time you want their Dutch to stay strong.",
-             li=["Spanish, Dutch, maths, geography, topography, history, and nature and technology, at the level of both school systems.",
+             p="The first months at a Spanish school are hard. At the same time you want their own language to stay strong.",
+             li=["Spanish and your own language, maths, geography, map skills, history, and nature and technology, for every school year.",
                  "Explanations in both languages, also read aloud.",
                  "A full sticker book earns extra play time.",
                  "Start before you leave. Parents get useful phrases too."],
@@ -224,7 +225,7 @@ T["en"] = dict(
               ("You stay in control", "Set per child what is allowed, for how long and with whom.")],
     form_label="Sign up",
     form_h2="Become one of the first 250 founder families",
-    form_p="Nestmundo starts with families moving from the Netherlands to Spain. Sign up and you will be the first to know when you can start. Signing up is free and without obligation.",
+    form_p="Nestmundo starts with families moving to Spain from the UK, the Netherlands and Germany. Sign up and you will be the first to know when you can start. Signing up is free and without obligation.",
     form_punten=["Founder families always pay €25 a year", "A free year for a friend's family", "A vote on new features"],
     f_soort="What are you signing up for?",
     f_founder="Founder family", f_founder_uitleg="I want to be one of the first 250",
@@ -391,7 +392,7 @@ EXTRA = {
            "After thirty seconds of play came a thirty-second ad. Then: buy 500 diamonds.",
            "The first week she came home in tears. She hadn't understood a thing all day.",
            "Saying goodbye at the airport was the hardest part. For us, but mostly for the grandparents.",
-           'Grandma read to them every night. Now she lives in Utrecht and we live in Málaga.',
+           'Grandma read to them every night. Now she lives in Leeds and we live in Málaga.',
            "I'd love to meet other parents. Just not in five WhatsApp groups with strangers straight away.",
            "At home everything had its place. Here nobody knows who clears the table anymore."],
         cap={"kind-home": "Your child sees how much play time is left", "vastzetten": "Per device: lock it or not",
@@ -401,7 +402,7 @@ EXTRA = {
              "kaart-lijst": "The outings map", "prikbord": "The notice board", "chat-vertaald": "Chat, translated automatically",
              "klusjes": "Chores with pictures", "klusjes-feest": "A party after approval"},
         anders=("Why Nestmundo is different", [("Children first", "Other apps help parents with paperwork. We help the whole family."),
-                                               ("In Dutch", "From deregistering at the town hall to the school in your new country."),
+                                               ("In your own language", "From leaving your old country to the school in your new one."),
                                                ("For two years", "Including the first and second year, when settling in really starts.")]),
         hero_tel="The Nestmundo parent screen", hero_tab="Choosing what to learn, with Nesto",
     ),
@@ -451,7 +452,7 @@ ICOONTJES = [
     '<svg viewBox="0 0 24 24" fill="none" stroke="#0a7a55" stroke-width="2" stroke-linecap="round"><path d="M4 7h10M4 17h6M18 7h2M14 17h6"/><circle cx="16" cy="7" r="2"/><circle cx="12" cy="17" r="2"/></svg>',
 ]
 
-TAALPAD = {"nl": "", "en": "en/", "es": "es/"}
+TAALPAD = {"nl": "", "en": "en/", "es": "es/", "de": "de/"}
 SITE = "https://www.nestmundo.com/"
 
 
@@ -580,6 +581,10 @@ def ouders_blok(lang):
             f'<div class="okaarten">{kaarten}</div><p class="ook reveal">{e(o["samen"])}</p></div></section>')
 
 
+import duits
+# Duits: de Engelse teksten, vertaald via tools/duits.py
+for _d in (T, EXTRA, EXTRA2, BETAAL, OUDERS):
+    _d["de"] = duits.vertaal(_d["en"])
 import vergelijk
 import pijnpunten
 import testgezin
@@ -593,11 +598,11 @@ def pagina(lang):
     p = t["pad"]
     talen = "".join(
         f'<a href="{p}{TAALPAD[l] or "./"}" hreflang="{l}" lang="{l}"{" aria-current=page" if l == lang else ""}>{l.upper()}</a>'
-        for l in ("nl", "en", "es"))
-    alternates = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{TAALPAD[l]}">' for l in ("nl", "en", "es"))
+        for l in ("nl", "en", "es", "de"))
+    alternates = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{TAALPAD[l]}">' for l in ("nl", "en", "es", "de"))
     m = t["menu"]
     voettalen = " · ".join(f'<a href="{p}{TAALPAD[l] or "./"}" hreflang="{l}">{n}</a>'
-                           for l, n in (("nl", "Nederlands"), ("en", "English"), ("es", "Español")))
+                           for l, n in (("nl", "Nederlands"), ("en", "English"), ("es", "Español"), ("de", "Deutsch")))
 
     # kop: laatste zin van de titel krijgt het kleurverloop
     h1 = t["hero_h1"]
@@ -824,7 +829,7 @@ PRIVACY = {
             ('OpenStreetMap', 'De kaart bij uitjes, en een plek opzoeken op naam. Ziet je IP-adres als de kaart laadt.', 'Verenigd Koninkrijk'),
             ('Cloudflare Turnstile', 'Controleert bij het aanmelden in de app dat je geen robot bent, zonder volgcookies.', 'VS')],
         site_h='Deze website',
-        site=['Geen cookies en geen bezoekersteller die je volgt.', 'De filmpjes staan op onze eigen site, niet op YouTube. Er kijkt dus niemand mee.', 'De letters komen van Bunny Fonts, een Europese dienst zonder cookies.', 'De site staat bij GitHub Pages. Die ziet je IP-adres, zoals elke host.', 'Google Search Console laat ons alleen opgetelde zoekcijfers zien. Er staat geen code van Google op de site.'],
+        site=['Geen cookies en geen bezoekersteller die je volgt.', 'De filmpjes staan op onze eigen site, niet op YouTube. Er kijkt dus niemand mee.', 'De letters staan op onze eigen server. De site vraagt niets op bij een andere partij.', 'De site staat bij GitHub Pages. Die ziet je IP-adres, zoals elke host.', 'Google Search Console laat ons alleen opgetelde zoekcijfers zien. Er staat geen code van Google op de site.'],
         weg_h="Verwijderen is echt verwijderen",
         weg=["Een voorleesopname, foto of bericht verwijder je zelf, op elk moment.",
              "Verwijder je je account, dan halen we alles van je gezin direct weg: profielen, voortgang, tekeningen, opnames en prikbordberichten.",
@@ -866,7 +871,7 @@ PRIVACY = {
             ('OpenStreetMap', 'The map for outings, and looking up a place by name. Sees your IP address when the map loads.', 'United Kingdom'),
             ('Cloudflare Turnstile', 'Checks that you are not a robot when you sign up in the app, without tracking cookies.', 'US')],
         site_h='This website',
-        site=['No cookies and no visitor counter that tracks you.', 'The videos are on our own site, not on YouTube. So nobody is watching along.', 'The fonts come from Bunny Fonts, a European service without cookies.', 'The site is hosted on GitHub Pages, which sees your IP address like any host.', 'Google Search Console only shows us totals of search figures. There is no Google code on the site.'],
+        site=['No cookies and no visitor counter that tracks you.', 'The videos are on our own site, not on YouTube. So nobody is watching along.', 'The fonts are on our own server. The site loads nothing from anyone else.', 'The site is hosted on GitHub Pages, which sees your IP address like any host.', 'Google Search Console only shows us totals of search figures. There is no Google code on the site.'],
         weg_h="Deleting really means deleting",
         weg=["You can delete a recording, photo or post yourself, at any time.",
              "Close your account and we remove everything of your family straight away: profiles, progress, drawings, recordings and notice board posts.",
@@ -908,7 +913,7 @@ PRIVACY = {
             ('OpenStreetMap', 'El mapa de las excursiones, y buscar un sitio por su nombre. Ve tu dirección IP al cargar el mapa.', 'Reino Unido'),
             ('Cloudflare Turnstile', 'Comprueba que no eres un robot al registrarte en la app, sin cookies de seguimiento.', 'EE. UU.')],
         site_h='Esta web',
-        site=['Sin cookies y sin contador de visitas que te siga.', 'Los vídeos están en nuestra propia web, no en YouTube. Así nadie mira contigo.', 'Las letras vienen de Bunny Fonts, un servicio europeo sin cookies.', 'La web está alojada en GitHub Pages, que ve tu dirección IP como cualquier alojamiento.', 'Google Search Console solo nos muestra totales de búsquedas. No hay código de Google en la web.'],
+        site=['Sin cookies y sin contador de visitas que te siga.', 'Los vídeos están en nuestra propia web, no en YouTube. Así nadie mira contigo.', 'Las letras están en nuestro propio servidor. La web no pide nada a terceros.', 'La web está alojada en GitHub Pages, que ve tu dirección IP como cualquier alojamiento.', 'Google Search Console solo nos muestra totales de búsquedas. No hay código de Google en la web.'],
         weg_h="Borrar es borrar de verdad",
         weg=["Puedes borrar tú una grabación, foto o mensaje en cualquier momento.",
              "Si cierras tu cuenta, borramos todo lo de tu familia al instante: perfiles, progreso, dibujos, grabaciones y anuncios del tablón.",
@@ -925,15 +930,18 @@ PRIVACY = {
 }
 
 
+PRIVACY["de"] = duits.vertaal(PRIVACY["en"])
+
+
 def privacy_pagina(lang):
     t, v = T[lang], PRIVACY[lang]
     p = t["pad"] + "../"
     home = f'{p}{TAALPAD[lang] or "./"}'
     talen = "".join(
         f'<a href="{p}{TAALPAD[l]}privacy/" hreflang="{l}" lang="{l}"{" aria-current=page" if l == lang else ""}>{l.upper()}</a>'
-        for l in ("nl", "en", "es"))
+        for l in ("nl", "en", "es", "de"))
     voettalen = " · ".join(f'<a href="{p}{TAALPAD[l]}privacy/" hreflang="{l}">{n}</a>'
-                           for l, n in (("nl", "Nederlands"), ("en", "English"), ("es", "Español")))
+                           for l, n in (("nl", "Nederlands"), ("en", "English"), ("es", "Español"), ("de", "Deutsch")))
     k = v["kol"]
     rijen = "".join(
         f'<div class="prow reveal"><h3>{e(a)}</h3><div><span class="pk">{e(k[0])}</span>{e(b)}</div>'
@@ -1015,7 +1023,7 @@ for pad, inhoud in VERGELIJK_PAGINAS.items():
     uit.write_text(route.stijl(inhoud, pad), encoding="utf-8")
     print("geschreven:", pad)
 
-for lang in ("nl", "en", "es"):
+for lang in ("nl", "en", "es", "de"):
     uit = ROOT / TAALPAD[lang] / "index.html"
     uit.parent.mkdir(parents=True, exist_ok=True)
     uit.write_text(route.stijl(pagina(lang), uit.relative_to(ROOT)), encoding="utf-8")
