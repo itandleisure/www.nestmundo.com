@@ -976,7 +976,7 @@ PAGINAS["minder-scherm-meer-papier/"] = dict(
 PAGINAS["een-prijs-per-gezin/"] = dict(
     lang="nl",
     titel="Eén abonnement voor het hele gezin · Nestmundo",
-    omschrijving="Geen abonnement per kind. Nestmundo is één prijs voor het hele gezin: leren, spelletjes, voorlezen en de verhuisgids, voor 40 euro per jaar. Familie en vrienden gratis.",
+    omschrijving="Geen abonnement per kind. Nestmundo is één prijs voor het hele gezin: leren, spelletjes, voorlezen en de verhuisgids, voor 79 euro per jaar. Familie en vrienden gratis.",
     label="Eén prijs per gezin",
     kaart="Geen abonnement per kind: één prijs voor het hele gezin, en familie en vrienden doen gratis mee.",
     h1="Eén prijs, voor het hele gezin",
@@ -989,13 +989,13 @@ PAGINAS["een-prijs-per-gezin/"] = dict(
             "Veel apps rekenen per kind. Bij twee of drie kinderen betaal je dus twee of drie keer. En voor leren, spelletjes en voorlezen heb je vaak elk een andere app nodig.",
         ]),
         dict(h="Wat je bij Nestmundo betaalt", tabel=[
-            ("Gezin", "40 euro per jaar, of 5 euro per maand. Voor 2 ouders en 3 kinderen."),
+            ("Gezin", "79 euro per jaar, of 8 euro per maand. Voor 2 ouders en 3 kinderen."),
             ("Extra kind", "10 euro per jaar, of 2 euro per maand."),
             ("Familie en vrienden", "Gratis."),
             ("Vriendjes", "Gratis samen spelen, ook vriendjes in Nederland. Met een uitnodiging van jou."),
             ("Proberen", "De eerste 14 dagen gratis."),
         ], na=[
-            "Wie vroeg instapt, kan een founder-plek nemen: altijd 25 euro per jaar.",
+            "Wie vroeg instapt, kan een founder-plek nemen: 3 jaar lang 49 euro per jaar.",
         ]),
         dict(h="Alles zit erin", lijst=[
             "Leren: rekenen, schoolvakken en het leerpad.",

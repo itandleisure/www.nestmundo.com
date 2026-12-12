@@ -36,7 +36,7 @@ RIJEN = [
         "khan": C("t", "Gratis", "Free", "Gratis"), "fl": C("t", "Gratis", "Free", "Gratis"),
     }, False),
     (dict(nl="Prijs voor een gezin met 3 kinderen", en="Price for a family with 3 children", es="Precio para una familia con 3 niños"), {
-        "nm": C("t", "€40 per jaar of €5 per maand", "€40 a year or €5 a month", "40 € al año o 5 € al mes"),
+        "nm": C("t", "€79 per jaar of €8 per maand", "€79 a year or €8 a month", "79 € al año o 8 € al mes"),
         "duo": C("t", "Family ca. €123 per jaar", "Family approx. €123 a year", "Family aprox. 123 € al año"),
         "squla": C("t", "Ca. €370 per jaar", "Approx. €370 a year", "Aprox. 370 € al año"),
         "anton": C("t", "Gratis", "Free", "Gratis"),
@@ -418,21 +418,21 @@ VS_TEKST = {
         "nl": dict(
             lead="Squla is in Nederland dé leerapp voor de basisschool. Nestmundo is gemaakt voor gezinnen die naar het buitenland verhuizen. Hier eerlijk naast elkaar.",
             zij=["Heel veel oefenstof voor groep 1 tot en met 8.", "Alle vakken van de Nederlandse basisschool.", "Al jaren bekend bij Nederlandse ouders en scholen."],
-            wij=["Ook Spaans, op het niveau van de Spaanse school (cursos), met uitleg in twee talen.", "Speeltijd verdienen, filmpjes en spelletjes die jij kiest, en een speeltijdklok per kind.", "Bellen en voorlezen met familie en vrienden, klusjes, en hulp bij het emigreren.", "Eén prijs voor het hele gezin, niet per kind: €40 per jaar."],
+            wij=["Ook Spaans, op het niveau van de Spaanse school (cursos), met uitleg in twee talen.", "Speeltijd verdienen, filmpjes en spelletjes die jij kiest, en een speeltijdklok per kind.", "Bellen en voorlezen met familie en vrienden, klusjes, en hulp bij het emigreren.", "Eén prijs voor het hele gezin, niet per kind: €79 per jaar."],
             kies_zij="Je in Nederland woont en vooral extra wilt oefenen met de Nederlandse schoolstof.",
             kies_wij="Je gaat emigreren of al in het buitenland woont, en je kind de nieuwe taal wil leren zonder de eigen taal te verliezen.",
             samen="Woon je net in het buitenland en wil je de Nederlandse schoolstof heel grondig bijhouden? Dan kan Squla goed naast Nestmundo werken."),
         "en": dict(
             lead="Squla is the leading learning app for Dutch primary schools. Nestmundo is made for families moving abroad. Here they are, side by side.",
             zij=["A huge amount of practice material for years 1 to 8.", "Every subject of the Dutch primary school.", "Well known among Dutch parents and schools for years."],
-            wij=["Spanish too, at the level of Spanish schools (cursos), explained in two languages.", "Earn play time, videos and games you choose, and a play-time clock per child.", "Calls and read-aloud with family and friends, chores, and help with moving abroad.", "One price for the whole family, not per child: €40 a year."],
+            wij=["Spanish too, at the level of Spanish schools (cursos), explained in two languages.", "Earn play time, videos and games you choose, and a play-time clock per child.", "Calls and read-aloud with family and friends, chores, and help with moving abroad.", "One price for the whole family, not per child: €79 a year."],
             kies_zij="You live in the Netherlands and mostly want extra practice with Dutch school work.",
             kies_wij="You are moving abroad or already live there, and want your child to learn the new language without losing their own.",
             samen="Just moved abroad and want to keep up very thoroughly with Dutch school work? Then Squla can work well next to Nestmundo."),
         "es": dict(
             lead="Squla es la app de aprendizaje de referencia para la primaria en los Países Bajos. Nestmundo está hecha para familias que se mudan al extranjero. Aquí van lado a lado.",
             zij=["Muchísimos ejercicios para los grupos 1 a 8.", "Todas las asignaturas de la primaria neerlandesa.", "Conocida desde hace años por padres y colegios neerlandeses."],
-            wij=["También español, al nivel del colegio español (cursos), con explicaciones en dos idiomas.", "Ganar tiempo de juego, vídeos y juegos que eliges tú, y un reloj de juego por niño.", "Llamadas y cuentos con familia y amigos, tareas y ayuda para emigrar.", "Un solo precio para toda la familia, no por niño: 40 € al año."],
+            wij=["También español, al nivel del colegio español (cursos), con explicaciones en dos idiomas.", "Ganar tiempo de juego, vídeos y juegos que eliges tú, y un reloj de juego por niño.", "Llamadas y cuentos con familia y amigos, tareas y ayuda para emigrar.", "Un solo precio para toda la familia, no por niño: 79 € al año."],
             kies_zij="Vives en los Países Bajos y sobre todo quieres practicar el temario escolar neerlandés.",
             kies_wij="Vas a emigrar o ya vives fuera, y quieres que tu hijo aprenda el nuevo idioma sin perder el suyo.",
             samen="¿Acabas de mudarte al extranjero y quieres seguir muy a fondo el temario neerlandés? Entonces Squla puede ir bien junto a Nestmundo."),
