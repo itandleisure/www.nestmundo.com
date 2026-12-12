@@ -300,6 +300,10 @@ DE = {
     "Global network, US company": "Weltweites Netz, US-Firma",
     "Handles payments. Only Stripe sees your card or bank details.": "Wickelt Zahlungen ab. Nur Stripe sieht deine Karten- oder Bankdaten.",
     "Ireland": "Irland",
+    "Ireland, US company": "Irland, Unternehmen in den USA",
+    "Switzerland": "Schweiz",
+    "Handles the subscription when you pay in the Android app. Google sees the purchase through your Google account; we only see which plan you have.": "Regelt das Abo, wenn du in der Android-App bezahlst. Google sieht den Kauf über dein Google-Konto; wir sehen nur, welches Abo du hast.",
+    "Keeps track of which plan your family has, whether you pay on the website or in the app. Only gets a family number, no name or email address.": "Merkt sich, welches Abo deine Familie hat, egal ob du auf der Website oder in der App bezahlst. Bekommt nur eine Familiennummer, keinen Namen und keine E-Mail-Adresse.",
     "The video connection for language lessons and video calls with family and friends. Nothing is recorded.": "Die Videoverbindung für Sprachstunden und Videoanrufe mit Familie und Freunden. Es wird nichts aufgezeichnet.",
     "Norway": "Norwegen",
     "Translates tips, questions and notice board posts into your language. Only the text goes there, without a name or family.": "Übersetzt Tipps, Fragen und Pinnwand-Beiträge in deine Sprache. Nur der Text geht dorthin, ohne Namen oder Familie.",
@@ -560,7 +564,7 @@ DE = {
 def _code(s):
     """Teksten die niet vertaald worden: leeg, paden, codes, getallen, prijzen, merknamen."""
     return (not s.strip() or s.endswith("/") or re.fullmatch(r"[a-z0-9-]+", s) is not None or re.fullmatch(r"[\d€%+.,\s]+", s) is not None
-            or s in {"Nestmundo", "Supabase", "Vercel", "Stripe", "Whereby", "DeepL", "ElevenLabs", "YouTube", "OpenStreetMap", "Cloudflare Turnstile",
+            or s in {"Nestmundo", "Supabase", "Vercel", "Stripe", "Whereby", "DeepL", "ElevenLabs", "YouTube", "OpenStreetMap", "Cloudflare Turnstile", "RevenueCat", "MapTiler",
                      "iDEAL | Wero", "Bizum", "Tikkie", "App Store", "Google Play", "Portugal", "+10 min", "60+",
                      "Spanje", "Frankrijk", "Duitsland", "Italië", "Nederland", "België", "Anders"})
 
