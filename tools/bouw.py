@@ -1032,3 +1032,6 @@ for lang in ("nl", "en", "es", "de"):
     uit.parent.mkdir(parents=True, exist_ok=True)
     uit.write_text(route.stijl(privacy_pagina(lang), uit.relative_to(ROOT)), encoding="utf-8")
     print("geschreven:", uit.relative_to(ROOT))
+
+import sitemap
+sitemap.schrijf()
