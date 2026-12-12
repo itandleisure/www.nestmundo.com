@@ -8,7 +8,10 @@ De website van Nestmundo, de gezinsapp voor emigreren met kinderen. Een statisch
 - `supabase/wachtlijst.sql` eenmalig uitvoeren in Supabase: maakt de tabel `wachtlijst` waar de website alleen aan kan toevoegen
 - `tools/bouw.py` teksten aanpassen? Wijzig ze in dit script en draai `python3 tools/bouw.py`; dat schrijft de drie HTML-pagina's opnieuw
 - `tools/pijnpunten.py` pagina's per zorg van ouders (nu: `spelletjes-zonder-reclame/` en `schermtijd/`), gebouwd door `bouw.py`
+- `tools/route.py` de route-stijl (paspoortstempels boven de koppen, het landschap van nest naar wereldbol, de reisroute langs de rand); `bouw.py` haalt elke pagina hier doorheen. Stijl in `assets/route.css`, scroll-route in `assets/route.js`
+- `assets/fonts/` zelf gehoste lettertypes (Baloo 2 en Atkinson Hyperlegible, OFL); geen verzoeken naar externe lettertypediensten
+- `assets/tekening/` getekende scènes met de figuurtjes uit de app (Nesto, Mila, Teo, Kiko, oma Rosa, opa Max); gemaakt met `tools/tekeningen.py`
 - `assets/film/` zelf gehoste uitlegfilmpjes (mp4, ondertitels, poster); geen YouTube, geen cookies
 - `CNAME` het eigen domein nestmundo.com
 
-Foto's zijn met AI gemaakt; de schermen zijn voorbeelden met een verzonnen gezin.
+De illustraties zijn getekend met de figuurtjes uit de app; de schermen zijn voorbeelden met een verzonnen gezin.

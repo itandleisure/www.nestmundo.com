@@ -584,6 +584,7 @@ import vergelijk
 import pijnpunten
 import testgezin
 import overons
+import route
 VERGELIJK_PAGINAS, VTABEL = None, None
 
 
@@ -995,25 +996,25 @@ VERGELIJK_PAGINAS, VTABEL = vergelijk.bouw(globals())
 for pad, inhoud in {**testgezin.bouw(globals()), **overons.bouw(globals())}.items():
     uit = ROOT / pad
     uit.parent.mkdir(parents=True, exist_ok=True)
-    uit.write_text(inhoud, encoding="utf-8")
+    uit.write_text(route.stijl(inhoud, pad), encoding="utf-8")
     print("geschreven:", pad)
 for pad, inhoud in pijnpunten.bouw(globals()).items():
     uit = ROOT / pad
     uit.parent.mkdir(parents=True, exist_ok=True)
-    uit.write_text(inhoud, encoding="utf-8")
+    uit.write_text(route.stijl(inhoud, pad), encoding="utf-8")
     print("geschreven:", pad)
 for pad, inhoud in VERGELIJK_PAGINAS.items():
     uit = ROOT / pad
     uit.parent.mkdir(parents=True, exist_ok=True)
-    uit.write_text(inhoud, encoding="utf-8")
+    uit.write_text(route.stijl(inhoud, pad), encoding="utf-8")
     print("geschreven:", pad)
 
 for lang in ("nl", "en", "es"):
     uit = ROOT / TAALPAD[lang] / "index.html"
     uit.parent.mkdir(parents=True, exist_ok=True)
-    uit.write_text(pagina(lang), encoding="utf-8")
+    uit.write_text(route.stijl(pagina(lang), uit.relative_to(ROOT)), encoding="utf-8")
     print("geschreven:", uit.relative_to(ROOT))
     uit = ROOT / TAALPAD[lang] / "privacy" / "index.html"
     uit.parent.mkdir(parents=True, exist_ok=True)
-    uit.write_text(privacy_pagina(lang), encoding="utf-8")
+    uit.write_text(route.stijl(privacy_pagina(lang), uit.relative_to(ROOT)), encoding="utf-8")
     print("geschreven:", uit.relative_to(ROOT))

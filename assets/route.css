@@ -1,0 +1,140 @@
+/* Nestmundo: route-stijl. Laadt na site.css en overschrijft alleen wat anders wordt. Letters: assets/fonts/fonts.css */
+:root{
+  --font:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --kop:"Baloo 2","Atkinson Hyperlegible",system-ui,sans-serif;
+  --bg:#ffffff;--ink:#16304d;--lucht-vlak:#dcedfb;--gras:#6bb983;--gras2:#8fcf9c;
+  --verloop:var(--terra);
+  --schaduw:0 1px 0 rgba(22,48,77,.06);
+  --schaduw2:0 2px 0 rgba(22,48,77,.08);
+  --r:22px;--r2:16px;
+}
+body{font-size:18px;line-height:1.6}
+h1,h2,h3{font-family:var(--kop);font-weight:700;letter-spacing:-.01em;line-height:1.04;color:var(--navy)}
+h1{font-weight:800}
+h3{font-size:1.3rem}
+.donker h2,.donker h3,.cta-paneel h2,.cta-paneel h3,.anders h3{color:#fff}
+
+/* geen glas, geen kleurverloop, geen gloed */
+.balk,header.gescrold .balk,.podium-kader,.glas,.badge{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+header.gescrold .balk{background:#fff;box-shadow:0 2px 0 rgba(22,48,77,.08)}
+.btn{border-radius:14px;box-shadow:none;background:var(--navy)}
+.btn:hover{transform:translateY(-1px);box-shadow:none;background:var(--navy2)}
+.btn.zacht{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.btn.zacht:hover{background:#f2f7fc;box-shadow:inset 0 0 0 2px var(--navy)}
+.route-accent{color:var(--terra);background:none;-webkit-background-clip:initial;background-clip:initial}
+
+/* ---------- hero: het landschap uit de app, met de route ---------- */
+.hero{background:var(--lucht-vlak);overflow:hidden}
+.hero:has(.landschap){padding-bottom:120px}
+.landschap{position:absolute;inset:0;pointer-events:none}
+.landschap .zon{position:absolute;right:9%;top:120px;width:84px;height:84px;border-radius:50%;background:var(--zon)}
+.landschap .wolk{position:absolute;height:26px;border-radius:20px;background:#fff}
+.landschap .wolk::before{content:"";position:absolute;left:22%;top:-16px;width:42%;height:34px;border-radius:50%;background:#fff}
+.landschap .w1{left:6%;top:150px;width:110px}
+.landschap .w2{right:16%;top:330px;width:80px;opacity:.85}
+.landschap .heuvels{position:absolute;left:0;bottom:0;width:100%;height:340px}
+.route-lijn{fill:none;stroke:var(--navy);stroke-width:5;stroke-linecap:round;stroke-dasharray:1 14}
+.nest-start{position:absolute;left:calc(7.6% - 34px);bottom:150px;width:72px}
+.wereld-eind{position:absolute;left:calc(92.4% - 20px);bottom:240px;width:44px}
+.nest-start svg,.wereld-eind svg{display:block;width:100%;height:auto}
+.hero .lead{color:#3c4f66}
+.hero .chips{color:#3c4f66}
+.vertrek{display:inline-block;font-weight:700;color:var(--terra2);text-decoration:none;border-bottom:2px dotted var(--terra);margin-bottom:22px;font-size:.98rem}
+.route-woord{position:relative;color:var(--terra);display:inline-block;padding-bottom:.12em}
+.route-woord svg{position:absolute;left:0;bottom:-.14em;width:100%;height:.3em;overflow:visible}
+.route-woord path{fill:none;stroke:var(--terra);stroke-width:5;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.route-woord::after{content:"";position:absolute;right:-.12em;bottom:-.2em;width:.2em;height:.2em;border-radius:50%;background:var(--terra)}
+.podium{z-index:1}
+.podium-kader{background:#fff;border:0;padding:8px;border-radius:24px;box-shadow:0 2px 0 rgba(22,48,77,.12)}
+.podium .foto{border-radius:18px}
+.glas{background:none;border:0;box-shadow:none;padding:0}
+.glas.g1{top:-22px;right:-18px}
+.glas.g2{top:40%;left:-48px}
+
+/* ---------- paspoortstempels ---------- */
+.stempel{display:inline-flex;align-items:center;gap:10px;border:3px solid currentColor;border-radius:12px;padding:6px 14px 6px 7px;margin:0 0 20px;
+  transform:rotate(var(--rot,-3deg));font-weight:700;text-transform:uppercase;letter-spacing:.07em;font-size:.82rem;line-height:1.2;background:none;max-width:100%;
+  filter:url(#inkt);transition:transform .45s cubic-bezier(.3,1.6,.5,1),opacity .25s}
+.stempel .rond{width:42px;height:42px;border:2px solid currentColor;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
+.stempel .rond svg{width:26px;height:26px}
+.stempel .regels{display:flex;flex-direction:column}
+.stempel small{font-size:.66rem;letter-spacing:.14em;opacity:.85}
+.stempel.mini{padding:6px 12px;background:#fff;margin:0;font-size:.95rem;filter:none}
+.glas .stempel span,.glas .stempel small{color:inherit;font-size:inherit}.glas .stempel small{font-size:.66rem}
+.s-terra{color:var(--terra)}.s-navy{color:var(--navy)}.s-groen{color:#2f8a5a}
+.stempel.licht,.donker .stempel,.cta-paneel .stempel{color:#ffd9c2;background:none}
+.kop.mid .stempel{margin-left:auto;margin-right:auto}
+.reveal:not(.zichtbaar) .stempel{transform:rotate(var(--rot,-3deg)) scale(1.25);opacity:0}
+main{overflow-x:clip}
+
+/* genummerde zorgen: poststempel in plaats van pilletje */
+.zorg{border:2px solid #e3ebf3;box-shadow:none}
+.zorg:hover{transform:translateY(-2px);box-shadow:none;border-color:var(--terra)}
+.zorg .nr{width:40px;height:40px;padding:0;border-radius:50%;background:none;border:2px solid var(--terra);display:flex;align-items:center;justify-content:center;transform:rotate(-8deg);font-family:var(--kop);font-size:.95rem}
+.zorg q{font-family:var(--kop);font-weight:700;font-size:1.25rem;color:var(--navy)}
+
+/* vlakke kleuren */
+.anders,.cta-paneel{background:var(--navy)}
+.anders::after,.cta-paneel::after,.cta-paneel::before,.donker::after,.donker::before,.cta-paneel .blob,.cta-paneel .b1,.cta-paneel .b2,.cta-paneel .b3{display:none}
+.donker{background:var(--navy);box-shadow:none}
+.citaat{background:#fff4ec;border:0;border-left:4px dotted var(--terra);border-radius:0 14px 14px 0}
+.tint.perzik{background:#fde3d3}.tint.lucht{background:#dcedfb}.tint.zon{background:#fcefc8}.tint.mint{background:#d8f1e4}
+.cijfers div{background:none;border:2px dashed rgba(255,255,255,.3)}
+.cijfers b{background:none;-webkit-background-clip:initial;background-clip:initial;color:#ffd9c2;font-family:var(--kop)}
+.stap,.tag{background:none!important;color:var(--navy);border:2px solid currentColor;border-radius:8px;transform:rotate(-3deg);display:inline-block}
+.tag{color:var(--terra)}
+.fase,.okaart,.pblok,.plan{box-shadow:none;border:2px solid #e3ebf3}
+.plan.uit{background:var(--terra);box-shadow:none}
+.plan.uit .plan-in{background:#fff}
+.okaart.extra{background:#fdf1e9;border-color:#f3cdb7}
+.belofte .i{background:#d8f1e4}
+.golf i:nth-child(-n+9){background:var(--terra)}
+.vt thead th.wij{background:#fde3d3}
+.vt td.wij{background:#fff6f0}
+.pblok.groen{background:#e6f5ec}
+
+/* ---------- de reisroute aan de zijkant: Pip vliegt mee terwijl je scrolt ---------- */
+.reis-route{position:fixed;z-index:45;pointer-events:none}
+.reis-route svg{display:block;width:100%;height:auto}
+.rr-lijn{position:absolute;background-image:radial-gradient(circle,var(--navy) 2.2px,transparent 2.6px)}
+.rr-gedaan{position:absolute;background:var(--terra);border-radius:3px}
+.rr-pip{position:absolute;transition:top .15s linear,left .15s linear}
+@media (min-width:1360px){
+  .reis-route{left:calc((100vw - var(--max)) / 2 - 92px);top:110px;bottom:40px;width:56px}
+  .rr-start{position:absolute;top:0;left:4px;width:48px}
+  .rr-eind{position:absolute;bottom:0;left:14px;width:28px}
+  .rr-lijn{left:26px;top:52px;bottom:38px;width:6px;background-size:6px 16px;background-repeat:repeat-y}
+  .rr-gedaan{left:1px;width:4px;top:0;height:var(--p,0%)}
+  .rr-pip{left:14px;width:30px;top:calc(52px + (100% - 90px - 26px) * var(--f,0))}
+}
+@media (max-width:1359px){
+  .reis-route{left:0;right:0;top:0;height:16px;background:#fff}
+  .rr-start{position:absolute;left:6px;top:0;width:18px}
+  .rr-eind{position:absolute;right:10px;top:1px;width:14px}
+  .rr-lijn{left:30px;right:26px;top:6px;height:4px;background-size:12px 4px;background-repeat:repeat-x}
+  .rr-gedaan{top:0;height:4px;left:0;width:var(--p,0%)}
+  .rr-pip{top:-2px;width:20px;left:calc(30px + (100% - 76px) * var(--f,0))}
+  header.top{top:16px}
+}
+@media (max-width:760px){
+  .nest-start{left:12px;bottom:120px;width:48px}
+  .wereld-eind{left:auto;right:14px;bottom:200px;width:30px}
+  .landschap .zon{top:96px;width:56px;height:56px}
+  .glas.g2{left:-6px}
+  .landschap .w2{display:none}
+  .landschap .w1{top:250px;left:-30px}
+  .route-woord::after{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .stempel,.rr-pip{transition:none}
+  .reveal:not(.zichtbaar) .stempel{transform:rotate(var(--rot,-3deg));opacity:1}
+}
+.blobs{display:none}
+.tag{color:var(--terra)!important}
+/* getekende scènes in plaats van foto's */
+.foto.tekening{object-position:center!important}
+.tint .visual .foto.tekening{border-radius:16px}
+.landschap .zon{display:none}
+.podium .tab{display:none}
+.podium .foto.tekening{aspect-ratio:16/9}
+.glas .stempel.s-terra{color:var(--terra)}.glas .stempel.s-groen{color:#2f8a5a}.glas span.stempel{font-size:.95rem}
