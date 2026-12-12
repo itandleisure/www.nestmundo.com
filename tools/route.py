@@ -161,6 +161,11 @@ def stijl(doc, pad):
         rest = re.sub(r'\s*style="[^"]*"', "", rest)
         return f'<img class="{cls} tekening" src="{pre}assets/tekening/{bestand(naam)}.webp" alt="{_html.escape(alt)}"{rest}>'
     doc = re.sub(r'<img class="(foto[^"]*)" src="((?:\.\./)*)assets/foto/(\w+)\.webp" alt="[^"]*"([^>]*)>', tekening, doc)
+    # app-schermen: per taal een eigen versie als die er is (assets/img/ouder-home-en.webp)
+    def scherm(m):
+        eigen = f"{m.group(1)}-{lang}"
+        return f'assets/img/{eigen}.webp' if (_ROOT / "assets" / "img" / f"{eigen}.webp").exists() else m.group(0)
+    doc = re.sub(r'assets/img/([a-z-]+?)\.webp', scherm, doc)
     doc = re.sub(r'assets/foto/(cover|schermtijd|taal|opaoma|contacten|klusjes)\.webp', lambda m: f'assets/tekening/{bestand(m.group(1))}.webp', doc)
 
     # Nesto vliegt mee langs de route

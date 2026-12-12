@@ -1,0 +1,2172 @@
+{
+ "tables": {
+  "families": [
+   {
+    "id": "f1",
+    "name": "De Vries",
+    "language": "nl",
+    "learn_language": "es",
+    "goals": [
+     "taal",
+     "verhuizen"
+    ],
+    "onboarded_at": "2026-01-01T00:00:00Z",
+    "timezone": "Europe/Madrid",
+    "land": "ES",
+    "soort": "volledig",
+    "tablet_vastzetten": true
+   }
+  ],
+  "family_members": [
+   {
+    "id": "m-ouder",
+    "family_id": "f1",
+    "user_id": "u-ouder",
+    "role": "owner",
+    "display_name": "Lisa",
+    "avatar": "🌻",
+    "birth_year": 1988,
+    "age_band": null,
+    "last_seen_at": "2026-12-12T09:00:00Z",
+    "home_sections": null,
+    "learn_subjects": null,
+    "games": null,
+    "language": null,
+    "learn_language": null,
+    "created_at": "2026-01-01"
+   },
+   {
+    "id": "m-emma",
+    "family_id": "f1",
+    "user_id": "u-emma",
+    "role": "child",
+    "display_name": "Emma",
+    "avatar": "🦊",
+    "birth_year": 2019,
+    "age_band": "6-7",
+    "last_seen_at": "2026-12-12T09:00:00Z",
+    "home_sections": null,
+    "learn_subjects": null,
+    "games": null,
+    "language": null,
+    "learn_language": null,
+    "created_at": "2026-01-02"
+   },
+   {
+    "id": "m-daan",
+    "family_id": "f1",
+    "user_id": "u-daan",
+    "role": "child",
+    "display_name": "Daan",
+    "avatar": "🐳",
+    "birth_year": 2021,
+    "age_band": "3-5",
+    "last_seen_at": "2026-12-12T09:00:00Z",
+    "home_sections": null,
+    "learn_subjects": null,
+    "games": null,
+    "language": null,
+    "learn_language": null,
+    "created_at": "2026-01-03"
+   },
+   {
+    "id": "m-opa",
+    "family_id": "f1",
+    "user_id": "u-opa",
+    "role": "grandparent",
+    "display_name": "Opa en oma",
+    "avatar": "👵",
+    "birth_year": 1955,
+    "age_band": null,
+    "last_seen_at": "2026-12-12T09:00:00Z",
+    "home_sections": null,
+    "learn_subjects": null,
+    "games": null,
+    "language": null,
+    "learn_language": null,
+    "created_at": "2026-01-04"
+   }
+  ]
+ },
+ "rpc": {
+  "ben_ik_coach": false,
+  "touch_last_seen": null,
+  "playtime_status": {
+   "__key": "p_member_id",
+   "__default": {
+    "day": "2026-12-12",
+    "base_minutes": 30,
+    "earned_minutes": 15,
+    "max_earn_minutes": 30,
+    "bonus_minutes": 0,
+    "total_minutes": 45,
+    "used_seconds": 0,
+    "remaining_seconds": 2700,
+    "youtube_kids_mode": true,
+    "sections": {
+     "games": {
+      "enabled": true,
+      "daily_limit_minutes": null,
+      "used_seconds": 0,
+      "remaining_seconds": null
+     },
+     "videos": {
+      "enabled": true,
+      "daily_limit_minutes": null,
+      "used_seconds": 0,
+      "remaining_seconds": null
+     },
+     "learn": {
+      "enabled": true,
+      "daily_limit_minutes": null,
+      "used_seconds": 0,
+      "remaining_seconds": null
+     }
+    }
+   }
+  },
+  "mijn_verhuisgids": [
+   {
+    "vertrekdatum": "2027-03-06",
+    "stappen": {
+     "voor": "klaar",
+     "id-geldig": "klaar",
+     "school-kiezen": "klaar",
+     "spaans-kinderen": "klaar",
+     "nie": "klaar",
+     "akten": "klaar",
+     "zorg-regelen": "klaar",
+     "verhuizer": "klaar",
+     "opruimen": "klaar",
+     "huisdieren": "klaar",
+     "leerplicht": "klaar",
+     "svb": "klaar"
+    },
+    "van_land": "nl",
+    "naar_land": "es"
+   }
+  ],
+  "prikbord_mijn_regio": "es-spanje",
+  "has_parent_pin": true,
+  "plek_reactie_aantallen": [],
+  "klusjes_vandaag": [
+   {
+    "id": "k1",
+    "picto": "bed",
+    "titel": "",
+    "eigen_titel": false,
+    "bedrag_cent": 25,
+    "minuten": 5,
+    "eenmalig": false,
+    "status": "goed",
+    "bericht": null,
+    "kreeg_cent": 25,
+    "kreeg_minuten": 5,
+    "stickers": 0,
+    "kreeg_stickers": null
+   },
+   {
+    "id": "k2",
+    "picto": "afruimen",
+    "titel": "",
+    "eigen_titel": false,
+    "bedrag_cent": 50,
+    "minuten": 0,
+    "eenmalig": false,
+    "status": "wacht",
+    "bericht": null,
+    "kreeg_cent": null,
+    "kreeg_minuten": null,
+    "stickers": 0,
+    "kreeg_stickers": null
+   },
+   {
+    "id": "k3",
+    "picto": "huisdier",
+    "titel": "",
+    "eigen_titel": false,
+    "bedrag_cent": 0,
+    "minuten": 10,
+    "eenmalig": false,
+    "status": null,
+    "bericht": null,
+    "kreeg_cent": null,
+    "kreeg_minuten": null,
+    "stickers": 0,
+    "kreeg_stickers": null
+   },
+   {
+    "id": "k4",
+    "picto": "tanden",
+    "titel": "",
+    "eigen_titel": false,
+    "bedrag_cent": 0,
+    "minuten": 5,
+    "eenmalig": false,
+    "status": null,
+    "bericht": null,
+    "kreeg_cent": null,
+    "kreeg_minuten": null,
+    "stickers": 0,
+    "kreeg_stickers": null
+   },
+   {
+    "id": "k5",
+    "picto": "was",
+    "titel": "",
+    "eigen_titel": false,
+    "bedrag_cent": 25,
+    "minuten": 5,
+    "eenmalig": false,
+    "status": null,
+    "bericht": null,
+    "kreeg_cent": null,
+    "kreeg_minuten": null,
+    "stickers": 0,
+    "kreeg_stickers": null
+   },
+   {
+    "id": "k6",
+    "picto": "planten",
+    "titel": "",
+    "eigen_titel": false,
+    "bedrag_cent": 0,
+    "minuten": 10,
+    "eenmalig": false,
+    "status": null,
+    "bericht": null,
+    "kreeg_cent": null,
+    "kreeg_minuten": null,
+    "stickers": 0,
+    "kreeg_stickers": null
+   }
+  ],
+  "zakgeld_status": {
+   "actief": true,
+   "vorm": "euros",
+   "rente_pct": 0,
+   "rente_max_cent": 0,
+   "potjes": {
+    "uitgeven": 850,
+    "sparen": 300,
+    "geven": 100
+   },
+   "totaal": 1250,
+   "week_cent": 100,
+   "weekdag": 6,
+   "deel_sparen": 20,
+   "deel_geven": 10,
+   "doel": null,
+   "boekingen": []
+  }
+ },
+ "functions": {},
+ "talen": {
+  "nl": {
+   "families": {
+    "f1": {
+     "language": "nl",
+     "learn_language": "es",
+     "name": "De Vries"
+    }
+   },
+   "rpc": {
+    "prikbord_berichten": [
+     {
+      "id": "p0",
+      "bericht_id": null,
+      "soort": "hulp",
+      "titel": "Wie kent een Nederlandstalige huisarts?",
+      "tekst": "Onze dochter heeft oorpijn en ons Spaans is nog niet zo goed. Liefst in de buurt van Torre del Mar.",
+      "plaats": "Torre del Mar",
+      "naam": "Marieke",
+      "created_at": "2026-12-12T09:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "nl",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p1",
+      "bericht_id": null,
+      "soort": "samen",
+      "titel": "Woensdagmiddag naar de speeltuin?",
+      "tekst": "Wij zijn nieuw hier, kinderen van 5 en 7. Wie gaat er mee naar het park bij de boulevard?",
+      "plaats": "Nerja",
+      "naam": null,
+      "created_at": "2026-12-12T07:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "nl",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p2",
+      "bericht_id": null,
+      "soort": "spullen",
+      "titel": "Kinderfiets 20 inch, €25",
+      "tekst": "Ophalen in Vélez. Afrekenen regelen we zelf. Rood, met bel en mandje.",
+      "plaats": "Vélez-Málaga",
+      "naam": null,
+      "created_at": "2026-12-12T01:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "nl",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p3",
+      "bericht_id": null,
+      "soort": "lenen",
+      "titel": "Autostoeltje te leen voor opa en oma",
+      "tekst": "Van 20 tot 27 december, ze komen op bezoek. Wie kan ons helpen?",
+      "plaats": "Torrox",
+      "naam": "Lisa",
+      "created_at": "2026-12-11T04:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "nl",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p10",
+      "bericht_id": "p0",
+      "soort": null,
+      "titel": null,
+      "tekst": "Probeer de huisartsenpost in Torrox, daar spreken ze Engels.",
+      "plaats": null,
+      "naam": null,
+      "created_at": "2026-12-12T09:30:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "nl",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p11",
+      "bericht_id": "p1",
+      "soort": null,
+      "titel": null,
+      "tekst": "Wij komen ook!",
+      "plaats": null,
+      "naam": null,
+      "created_at": "2026-12-12T08:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "nl",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p12",
+      "bericht_id": "p1",
+      "soort": null,
+      "titel": null,
+      "tekst": "Wij komen ook!",
+      "plaats": null,
+      "naam": null,
+      "created_at": "2026-12-12T07:30:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "nl",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     }
+    ],
+    "kaart_plekken": [
+     {
+      "id": "k0",
+      "naam": "Parque de la Paloma",
+      "soort": "Speeltuin",
+      "plaats": "Benalmádena",
+      "omschrijving": "Grote speeltuin met eenden en konijnen.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.598,
+      "lng": -4.52,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 9,
+      "mijn_duim": false,
+      "fotos": 0,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "gratis",
+      "kenmerken": []
+     },
+     {
+      "id": "k1",
+      "naam": "Bioparc Fuengirola",
+      "soort": "Dieren",
+      "plaats": "Fuengirola",
+      "omschrijving": "Dieren in een nagebouwd regenwoud.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.54,
+      "lng": -4.63,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 8,
+      "mijn_duim": false,
+      "fotos": 1,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "betaald",
+      "kenmerken": []
+     },
+     {
+      "id": "k2",
+      "naam": "Ruta del Río Chíllar",
+      "soort": "Wandelen",
+      "plaats": "Nerja",
+      "omschrijving": "Wandelen door de rivier, waterschoenen mee!",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.76,
+      "lng": -3.87,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 7,
+      "mijn_duim": false,
+      "fotos": 2,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "gratis",
+      "kenmerken": []
+     },
+     {
+      "id": "k3",
+      "naam": "Playa de Torre del Mar",
+      "soort": "Strand",
+      "plaats": "Torre del Mar",
+      "omschrijving": "Breed strand met speeltoestellen.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.74,
+      "lng": -4.09,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 7,
+      "mijn_duim": false,
+      "fotos": 0,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "gratis",
+      "kenmerken": []
+     },
+     {
+      "id": "k4",
+      "naam": "Aquavelis",
+      "soort": "Waterpark",
+      "plaats": "Torre del Mar",
+      "omschrijving": "Glijbanen voor jong en oud.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.75,
+      "lng": -4.1,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 6,
+      "mijn_duim": false,
+      "fotos": 1,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "betaald",
+      "kenmerken": []
+     },
+     {
+      "id": "k5",
+      "naam": "Cuevas de Nerja",
+      "soort": "Cultuur",
+      "plaats": "Nerja",
+      "omschrijving": "Grotten met enorme druipstenen.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.76,
+      "lng": -3.84,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 5,
+      "mijn_duim": false,
+      "fotos": 2,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "betaald",
+      "kenmerken": []
+     }
+    ],
+    "mijn_verhuisgids": [
+     {
+      "vertrekdatum": "2027-03-06",
+      "stappen": {
+       "voor": "klaar",
+       "id-geldig": "klaar",
+       "school-kiezen": "klaar",
+       "spaans-kinderen": "klaar",
+       "nie": "klaar",
+       "akten": "klaar",
+       "zorg-regelen": "klaar",
+       "verhuizer": "klaar",
+       "opruimen": "klaar",
+       "huisdieren": "klaar",
+       "leerplicht": "klaar",
+       "svb": "klaar"
+      },
+      "van_land": "NL",
+      "naar_land": "ES"
+     }
+    ],
+    "prikbord_mijn_regio": "es-spanje"
+   },
+   "functions": {
+    "opa-oma": {
+     "__actie": {
+      "kleinkinderen": {
+       "kinderen": [
+        {
+         "id": "m-emma",
+         "naam": "Emma",
+         "avatar": "🦊",
+         "groep": "8-9",
+         "bellen": true,
+         "leren": true,
+         "vakken": [
+          {
+           "vak": "woordjes",
+           "rondjes": 5,
+           "goed": 34
+          },
+          {
+           "vak": "sommen",
+           "rondjes": 3,
+           "goed": 21
+          }
+         ],
+         "stickers": 7,
+         "vandaag": 34,
+         "speeltijd_max": 30,
+         "speeltijd_gegeven": 0,
+         "mijn_groeten": [
+          {
+           "soort": "duim",
+           "minuten": null,
+           "gezien": true
+          }
+         ]
+        },
+        {
+         "id": "m-daan",
+         "naam": "Daan",
+         "avatar": "🐳",
+         "groep": "6-7",
+         "bellen": true,
+         "leren": true,
+         "vakken": [
+          {
+           "vak": "woordjes",
+           "rondjes": 2,
+           "goed": 12
+          },
+          {
+           "vak": "klok",
+           "rondjes": 1,
+           "goed": 6
+          }
+         ],
+         "stickers": 3,
+         "vandaag": 12,
+         "speeltijd_max": 30,
+         "speeltijd_gegeven": 10,
+         "mijn_groeten": []
+        }
+       ]
+      },
+      "ping": {
+       "id": "g1",
+       "status": "bezig",
+       "ik_belde": true,
+       "ik": 0,
+       "ander": {
+        "id": "m-opa",
+        "naam": "Opa en oma",
+        "avatar": "👵"
+       },
+       "alleen_geluid": false,
+       "tegoed": {
+        "gebruikt": 3600,
+        "max": 18000,
+        "over": 14400
+       },
+       "spel": "vier",
+       "versie": 9,
+       "groep": "8-9",
+       "spel_info": {
+        "spel": "vier",
+        "groep": "8-9",
+        "status": "bezig",
+        "beurt": 1,
+        "winnaar": null,
+        "versie": 9,
+        "staat": {
+         "kol": 7,
+         "rij": 6,
+         "nodig": 4,
+         "bord": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1
+         ],
+         "beurt": 1,
+         "klaar": false,
+         "winnaar": null,
+         "lijn": [],
+         "laatste": 36
+        }
+       }
+      },
+      "kamer": {
+       "url": "https://video.nestmundo.invalid/kamer"
+      }
+     }
+    }
+   }
+  },
+  "en": {
+   "families": {
+    "f1": {
+     "language": "en",
+     "learn_language": "es",
+     "name": "Taylor"
+    }
+   },
+   "family_members": {
+    "m-ouder": {
+     "display_name": "Sarah"
+    },
+    "m-daan": {
+     "display_name": "Jack"
+    },
+    "m-opa": {
+     "display_name": "Grandma and Grandpa"
+    }
+   },
+   "rpc": {
+    "prikbord_berichten": [
+     {
+      "id": "p0",
+      "bericht_id": null,
+      "soort": "hulp",
+      "titel": "Anyone know an English-speaking GP?",
+      "tekst": "Our daughter has earache and our Spanish isn't great yet. Ideally near Torre del Mar.",
+      "plaats": "Torre del Mar",
+      "naam": "Emily",
+      "created_at": "2026-12-12T09:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "en",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p1",
+      "bericht_id": null,
+      "soort": "samen",
+      "titel": "Playground on Wednesday afternoon?",
+      "tekst": "We're new here, kids aged 5 and 7. Who fancies the park by the promenade?",
+      "plaats": "Nerja",
+      "naam": null,
+      "created_at": "2026-12-12T07:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "en",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p2",
+      "bericht_id": null,
+      "soort": "spullen",
+      "titel": "Kids' bike 20 inch, €25",
+      "tekst": "Collect in Vélez. Red, with a bell and a basket.",
+      "plaats": "Vélez-Málaga",
+      "naam": null,
+      "created_at": "2026-12-12T01:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "en",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p3",
+      "bericht_id": null,
+      "soort": "lenen",
+      "titel": "Car seat to borrow for the grandparents",
+      "tekst": "From 20 to 27 December, they're coming to visit. Can anyone help?",
+      "plaats": "Torrox",
+      "naam": "Sarah",
+      "created_at": "2026-12-11T04:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "en",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p10",
+      "bericht_id": "p0",
+      "soort": null,
+      "titel": null,
+      "tekst": "Try the health centre in Torrox, they speak English.",
+      "plaats": null,
+      "naam": null,
+      "created_at": "2026-12-12T09:30:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "en",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p11",
+      "bericht_id": "p1",
+      "soort": null,
+      "titel": null,
+      "tekst": "We'll come too!",
+      "plaats": null,
+      "naam": null,
+      "created_at": "2026-12-12T08:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "en",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p12",
+      "bericht_id": "p1",
+      "soort": null,
+      "titel": null,
+      "tekst": "We'll come too!",
+      "plaats": null,
+      "naam": null,
+      "created_at": "2026-12-12T07:30:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "en",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     }
+    ],
+    "kaart_plekken": [
+     {
+      "id": "k0",
+      "naam": "Parque de la Paloma",
+      "soort": "Speeltuin",
+      "plaats": "Benalmádena",
+      "omschrijving": "Big playground with ducks and rabbits.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.598,
+      "lng": -4.52,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 9,
+      "mijn_duim": false,
+      "fotos": 0,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "gratis",
+      "kenmerken": []
+     },
+     {
+      "id": "k1",
+      "naam": "Bioparc Fuengirola",
+      "soort": "Dieren",
+      "plaats": "Fuengirola",
+      "omschrijving": "Animals in a recreated rainforest.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.54,
+      "lng": -4.63,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 8,
+      "mijn_duim": false,
+      "fotos": 1,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "betaald",
+      "kenmerken": []
+     },
+     {
+      "id": "k2",
+      "naam": "Ruta del Río Chíllar",
+      "soort": "Wandelen",
+      "plaats": "Nerja",
+      "omschrijving": "Walk through the river, bring water shoes!",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.76,
+      "lng": -3.87,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 7,
+      "mijn_duim": false,
+      "fotos": 2,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "gratis",
+      "kenmerken": []
+     },
+     {
+      "id": "k3",
+      "naam": "Playa de Torre del Mar",
+      "soort": "Strand",
+      "plaats": "Torre del Mar",
+      "omschrijving": "Wide beach with play equipment.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.74,
+      "lng": -4.09,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 7,
+      "mijn_duim": false,
+      "fotos": 0,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "gratis",
+      "kenmerken": []
+     },
+     {
+      "id": "k4",
+      "naam": "Aquavelis",
+      "soort": "Waterpark",
+      "plaats": "Torre del Mar",
+      "omschrijving": "Slides for young and old.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.75,
+      "lng": -4.1,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 6,
+      "mijn_duim": false,
+      "fotos": 1,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "betaald",
+      "kenmerken": []
+     },
+     {
+      "id": "k5",
+      "naam": "Cuevas de Nerja",
+      "soort": "Cultuur",
+      "plaats": "Nerja",
+      "omschrijving": "Caves with huge stalactites.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.76,
+      "lng": -3.84,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 5,
+      "mijn_duim": false,
+      "fotos": 2,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "betaald",
+      "kenmerken": []
+     }
+    ],
+    "mijn_verhuisgids": [
+     {
+      "vertrekdatum": "2027-03-06",
+      "stappen": {
+       "voor": "klaar",
+       "id-geldig": "klaar",
+       "school-kiezen": "klaar",
+       "spaans-kinderen": "klaar",
+       "nie": "klaar",
+       "akten": "klaar",
+       "zorg-regelen": "klaar",
+       "verhuizer": "klaar",
+       "opruimen": "klaar",
+       "huisdieren": "klaar",
+       "leerplicht": "klaar",
+       "svb": "klaar"
+      },
+      "van_land": "GB",
+      "naar_land": "ES"
+     }
+    ],
+    "prikbord_mijn_regio": "es-spanje"
+   },
+   "functions": {
+    "opa-oma": {
+     "__actie": {
+      "kleinkinderen": {
+       "kinderen": [
+        {
+         "id": "m-emma",
+         "naam": "Emma",
+         "avatar": "🦊",
+         "groep": "8-9",
+         "bellen": true,
+         "leren": true,
+         "vakken": [
+          {
+           "vak": "woordjes",
+           "rondjes": 5,
+           "goed": 34
+          },
+          {
+           "vak": "sommen",
+           "rondjes": 3,
+           "goed": 21
+          }
+         ],
+         "stickers": 7,
+         "vandaag": 34,
+         "speeltijd_max": 30,
+         "speeltijd_gegeven": 0,
+         "mijn_groeten": [
+          {
+           "soort": "duim",
+           "minuten": null,
+           "gezien": true
+          }
+         ]
+        },
+        {
+         "id": "m-daan",
+         "naam": "Jack",
+         "avatar": "🐳",
+         "groep": "6-7",
+         "bellen": true,
+         "leren": true,
+         "vakken": [
+          {
+           "vak": "woordjes",
+           "rondjes": 2,
+           "goed": 12
+          },
+          {
+           "vak": "klok",
+           "rondjes": 1,
+           "goed": 6
+          }
+         ],
+         "stickers": 3,
+         "vandaag": 12,
+         "speeltijd_max": 30,
+         "speeltijd_gegeven": 10,
+         "mijn_groeten": []
+        }
+       ]
+      },
+      "ping": {
+       "id": "g1",
+       "status": "bezig",
+       "ik_belde": true,
+       "ik": 0,
+       "ander": {
+        "id": "m-opa",
+        "naam": "Grandma and Grandpa",
+        "avatar": "👵"
+       },
+       "alleen_geluid": false,
+       "tegoed": {
+        "gebruikt": 3600,
+        "max": 18000,
+        "over": 14400
+       },
+       "spel": "vier",
+       "versie": 9,
+       "groep": "8-9",
+       "spel_info": {
+        "spel": "vier",
+        "groep": "8-9",
+        "status": "bezig",
+        "beurt": 1,
+        "winnaar": null,
+        "versie": 9,
+        "staat": {
+         "kol": 7,
+         "rij": 6,
+         "nodig": 4,
+         "bord": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1
+         ],
+         "beurt": 1,
+         "klaar": false,
+         "winnaar": null,
+         "lijn": [],
+         "laatste": 36
+        }
+       }
+      },
+      "kamer": {
+       "url": "https://video.nestmundo.invalid/kamer"
+      }
+     }
+    }
+   }
+  },
+  "de": {
+   "families": {
+    "f1": {
+     "language": "de",
+     "learn_language": "es",
+     "name": "Becker"
+    }
+   },
+   "family_members": {
+    "m-ouder": {
+     "display_name": "Julia"
+    },
+    "m-daan": {
+     "display_name": "Lukas"
+    },
+    "m-opa": {
+     "display_name": "Oma und Opa"
+    }
+   },
+   "rpc": {
+    "prikbord_berichten": [
+     {
+      "id": "p0",
+      "bericht_id": null,
+      "soort": "hulp",
+      "titel": "Kennt jemand einen deutschsprachigen Kinderarzt?",
+      "tekst": "Unsere Tochter hat Ohrenschmerzen und unser Spanisch ist noch nicht so gut. Am liebsten bei Torre del Mar.",
+      "plaats": "Torre del Mar",
+      "naam": "Katrin",
+      "created_at": "2026-12-12T09:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "de",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p1",
+      "bericht_id": null,
+      "soort": "samen",
+      "titel": "Mittwochnachmittag auf den Spielplatz?",
+      "tekst": "Wir sind neu hier, Kinder von 5 und 7. Wer kommt mit in den Park an der Promenade?",
+      "plaats": "Nerja",
+      "naam": null,
+      "created_at": "2026-12-12T07:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "de",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p2",
+      "bericht_id": null,
+      "soort": "spullen",
+      "titel": "Kinderfahrrad 20 Zoll, 25 €",
+      "tekst": "Abholen in Vélez. Rot, mit Klingel und Körbchen.",
+      "plaats": "Vélez-Málaga",
+      "naam": null,
+      "created_at": "2026-12-12T01:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "de",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p3",
+      "bericht_id": null,
+      "soort": "lenen",
+      "titel": "Kindersitz zum Ausleihen für Oma und Opa",
+      "tekst": "Vom 20. bis 27. Dezember kommen sie zu Besuch. Wer kann helfen?",
+      "plaats": "Torrox",
+      "naam": "Julia",
+      "created_at": "2026-12-11T04:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "de",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p10",
+      "bericht_id": "p0",
+      "soort": null,
+      "titel": null,
+      "tekst": "Probier das Gesundheitszentrum in Torrox, dort spricht man Englisch.",
+      "plaats": null,
+      "naam": null,
+      "created_at": "2026-12-12T09:30:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "de",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p11",
+      "bericht_id": "p1",
+      "soort": null,
+      "titel": null,
+      "tekst": "Wir kommen auch!",
+      "plaats": null,
+      "naam": null,
+      "created_at": "2026-12-12T08:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "de",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p12",
+      "bericht_id": "p1",
+      "soort": null,
+      "titel": null,
+      "tekst": "Wir kommen auch!",
+      "plaats": null,
+      "naam": null,
+      "created_at": "2026-12-12T07:30:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "de",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     }
+    ],
+    "kaart_plekken": [
+     {
+      "id": "k0",
+      "naam": "Parque de la Paloma",
+      "soort": "Speeltuin",
+      "plaats": "Benalmádena",
+      "omschrijving": "Großer Spielplatz mit Enten und Kaninchen.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.598,
+      "lng": -4.52,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 9,
+      "mijn_duim": false,
+      "fotos": 0,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "gratis",
+      "kenmerken": []
+     },
+     {
+      "id": "k1",
+      "naam": "Bioparc Fuengirola",
+      "soort": "Dieren",
+      "plaats": "Fuengirola",
+      "omschrijving": "Tiere in einem nachgebauten Regenwald.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.54,
+      "lng": -4.63,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 8,
+      "mijn_duim": false,
+      "fotos": 1,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "betaald",
+      "kenmerken": []
+     },
+     {
+      "id": "k2",
+      "naam": "Ruta del Río Chíllar",
+      "soort": "Wandelen",
+      "plaats": "Nerja",
+      "omschrijving": "Wandern durch den Fluss, Wasserschuhe mit!",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.76,
+      "lng": -3.87,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 7,
+      "mijn_duim": false,
+      "fotos": 2,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "gratis",
+      "kenmerken": []
+     },
+     {
+      "id": "k3",
+      "naam": "Playa de Torre del Mar",
+      "soort": "Strand",
+      "plaats": "Torre del Mar",
+      "omschrijving": "Breiter Strand mit Spielgeräten.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.74,
+      "lng": -4.09,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 7,
+      "mijn_duim": false,
+      "fotos": 0,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "gratis",
+      "kenmerken": []
+     },
+     {
+      "id": "k4",
+      "naam": "Aquavelis",
+      "soort": "Waterpark",
+      "plaats": "Torre del Mar",
+      "omschrijving": "Rutschen für Klein und Groß.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.75,
+      "lng": -4.1,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 6,
+      "mijn_duim": false,
+      "fotos": 1,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "betaald",
+      "kenmerken": []
+     },
+     {
+      "id": "k5",
+      "naam": "Cuevas de Nerja",
+      "soort": "Cultuur",
+      "plaats": "Nerja",
+      "omschrijving": "Höhlen mit riesigen Tropfsteinen.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.76,
+      "lng": -3.84,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 5,
+      "mijn_duim": false,
+      "fotos": 2,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "betaald",
+      "kenmerken": []
+     }
+    ],
+    "mijn_verhuisgids": [
+     {
+      "vertrekdatum": "2027-03-06",
+      "stappen": {
+       "voor": "klaar",
+       "id-geldig": "klaar",
+       "school-kiezen": "klaar",
+       "spaans-kinderen": "klaar",
+       "nie": "klaar",
+       "akten": "klaar",
+       "zorg-regelen": "klaar",
+       "verhuizer": "klaar",
+       "opruimen": "klaar",
+       "huisdieren": "klaar",
+       "leerplicht": "klaar",
+       "svb": "klaar"
+      },
+      "van_land": "DE",
+      "naar_land": "ES"
+     }
+    ],
+    "prikbord_mijn_regio": "es-spanje"
+   },
+   "functions": {
+    "opa-oma": {
+     "__actie": {
+      "kleinkinderen": {
+       "kinderen": [
+        {
+         "id": "m-emma",
+         "naam": "Emma",
+         "avatar": "🦊",
+         "groep": "8-9",
+         "bellen": true,
+         "leren": true,
+         "vakken": [
+          {
+           "vak": "woordjes",
+           "rondjes": 5,
+           "goed": 34
+          },
+          {
+           "vak": "sommen",
+           "rondjes": 3,
+           "goed": 21
+          }
+         ],
+         "stickers": 7,
+         "vandaag": 34,
+         "speeltijd_max": 30,
+         "speeltijd_gegeven": 0,
+         "mijn_groeten": [
+          {
+           "soort": "duim",
+           "minuten": null,
+           "gezien": true
+          }
+         ]
+        },
+        {
+         "id": "m-daan",
+         "naam": "Lukas",
+         "avatar": "🐳",
+         "groep": "6-7",
+         "bellen": true,
+         "leren": true,
+         "vakken": [
+          {
+           "vak": "woordjes",
+           "rondjes": 2,
+           "goed": 12
+          },
+          {
+           "vak": "klok",
+           "rondjes": 1,
+           "goed": 6
+          }
+         ],
+         "stickers": 3,
+         "vandaag": 12,
+         "speeltijd_max": 30,
+         "speeltijd_gegeven": 10,
+         "mijn_groeten": []
+        }
+       ]
+      },
+      "ping": {
+       "id": "g1",
+       "status": "bezig",
+       "ik_belde": true,
+       "ik": 0,
+       "ander": {
+        "id": "m-opa",
+        "naam": "Oma und Opa",
+        "avatar": "👵"
+       },
+       "alleen_geluid": false,
+       "tegoed": {
+        "gebruikt": 3600,
+        "max": 18000,
+        "over": 14400
+       },
+       "spel": "vier",
+       "versie": 9,
+       "groep": "8-9",
+       "spel_info": {
+        "spel": "vier",
+        "groep": "8-9",
+        "status": "bezig",
+        "beurt": 1,
+        "winnaar": null,
+        "versie": 9,
+        "staat": {
+         "kol": 7,
+         "rij": 6,
+         "nodig": 4,
+         "bord": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1
+         ],
+         "beurt": 1,
+         "klaar": false,
+         "winnaar": null,
+         "lijn": [],
+         "laatste": 36
+        }
+       }
+      },
+      "kamer": {
+       "url": "https://video.nestmundo.invalid/kamer"
+      }
+     }
+    }
+   }
+  },
+  "es": {
+   "families": {
+    "f1": {
+     "language": "es",
+     "learn_language": "nl",
+     "name": "García",
+     "land": "NL",
+     "timezone": "Europe/Amsterdam"
+    }
+   },
+   "family_members": {
+    "m-ouder": {
+     "display_name": "Lucía"
+    },
+    "m-emma": {
+     "display_name": "Sofía"
+    },
+    "m-daan": {
+     "display_name": "Pablo"
+    },
+    "m-opa": {
+     "display_name": "Los abuelos"
+    }
+   },
+   "rpc": {
+    "prikbord_berichten": [
+     {
+      "id": "p0",
+      "bericht_id": null,
+      "soort": "hulp",
+      "titel": "¿Alguien conoce un pediatra que hable español?",
+      "tekst": "Nuestra hija tiene dolor de oído y nuestro neerlandés aún no es muy bueno. Mejor cerca de Utrecht.",
+      "plaats": "Utrecht",
+      "naam": "Marta",
+      "created_at": "2026-12-12T09:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "es",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p1",
+      "bericht_id": null,
+      "soort": "samen",
+      "titel": "¿Parque el miércoles por la tarde?",
+      "tekst": "Somos nuevos, niños de 5 y 7 años. ¿Quién viene al parque Máximapark?",
+      "plaats": "Amersfoort",
+      "naam": null,
+      "created_at": "2026-12-12T07:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "es",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p2",
+      "bericht_id": null,
+      "soort": "spullen",
+      "titel": "Bici infantil de 20 pulgadas, 25 €",
+      "tekst": "Recoger en Amersfoort. Roja, con timbre y cesta.",
+      "plaats": "Zeist",
+      "naam": null,
+      "created_at": "2026-12-12T01:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "es",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p3",
+      "bericht_id": null,
+      "soort": "lenen",
+      "titel": "Silla de coche prestada para los abuelos",
+      "tekst": "Del 20 al 27 de diciembre vienen de visita. ¿Alguien nos ayuda?",
+      "plaats": "Houten",
+      "naam": "Lucía",
+      "created_at": "2026-12-11T04:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "es",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p10",
+      "bericht_id": "p0",
+      "soort": null,
+      "titel": null,
+      "tekst": "Prueba el centro de salud de Zeist, hablan inglés.",
+      "plaats": null,
+      "naam": null,
+      "created_at": "2026-12-12T09:30:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "es",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p11",
+      "bericht_id": "p1",
+      "soort": null,
+      "titel": null,
+      "tekst": "¡Nosotros también vamos!",
+      "plaats": null,
+      "naam": null,
+      "created_at": "2026-12-12T08:00:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "es",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     },
+     {
+      "id": "p12",
+      "bericht_id": "p1",
+      "soort": null,
+      "titel": null,
+      "tekst": "¡Nosotros también vamos!",
+      "plaats": null,
+      "naam": null,
+      "created_at": "2026-12-12T07:30:00Z",
+      "van_ons": false,
+      "prive": false,
+      "prive_aan_ons": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "geregeld": false,
+      "verlopen": false,
+      "taal": "es",
+      "vertaling_titel": null,
+      "vertaling_tekst": null,
+      "nieuw": false
+     }
+    ],
+    "kaart_plekken": [
+     {
+      "id": "k0",
+      "naam": "Speeltuin De Pan",
+      "soort": "Speeltuin",
+      "plaats": "Utrecht",
+      "omschrijving": "Gran parque infantil con animales.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.598,
+      "lng": -4.52,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 9,
+      "mijn_duim": false,
+      "fotos": 0,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "gratis",
+      "kenmerken": []
+     },
+     {
+      "id": "k1",
+      "naam": "DierenPark Amersfoort",
+      "soort": "Dieren",
+      "plaats": "Amersfoort",
+      "omschrijving": "Animales de todo el mundo.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.54,
+      "lng": -4.63,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 8,
+      "mijn_duim": false,
+      "fotos": 1,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "betaald",
+      "kenmerken": []
+     },
+     {
+      "id": "k2",
+      "naam": "Wandelen op de Utrechtse Heuvelrug",
+      "soort": "Wandelen",
+      "plaats": "Zeist",
+      "omschrijving": "Bosques y brezales, ¡con barro!",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.76,
+      "lng": -3.87,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 7,
+      "mijn_duim": false,
+      "fotos": 2,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "gratis",
+      "kenmerken": []
+     },
+     {
+      "id": "k3",
+      "naam": "Strand Maarsseveense Plassen",
+      "soort": "Strand",
+      "plaats": "Maarssen",
+      "omschrijving": "Lago con playa para nadar.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.74,
+      "lng": -4.09,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 7,
+      "mijn_duim": false,
+      "fotos": 0,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "gratis",
+      "kenmerken": []
+     },
+     {
+      "id": "k4",
+      "naam": "Het Spoorwegmuseum",
+      "soort": "Museum",
+      "plaats": "Utrecht",
+      "omschrijving": "Trenes de verdad para subir.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.75,
+      "lng": -4.1,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 6,
+      "mijn_duim": false,
+      "fotos": 1,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "betaald",
+      "kenmerken": []
+     },
+     {
+      "id": "k5",
+      "naam": "Kasteel de Haar",
+      "soort": "Cultuur",
+      "plaats": "Haarzuilens",
+      "omschrijving": "Un castillo de cuento con jardines.",
+      "leeftijd_min": 2,
+      "leeftijd_max": 12,
+      "lat": 36.76,
+      "lng": -3.84,
+      "info_link": "",
+      "van_ons": false,
+      "van_nestmundo": false,
+      "status": "zichtbaar",
+      "mag_terugzetten": false,
+      "duimpjes": 5,
+      "mijn_duim": false,
+      "fotos": 2,
+      "created_at": "2026-11-01T10:00:00Z",
+      "prijs": "betaald",
+      "kenmerken": []
+     }
+    ],
+    "mijn_verhuisgids": [
+     {
+      "vertrekdatum": "2027-03-06",
+      "stappen": {
+       "voor": "klaar",
+       "id-geldig": "klaar",
+       "school-kiezen": "klaar",
+       "spaans-kinderen": "klaar",
+       "nie": "klaar",
+       "akten": "klaar",
+       "zorg-regelen": "klaar",
+       "verhuizer": "klaar",
+       "opruimen": "klaar",
+       "huisdieren": "klaar",
+       "leerplicht": "klaar",
+       "svb": "klaar"
+      },
+      "van_land": "ES",
+      "naar_land": "NL"
+     }
+    ],
+    "prikbord_mijn_regio": "nl-nederland"
+   },
+   "functions": {
+    "opa-oma": {
+     "__actie": {
+      "kleinkinderen": {
+       "kinderen": [
+        {
+         "id": "m-emma",
+         "naam": "Sofía",
+         "avatar": "🦊",
+         "groep": "8-9",
+         "bellen": true,
+         "leren": true,
+         "vakken": [
+          {
+           "vak": "woordjes",
+           "rondjes": 5,
+           "goed": 34
+          },
+          {
+           "vak": "sommen",
+           "rondjes": 3,
+           "goed": 21
+          }
+         ],
+         "stickers": 7,
+         "vandaag": 34,
+         "speeltijd_max": 30,
+         "speeltijd_gegeven": 0,
+         "mijn_groeten": [
+          {
+           "soort": "duim",
+           "minuten": null,
+           "gezien": true
+          }
+         ]
+        },
+        {
+         "id": "m-daan",
+         "naam": "Pablo",
+         "avatar": "🐳",
+         "groep": "6-7",
+         "bellen": true,
+         "leren": true,
+         "vakken": [
+          {
+           "vak": "woordjes",
+           "rondjes": 2,
+           "goed": 12
+          },
+          {
+           "vak": "klok",
+           "rondjes": 1,
+           "goed": 6
+          }
+         ],
+         "stickers": 3,
+         "vandaag": 12,
+         "speeltijd_max": 30,
+         "speeltijd_gegeven": 10,
+         "mijn_groeten": []
+        }
+       ]
+      },
+      "ping": {
+       "id": "g1",
+       "status": "bezig",
+       "ik_belde": true,
+       "ik": 0,
+       "ander": {
+        "id": "m-opa",
+        "naam": "Los abuelos",
+        "avatar": "👵"
+       },
+       "alleen_geluid": false,
+       "tegoed": {
+        "gebruikt": 3600,
+        "max": 18000,
+        "over": 14400
+       },
+       "spel": "vier",
+       "versie": 9,
+       "groep": "8-9",
+       "spel_info": {
+        "spel": "vier",
+        "groep": "8-9",
+        "status": "bezig",
+        "beurt": 1,
+        "winnaar": null,
+        "versie": 9,
+        "staat": {
+         "kol": 7,
+         "rij": 6,
+         "nodig": 4,
+         "bord": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1
+         ],
+         "beurt": 1,
+         "klaar": false,
+         "winnaar": null,
+         "lijn": [],
+         "laatste": 36
+        }
+       }
+      },
+      "kamer": {
+       "url": "https://video.nestmundo.invalid/kamer"
+      }
+     }
+    }
+   }
+  }
+ }
+}
