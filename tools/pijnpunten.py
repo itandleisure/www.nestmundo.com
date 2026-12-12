@@ -981,7 +981,7 @@ PAGINAS["een-prijs-per-gezin/"] = dict(
     kaart="Geen abonnement per kind: één prijs voor het hele gezin, en familie en vrienden doen gratis mee.",
     h1="Eén prijs, voor het hele gezin",
     lead="Een leerapp voor de oudste, een taalapp voor de jongste, nog iets voor jezelf. Bij drie kinderen loopt dat snel op. Nestmundo is één abonnement voor het hele gezin.",
-    film=dict(bestand="een-prijs-per-gezin-nl", duur="PT29S", datum="2026-12-11",
+    film=dict(bestand="een-prijs-per-gezin-nl", duur="PT30S", datum="2026-12-12",
               naam="Eén prijs, voor het hele gezin",
               uitleg="Kort filmpje met Mila, Teo, Nesto, opa, oma en vriendjes over één abonnement voor het hele gezin."),
     blokken=[
