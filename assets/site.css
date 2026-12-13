@@ -368,3 +368,9 @@ form.wl.los{max-width:720px;margin:0 auto;border:1px solid var(--lijn);box-shado
 /* Uitnodigingslink (?ref=CODE): balkje onderaan met de korting */
 .ref-balk{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:12px;width:calc(100% - 24px);max-width:560px;box-sizing:border-box;padding:12px 12px 12px 18px;border-radius:18px;background:#14213a;color:#fff;font-weight:600;font-size:.95rem;line-height:1.35;box-shadow:0 12px 30px -10px rgba(20,33,58,.45)}
 .ref-balk button{flex:none;width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:1.2rem;cursor:pointer}
+/* Landingspagina uitnodiging (uitgenodigd/): code groot in beeld, knoppen naar browser en winkels */
+.uitnodiging-code{margin:18px auto 6px;padding:18px 20px;border-radius:22px;background:#fff;border:2px dashed var(--lijn);max-width:420px;text-align:center}
+.uitnodiging-code .code{font-size:clamp(1.8rem,7vw,2.6rem);font-weight:800;letter-spacing:.12em;margin:0 0 12px;color:var(--ink);word-break:break-all}
+.winkelknoppen{display:flex;flex-direction:column;gap:12px;max-width:420px;margin:22px auto 0}
+.winkelknoppen .btn.winkel{justify-content:center;text-align:center}
+.winkelknoppen .btn.winkel small{display:block;font-weight:500;font-size:.82rem;opacity:.75}
