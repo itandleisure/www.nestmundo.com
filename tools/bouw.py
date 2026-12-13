@@ -591,6 +591,7 @@ import testgezin
 import overons
 import werkgevers
 import partners
+import uitgenodigd
 import route
 VERGELIJK_PAGINAS, VTABEL = None, None
 
@@ -1021,7 +1022,7 @@ def privacy_pagina(lang):
 
 
 VERGELIJK_PAGINAS, VTABEL = vergelijk.bouw(globals())
-for pad, inhoud in {**testgezin.bouw(globals()), **overons.bouw(globals()), **werkgevers.bouw(globals()), **partners.bouw(globals())}.items():
+for pad, inhoud in {**testgezin.bouw(globals()), **overons.bouw(globals()), **werkgevers.bouw(globals()), **partners.bouw(globals()), **uitgenodigd.bouw(globals())}.items():
     uit = ROOT / pad
     uit.parent.mkdir(parents=True, exist_ok=True)
     uit.write_text(route.stijl(inhoud, pad), encoding="utf-8")

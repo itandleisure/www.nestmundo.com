@@ -26,6 +26,9 @@
     } catch (e) { /* laat de link zoals hij is */ }
   });
 
+  // Op de landingspagina zelf staat de korting al groot in beeld: geen balkje.
+  if (document.body.classList.contains("uitgenodigd")) return;
+  var PAD = { nl: "uitgenodigd/", en: "en/invited/", es: "es/invitacion/", de: "de/eingeladen/" };
   var cfg = window.NESTMUNDO || {};
   if (!T || !cfg.supabaseUrl || !cfg.supabaseKey) return;
   var headers = { "Content-Type": "application/json", apikey: cfg.supabaseKey };
@@ -38,8 +41,10 @@
     var balk = document.createElement("div");
     balk.className = "ref-balk";
     balk.setAttribute("role", "status");
-    var p = document.createElement("span");
-    p.textContent = "🎁 " + T[0].replace("{c}", x.code).replace("{k}", k);
+    var p = document.createElement("a");
+    p.href = "/" + (PAD[lang] || PAD.en) + "?ref=" + encodeURIComponent(x.code);
+    p.style.color = "inherit";
+    p.textContent = "🎁 " + T[0].replace("{c}", x.code).replace("{k}", k) + " →";
     var dicht = document.createElement("button");
     dicht.type = "button"; dicht.textContent = "×"; dicht.setAttribute("aria-label", T[1]);
     dicht.onclick = function () { balk.remove(); };
