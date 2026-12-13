@@ -566,6 +566,22 @@ DE = {
     "Illustration: Mila and Teo on a video call with grandma Rosa and grandpa Max, playing a game": "Gezeichnet: Mila und Teo im Videoanruf mit Oma Rosa und Opa Max, mit einem Spiel dabei",
     "Illustration: Mila, Teo and Lina playing on the beach": "Gezeichnet: Mila, Teo und Lina spielen am Strand",
     "Illustration: Teo sets the table, the chore board already has two ticks": "Gezeichnet: Teo deckt den Tisch, auf der Aufgabentafel sind schon zwei Haken",
+    # Leren met beloning voorop (december 2026)
+    "Your child learns the new language through play and earns play time with it. No ads, works offline, and you stay in charge. With help for the move and family close by. Become one of the first 250 founder families.":
+        "Dein Kind lernt spielerisch die neue Sprache und verdient sich damit Spielzeit. Ohne Werbung, auch offline, und du behältst die Kontrolle. Mit Hilfe beim Umzug und der Familie ganz nah. Werde eine der ersten 250 Gründerfamilien.",
+    "Your child learns the new language. And earns play time with it.": "Dein Kind lernt die neue Sprache. Und verdient sich damit Spielzeit.",
+    "Nestmundo is the family app for moving abroad with children. Your child learns the language of your new country through play, and a full sticker book earns extra play time. No ads, works without internet, and you stay in charge. Help with the move and calls with the grandparents are included too.":
+        "Nestmundo ist die Familien-App zum Auswandern mit Kindern. Dein Kind lernt spielerisch die Sprache eures neuen Landes, und ein volles Stickerheft bringt extra Spielzeit. Ohne Werbung, auch ohne Internet, und du behältst die Kontrolle. Hilfe beim Umzug und Videoanrufe mit Oma und Opa sind auch dabei.",
+    "No ads, works offline": "Ohne Werbung, auch offline",
+    "A play-time clock per child, per section. You decide how much play time there is each day, for videos or games for example. When time is up, the game stops.":
+        "Eine Spielzeituhr pro Kind und Bereich. Du bestimmst, wie viel Spielzeit es jeden Tag gibt, zum Beispiel für Videos oder Spiele. Ist die Zeit um, stoppt das Spiel.",
+    "You can always give extra minutes: on your own phone, or on the tablet with your parent PIN. That works without internet too, for example on a plane.":
+        "Extra-Minuten kannst du jederzeit geben: auf deinem eigenen Handy oder auf dem Tablet mit deiner Eltern-PIN. Das klappt auch ohne Internet, zum Beispiel im Flugzeug.",
+    "Your child learns the new language, and earns play time with it": "Dein Kind lernt die neue Sprache und verdient sich damit Spielzeit",
+    "Every right answer is a star, ten stars make a sticker and a full sticker book earns extra play time. You choose how much.":
+        "Jede richtige Antwort ist ein Stern, zehn Sterne sind ein Sticker und ein volles Stickerheft bringt extra Spielzeit. Du bestimmst, wie viel.",
+    "Works without internet: in the car, on the plane or at the campsite. The level adapts to your child by itself.":
+        "Funktioniert ohne Internet: im Auto, im Flugzeug oder auf dem Campingplatz. Das Niveau passt sich von selbst an dein Kind an.",
 }
 
 
