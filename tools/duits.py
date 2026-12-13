@@ -674,7 +674,7 @@ DE.update({
     "Your name": "Dein Name",
     "Job title (optional)": "Funktion (optional)",
     "Work email address": "Geschäftliche E-Mail-Adresse",
-    "Phone number (optional)": "Telefonnummer (optional)",
+    "Phone number": "Telefonnummer",
     "How many families?": "Um wie viele Familien geht es?",
     "Up to 25 families (€1,500 a year)": "Bis zu 25 Familien (1.500 € pro Jahr)",
     "Up to 100 families (€5,000 a year)": "Bis zu 100 Familien (5.000 € pro Jahr)",
