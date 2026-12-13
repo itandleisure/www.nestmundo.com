@@ -14,12 +14,12 @@ T = {}
 
 T["nl"] = dict(
     pad="", titel="Nestmundo · de gezinsapp voor emigreren met kinderen",
-    omschrijving="Kinderen leren spelenderwijs de nieuwe taal, ouders regelen de verhuizing stap voor stap en familie en vrienden, zoals opa en oma, blijven dichtbij. Spelletjes zonder reclame. Word een van de eerste 250 founder-gezinnen.",
+    omschrijving="Je kind leert spelenderwijs de nieuwe taal en verdient er speeltijd mee. Zonder reclame, ook zonder internet, en jij houdt de regie. Met hulp bij de verhuizing en familie dichtbij. Word een van de eerste 250 founder-gezinnen.",
     menu=["Wat het doet", "Prijzen", "Aanmelden"],
     hero_label="Van Nederland naar Spanje",
-    hero_h1="Jullie verhuizen naar een nieuw land. Het nest gaat mee.",
-    hero_lead="Nestmundo is de gezinsapp voor emigreren met kinderen. Eén veilige plek waar kinderen spelenderwijs de nieuwe taal leren, ouders de verhuizing stap voor stap regelen en familie en vrienden, zoals opa en oma, gewoon dichtbij blijven.",
-    chips=["Voor kinderen van 4 tot 12", "Spelletjes zonder reclame", "14 dagen gratis"],
+    hero_h1="Je kind leert de nieuwe taal. En verdient er speeltijd mee.",
+    hero_lead="Nestmundo is de gezinsapp voor emigreren met kinderen. Je kind leert spelenderwijs de taal van jullie nieuwe land, en een vol stickerboek levert extra speeltijd op. Zonder reclame, ook zonder internet, en jij houdt de regie. Hulp bij de verhuizing en bellen met opa en oma zitten er gewoon bij.",
+    chips=["Leren levert speeltijd op", "Zonder reclame, ook offline", "14 dagen gratis"],
     cta="Word founder-gezin", cta2="Bekijk wat het doet",
     hero_alt="Gezin met kinderen bij een tablet",
     zorgen_label="Herken je dit?",
@@ -40,7 +40,8 @@ T["nl"] = dict(
              p="Op YouTube en in gewone apps bepaalt een algoritme wat je kind daarna ziet. In Nestmundo niet.",
              li=["Jij kiest per kind de YouTube-kanalen en de spelletjes.",
                  "Geen zoekbalk en geen eindeloze aanbevelingen.",
-                 "Een speeltijdklok per kind, per onderdeel. Jij stelt zelf in hoeveel speeltijd er per dag is, bijvoorbeeld voor filmpjes of spelletjes.",
+                 "Een speeltijdklok per kind, per onderdeel. Jij stelt zelf in hoeveel speeltijd er per dag is, bijvoorbeeld voor filmpjes of spelletjes. Is de tijd op, dan stopt het spel.",
+                 "Extra minuten geven kan altijd: op je eigen telefoon, of op de tablet met je ouderpincode. Dat werkt ook zonder internet, bijvoorbeeld in het vliegtuig.",
                  "Zet de tablet vast als je wilt: alleen Nestmundo, of Nestmundo met een paar andere apps die jij kiest. Dat regel je in de instellingen van de tablet zelf, en wij leggen uit hoe. Hoeft niet: zonder vastzetten werkt alles ook."],
              foto="schermtijd", scherm="kind-home", staand=False, alt="Kind met tablet op de bank", salt="Kinderscherm met speeltijdklok",
              meer=("schermtijd/", "Hoeveel schermtijd is genoeg?")),
@@ -54,11 +55,12 @@ T["nl"] = dict(
              eerlijk="Eerlijk is eerlijk: filmpjes spelen af in de speler van YouTube. Nestmundo toont zelf nooit reclame, maar YouTube kan dat in zijn speler wel doen.",
              foto=None, scherm="games", staand=False, alt="", salt="Overzicht van spelletjes in Nestmundo",
              meer=("spelletjes-zonder-reclame/", "Bekijk het filmpje over reclame in spelletjes")),
-        dict(label="Leren levert speeltijd op", h="Je kind leert de nieuwe taal, zonder de eigen taal te verliezen",
+        dict(label="Leren levert speeltijd op", h="Je kind leert de nieuwe taal, en verdient er speeltijd mee",
              p="De eerste maanden op een Spaanse school zijn zwaar. Tegelijk wil je dat het Nederlands op peil blijft, voor opa en oma en voor als jullie ooit teruggaan.",
              li=["Spaans, Nederlands, rekenen, aardrijkskunde, topografie, geschiedenis en natuur en techniek, op het niveau van de Nederlandse groepen én de Spaanse cursos.",
                  "Uitleg in beide talen, ook voorgelezen.",
-                 "Een vol stickerboek geeft extra speeltijd. Leren loont dus echt.",
+                 "Elk goed antwoord is een ster, tien sterren zijn een sticker en een vol stickerboek geeft extra speeltijd. Jij kiest hoeveel. Leren loont dus echt.",
+                 "Werkt zonder internet: in de auto, in het vliegtuig en op de camping. Het niveau past zich vanzelf aan je kind aan.",
                  "Begin al voor vertrek. Ook voor ouders: de zinnen voor de huisarts, het schoolplein en de gemeente."],
              foto="taal", scherm="leren-sommen", staand=False, alt="Kind leert met tablet aan tafel", salt="Topografie per groep, met mascotte Nesto",
              meer=("nederlands-blijven-spreken/", "Hoe houd je het Nederlands op peil?")),
@@ -133,12 +135,12 @@ T["nl"] = dict(
 
 T["en"] = dict(
     pad="../", titel="Nestmundo · the family app for moving abroad with children",
-    omschrijving="Children learn the new language through play, parents plan the move step by step, and family and friends, like grandma and grandpa, stay close. Games without ads. Become one of the first 250 founder families.",
+    omschrijving="Your child learns the new language through play and earns play time with it. No ads, works offline, and you stay in charge. With help for the move and family close by. Become one of the first 250 founder families.",
     menu=["What it does", "Pricing", "Sign up"],
     hero_label="From the UK to Spain",
-    hero_h1="You are moving to a new country. The nest comes along.",
-    hero_lead="Nestmundo is the family app for moving abroad with children. One safe place where children learn the new language through play, parents plan the move step by step, and family and friends, like grandma and grandpa, stay close.",
-    chips=["For children aged 4 to 12", "Games without ads", "14 days free"],
+    hero_h1="Your child learns the new language. And earns play time with it.",
+    hero_lead="Nestmundo is the family app for moving abroad with children. Your child learns the language of your new country through play, and a full sticker book earns extra play time. No ads, works without internet, and you stay in charge. Help with the move and calls with the grandparents are included too.",
+    chips=["Learning earns play time", "No ads, works offline", "14 days free"],
     cta="Become a founder family", cta2="See what it does",
     hero_alt="Family with children around a tablet",
     zorgen_label="Sound familiar?",
@@ -159,7 +161,8 @@ T["en"] = dict(
              p="On YouTube and regular apps, an algorithm decides what your child sees next. Not in Nestmundo.",
              li=["Choose the YouTube channels and games per child.",
                  "No search bar and no endless recommendations.",
-                 "A play-time clock per child, per section. You decide how much play time there is each day, for videos or games for example.",
+                 "A play-time clock per child, per section. You decide how much play time there is each day, for videos or games for example. When time is up, the game stops.",
+                 "You can always give extra minutes: on your own phone, or on the tablet with your parent PIN. That works without internet too, for example on a plane.",
                  "Lock the tablet if you like: only Nestmundo, or Nestmundo plus a few other apps you choose. You set this up in the tablet's own settings, and we show you how. It's optional: everything works without it too."],
              foto="schermtijd", scherm="kind-home", staand=False, alt="Child with tablet on the sofa", salt="Child screen with play-time clock"),
         dict(label="Games without ads", h="Games without ads. Really.",
@@ -170,11 +173,12 @@ T["en"] = dict(
                  "You pay one subscription per family. That is how we earn our money, not from your child."],
              eerlijk="To be fair: videos play in YouTube's own player. Nestmundo never shows ads itself, but YouTube may in its player.",
              foto=None, scherm="games", staand=False, alt="", salt="Games overview in Nestmundo"),
-        dict(label="Learning earns play time", h="Your child learns the new language without losing their own",
+        dict(label="Learning earns play time", h="Your child learns the new language, and earns play time with it",
              p="The first months at a Spanish school are hard. At the same time you want their own language to stay strong.",
              li=["Spanish and your own language, maths, geography, map skills, history, and nature and technology, for every school year.",
                  "Explanations in both languages, also read aloud.",
-                 "A full sticker book earns extra play time.",
+                 "Every right answer is a star, ten stars make a sticker and a full sticker book earns extra play time. You choose how much.",
+                 "Works without internet: in the car, on the plane or at the campsite. The level adapts to your child by itself.",
                  "Start before you leave. Parents get useful phrases too."],
              foto="taal", scherm="leren-sommen", staand=False, alt="Child learning with a tablet", salt="Topography per school year, with mascot Nesto"),
         dict(label="Calls with family and friends", h="Family and friends stay involved, even 2,000 kilometres away",
@@ -248,12 +252,12 @@ T["en"] = dict(
 
 T["es"] = dict(
     pad="../", titel="Nestmundo · la app familiar para mudarse al extranjero con niños",
-    omschrijving="Los niños aprenden el nuevo idioma jugando, los padres organizan la mudanza paso a paso y la familia y los amigos, como los abuelos, siguen cerca. Juegos sin anuncios. Sé una de las primeras 250 familias fundadoras.",
+    omschrijving="Tu hijo aprende el nuevo idioma jugando y gana tiempo de juego con ello. Sin anuncios, también sin internet, y tú tienes el control. Con ayuda para la mudanza y la familia cerca. Sé una de las primeras 250 familias fundadoras.",
     menu=["Qué hace", "Precios", "Apúntate"],
     hero_label="De los Países Bajos a España",
-    hero_h1="Os mudáis a un nuevo país. El nido viene con vosotros.",
-    hero_lead="Nestmundo es la app familiar para emigrar con niños. Un lugar seguro donde los niños aprenden el nuevo idioma jugando, los padres organizan la mudanza paso a paso y la familia y los amigos, como los abuelos, siguen cerca.",
-    chips=["Para niños de 4 a 12 años", "Juegos sin anuncios", "14 días gratis"],
+    hero_h1="Tu hijo aprende el nuevo idioma. Y gana tiempo de juego con ello.",
+    hero_lead="Nestmundo es la app familiar para emigrar con niños. Tu hijo aprende jugando el idioma de vuestro nuevo país, y un álbum de pegatinas completo da tiempo de juego extra. Sin anuncios, también sin internet, y tú tienes el control. La ayuda con la mudanza y las llamadas con los abuelos también están incluidas.",
+    chips=["Aprender da tiempo de juego", "Sin anuncios, también sin conexión", "14 días gratis"],
     cta="Sé familia fundadora", cta2="Ver qué hace",
     hero_alt="Familia con niños alrededor de una tableta",
     zorgen_label="¿Te suena?",
@@ -274,7 +278,8 @@ T["es"] = dict(
              p="En YouTube y en las apps normales, un algoritmo decide lo que tu hijo ve después. En Nestmundo no.",
              li=["Eliges los canales de YouTube y los juegos para cada hijo.",
                  "Sin barra de búsqueda y sin recomendaciones infinitas.",
-                 "Un reloj de tiempo de juego por hijo y por sección. Tú decides cuánto tiempo de juego hay cada día, por ejemplo para vídeos o juegos.",
+                 "Un reloj de tiempo de juego por hijo y por sección. Tú decides cuánto tiempo de juego hay cada día, por ejemplo para vídeos o juegos. Cuando se acaba el tiempo, el juego se para.",
+                 "Siempre puedes dar minutos extra: en tu propio móvil, o en la tableta con tu PIN de padres. También funciona sin internet, por ejemplo en el avión.",
                  "Bloquea la tableta si quieres: solo Nestmundo, o Nestmundo y unas pocas apps que tú eliges. Se configura en los ajustes de la propia tableta, y te explicamos cómo. Es opcional: sin bloquear también funciona todo."],
              foto="schermtijd", scherm="kind-home", staand=False, alt="Niño con tableta en el sofá", salt="Pantalla infantil con reloj de juego"),
         dict(label="Juegos sin anuncios", h="Juegos sin anuncios. De verdad.",
@@ -285,11 +290,12 @@ T["es"] = dict(
                  "Pagas una suscripción por familia. Así ganamos dinero, no con tu hijo."],
              eerlijk="Para ser justos: los vídeos se reproducen en el reproductor de YouTube. Nestmundo nunca muestra anuncios, pero YouTube puede hacerlo en su reproductor.",
              foto=None, scherm="games", staand=False, alt="", salt="Juegos en Nestmundo"),
-        dict(label="Aprender da tiempo de juego", h="Tu hijo aprende el nuevo idioma sin perder el suyo",
+        dict(label="Aprender da tiempo de juego", h="Tu hijo aprende el nuevo idioma, y gana tiempo de juego con ello",
              p="Los primeros meses en un colegio español son duros. A la vez quieres que su neerlandés siga fuerte.",
              li=["Español, neerlandés, matemáticas, geografía, topografía, historia y ciencias naturales, al nivel de ambos sistemas escolares.",
                  "Explicaciones en los dos idiomas, también leídas en voz alta.",
-                 "Un álbum de pegatinas completo da minutos de juego extra.",
+                 "Cada respuesta correcta es una estrella, diez estrellas son una pegatina y un álbum completo da tiempo de juego extra. Tú eliges cuánto.",
+                 "Funciona sin internet: en el coche, en el avión o en el camping. El nivel se adapta solo a tu hijo.",
                  "Empieza antes de la mudanza. También frases útiles para los padres."],
              foto="taal", scherm="leren-sommen", staand=False, alt="Niño aprendiendo con tableta", salt="Topografía por curso, con la mascota Nesto"),
         dict(label="Llamadas con familia y amigos", h="La familia y los amigos siguen presentes, aunque estén a 2.000 kilómetros",
@@ -585,6 +591,16 @@ import duits
 # Duits: de Engelse teksten, vertaald via tools/duits.py
 for _d in (T, EXTRA, EXTRA2, BETAAL, OUDERS):
     _d["de"] = duits.vertaal(_d["en"])
+# Volgorde op de homepage: leren met beloning voorop, dan regie en spelletjes, familie en voorlezen, klusjes,
+# en daarna pas het prikbord, de uitjes en de gids (de verhuishulp staat op de tweede plek).
+# In de lijsten hierboven staan de onderwerpen in de oude volgorde; VOLGORDE zet ze om (oude nummers).
+VOLGORDE = [2, 0, 1, 3, 4, 6, 5]
+for _t in T.values():
+    _t["feats"] = [_t["feats"][i] for i in VOLGORDE]
+for _x in EXTRA.values():
+    _x["q"] = [_x["q"][i] for i in VOLGORDE]
+BEELD = [BEELD[i] for i in VOLGORDE]
+ZORG_ANKERS = [f"onderwerp-{VOLGORDE.index(int(a.split('-')[1]))}" if a.startswith("onderwerp-") else a for a in ZORG_ANKERS]
 import vergelijk
 import pijnpunten
 import testgezin
