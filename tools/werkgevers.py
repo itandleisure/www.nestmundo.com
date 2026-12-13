@@ -50,7 +50,7 @@ TEKST = {
         land_p="Nestmundo begint met gezinnen die naar Spanje verhuizen, vanuit Nederland, het Verenigd Koninkrijk en Duitsland. Gaan jullie gezinnen ergens anders heen? Vertel het ons in het formulier: we breiden uit, en werkgevers helpen bepalen welk land volgt.",
         form_kop="Offerte aanvragen",
         f_bedrijf="Organisatie", f_naam="Je naam", f_functie="Functie (mag leeg)", f_email="Zakelijk e-mailadres",
-        f_telefoon="Telefoonnummer (mag leeg)",
+        f_telefoon="Telefoonnummer",
         f_staffel="Om hoeveel gezinnen gaat het?",
         f_staffel_opties=[("", "Kies…"), ("tot-25", "Tot 25 gezinnen (€1.500 per jaar)"),
                           ("tot-100", "Tot 100 gezinnen (€5.000 per jaar)"), ("meer-100", "Meer dan 100 gezinnen")],
@@ -104,7 +104,7 @@ TEKST = {
         land_p="Nestmundo starts with families moving to Spain from the Netherlands, the United Kingdom and Germany. Are your families going somewhere else? Tell us in the form: we are expanding, and employers help decide which country comes next.",
         form_kop="Request a quote",
         f_bedrijf="Organisation", f_naam="Your name", f_functie="Job title (optional)", f_email="Work email address",
-        f_telefoon="Phone number (optional)",
+        f_telefoon="Phone number",
         f_staffel="How many families?",
         f_staffel_opties=[("", "Choose…"), ("tot-25", "Up to 25 families (€1,500 a year)"),
                           ("tot-100", "Up to 100 families (€5,000 a year)"), ("meer-100", "More than 100 families")],
@@ -158,7 +158,7 @@ TEKST = {
         land_p="Nestmundo empieza con familias que se mudan a España desde los Países Bajos, el Reino Unido y Alemania. ¿Tus familias van a otro sitio? Cuéntanoslo en el formulario: estamos ampliando, y las empresas nos ayudan a decidir qué país sigue.",
         form_kop="Pide un presupuesto",
         f_bedrijf="Organización", f_naam="Tu nombre", f_functie="Cargo (opcional)", f_email="Correo electrónico del trabajo",
-        f_telefoon="Teléfono (opcional)",
+        f_telefoon="Teléfono",
         f_staffel="¿Cuántas familias?",
         f_staffel_opties=[("", "Elige…"), ("tot-25", "Hasta 25 familias (1.500 € al año)"),
                           ("tot-100", "Hasta 100 familias (5.000 € al año)"), ("meer-100", "Más de 100 familias")],
@@ -294,7 +294,7 @@ def bouw(g):
 <div class="veld"><label for="o-aantal">{e(v["f_aantal"])}</label><input type="number" id="o-aantal" name="aantal" min="1" max="100000" step="1" inputmode="numeric"></div>
 </div>
 <div class="rij2">
-<div class="veld"><label for="o-telefoon">{e(v["f_telefoon"])}</label><input type="tel" id="o-telefoon" name="telefoon" maxlength="40" pattern="[0-9+()./ \\-]*" autocomplete="tel"></div>
+<div class="veld"><label for="o-telefoon">{e(v["f_telefoon"])}</label><input type="tel" id="o-telefoon" name="telefoon" required minlength="6" maxlength="40" pattern="[0-9+()./ \\-]*" autocomplete="tel"></div>
 <div class="veld"><label for="o-landen">{e(v["f_landen"])}</label><input type="text" id="o-landen" name="landen" maxlength="200" aria-describedby="o-landen-hint"><p class="klein hint" id="o-landen-hint">{e(v["f_landen_hint"])}</p></div>
 </div>
 <div class="veld"><label for="o-bericht">{e(v["f_bericht"])}</label><textarea id="o-bericht" name="bericht" rows="4" maxlength="1000" aria-describedby="o-bericht-hint"></textarea><p class="klein hint" id="o-bericht-hint">{e(v["f_bericht_hint"])}</p></div>

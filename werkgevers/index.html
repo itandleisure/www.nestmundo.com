@@ -76,7 +76,7 @@
 <div class="veld"><label for="o-aantal">Ongeveer hoeveel gezinnen per jaar? (mag leeg)</label><input type="number" id="o-aantal" name="aantal" min="1" max="100000" step="1" inputmode="numeric"></div>
 </div>
 <div class="rij2">
-<div class="veld"><label for="o-telefoon">Telefoonnummer (mag leeg)</label><input type="tel" id="o-telefoon" name="telefoon" maxlength="40" pattern="[0-9+()./ \-]*" autocomplete="tel"></div>
+<div class="veld"><label for="o-telefoon">Telefoonnummer</label><input type="tel" id="o-telefoon" name="telefoon" required minlength="6" maxlength="40" pattern="[0-9+()./ \-]*" autocomplete="tel"></div>
 <div class="veld"><label for="o-landen">Van en naar welke landen verhuizen ze? (mag leeg)</label><input type="text" id="o-landen" name="landen" maxlength="200" aria-describedby="o-landen-hint"><p class="klein hint" id="o-landen-hint">Bijvoorbeeld: van Nederland naar Spanje, of vanuit India naar Nederland.</p></div>
 </div>
 <div class="veld"><label for="o-bericht">Vraag of toelichting (mag leeg)</label><textarea id="o-bericht" name="bericht" rows="4" maxlength="1000" aria-describedby="o-bericht-hint"></textarea><p class="klein hint" id="o-bericht-hint">Noem liever geen namen of gegevens van medewerkers.</p></div>
