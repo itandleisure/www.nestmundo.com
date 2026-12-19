@@ -262,7 +262,7 @@ DE = {
     "As long as your account exists.": "Solange dein Konto besteht.",
     "Children": "Kinder",
     "What children do on the tablet": "Was Kinder auf dem Tablet machen",
-    "How many minutes were spent playing and watching, which game or channel, the title of the video, and the learning rounds with their score.": "Wie viele Minuten gespielt und geschaut wurde, welches Spiel oder welcher Kanal, der Titel des Videos und die Lernrunden mit dem Ergebnis.",
+    "How many minutes were spent playing and watching, which game or channel, the title of the video, the learning rounds with their score, and who they video called and for how long.": "Wie viele Minuten gespielt und geschaut wurde, welches Spiel oder welcher Kanal, der Titel des Videos, die Lernrunden mit dem Ergebnis und mit wem wie lange per Video telefoniert wurde.",
     "So you as a parent can see what your child does and how their learning is going. Only the parents in your family see this, not your child.": "Damit du als Elternteil siehst, was dein Kind macht und wie es beim Lernen steht. Nur die Eltern eurer Familie sehen das, dein Kind nicht.",
     "Which game, channel or video: 35 days. The minutes and learning rounds as long as your account exists.": "Welches Spiel, welcher Kanal oder welches Video: 35 Tage. Die Minuten und Lernrunden, solange dein Konto besteht.",
     "A first name or nickname, school level, and progress such as stickers and play time. Children have no email address or phone number.": "Ein Vorname oder Spitzname, die Klassenstufe und Fortschritte wie Sticker und Spielzeit. Kinder haben keine E-Mail-Adresse und keine Telefonnummer.",
